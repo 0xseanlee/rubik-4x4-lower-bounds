@@ -1,0 +1,14 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'Blocks.corner_census' does not depend on any axioms
+'Blocks.cost_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blocks.projected_iff' depends on axioms: [propext, Quot.sound]
+'Blocks.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blocks.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blocks.count' depends on axioms: [propext, Quot.sound]
+'Blocks.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blocks.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blocks.Action.exceeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blocks.sstm32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blocks.btm29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blocks.Runs.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blocks.Runs.from_path' depends on axioms: [propext, Classical.choice, Quot.sound]
