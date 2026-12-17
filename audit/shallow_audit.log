@@ -1,0 +1,25 @@
+rotation_group=24
+SSTM raw_generators=36 distinct_anchored=36
+BFS depth=1 exact_shell=36 cumulative=37
+BFS depth=2 exact_shell=999 cumulative=1036
+BFS depth=3 exact_shell=27186 cumulative=28222
+BFS depth=4 exact_shell=738096 cumulative=766318
+FULL_STATE_MIN_DEPTH_MISMATCH=0
+d=0 bins=1 DP_words=1 canonical_word_mismatches=0 coverage_violations=0 equal_bins=1 strict_bins=0 empty_actual_bins=0 solved_corner_states=1 solved_corner_words=1
+d=1 bins=10 DP_words=37 canonical_word_mismatches=0 coverage_violations=0 equal_bins=10 strict_bins=0 empty_actual_bins=0 solved_corner_states=19 solved_corner_words=19
+d=2 bins=64 DP_words=1036 canonical_word_mismatches=0 coverage_violations=0 equal_bins=64 strict_bins=0 empty_actual_bins=0 solved_corner_states=262 solved_corner_words=262
+d=3 bins=385 DP_words=28270 canonical_word_mismatches=0 coverage_violations=0 equal_bins=381 strict_bins=4 empty_actual_bins=0 solved_corner_states=3910 solved_corner_words=3934
+d=4 bins=2232 DP_words=772228 canonical_word_mismatches=0 coverage_violations=0 equal_bins=2165 strict_bins=67 empty_actual_bins=0 solved_corner_states=64486 solved_corner_words=65980
+PASS
+BTM raw_generators=81 distinct_anchored=54
+BFS depth=1 exact_shell=54 cumulative=55
+BFS depth=2 exact_shell=2070 cumulative=2125
+BFS depth=3 exact_shell=78649 cumulative=80774
+BFS depth=4 exact_shell=2973289 cumulative=3054063
+FULL_STATE_MIN_DEPTH_MISMATCH=0
+d=0 bins=1 DP_words=1 canonical_word_mismatches=0 coverage_violations=0 equal_bins=1 strict_bins=0 empty_actual_bins=0 solved_corner_states=1 solved_corner_words=1
+d=1 bins=10 DP_words=55 canonical_word_mismatches=0 coverage_violations=0 equal_bins=10 strict_bins=0 empty_actual_bins=0 solved_corner_states=28 solved_corner_words=28
+d=2 bins=64 DP_words=2128 canonical_word_mismatches=0 coverage_violations=0 equal_bins=63 strict_bins=1 empty_actual_bins=0 solved_corner_states=529 solved_corner_words=532
+d=3 bins=385 DP_words=81406 canonical_word_mismatches=0 coverage_violations=0 equal_bins=372 strict_bins=13 empty_actual_bins=0 solved_corner_states=11039 solved_corner_words=11386
+d=4 bins=2232 DP_words=3113908 canonical_word_mismatches=0 coverage_violations=0 equal_bins=2064 strict_bins=168 empty_actual_bins=0 solved_corner_states=246820 solved_corner_words=265132
+PASS
