@@ -23,7 +23,7 @@ SSQTM 82 = 19+9+28+26: assumes Byun's first-stage radius 11 and terminal radius 
 
 OBQTM 85 = 29+30+26: assumes Lv's first-stage/entrance coverage (F within 11 or E within 16 OBTM), legal terminal collapse within 16 H3 outer blocks with the specified quarter alphabet, and the 3x3 QTM bound.
 
-These are conditional research announcements, not standalone proofs or independently reproduced global upper bounds. Supporting source and certificates are not included in this announcement. BTM 49 remains unresolved. No exact God's number is claimed.
+These are conditional research announcements, not standalone proofs or independently reproduced global upper bounds. The [supporting proof packages](QUARTER-TURNS.md) now include runnable checks, expected results and the external assumptions. BTM 49 remains unresolved. No exact God's number is claimed.
 
 ## External references
 

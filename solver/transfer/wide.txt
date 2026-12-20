@@ -1,0 +1,17 @@
+back 1 87 108
+back 2 804 1242
+back 3 8460 17028
+back 4 84294 222000
+back 5 845850 2966514
+split 15 prefixes 33 joins 57805670 hits 828254
+residual 15 1 523824 33286 1064
+residual 15 2 1064 72 0
+split 51 prefixes 55 joins 70195521 hits 792970
+residual 51 1 559108 70668 1542
+residual 51 2 1542 199 0
+split 60 prefixes 55 joins 73113310 hits 787765
+residual 60 1 564313 71314 1428
+residual 60 2 1428 184 0
+split 90 prefixes 33 joins 49398357 hits 909352
+residual 90 1 442726 28167 160
+All six splits covered.

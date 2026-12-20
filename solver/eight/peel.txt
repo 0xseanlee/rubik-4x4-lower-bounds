@@ -1,0 +1,6 @@
+residual 501295 172
+residual 547189 500
+residual 532213 244
+residual 432939 12
+residual 532213 336
+residual 547189 503

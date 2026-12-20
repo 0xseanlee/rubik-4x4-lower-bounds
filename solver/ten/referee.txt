@@ -1,0 +1,7 @@
+price 10 rows 374459
+price 11 rows 1400042
+price 12 rows 333949
+price 13 rows 5102
+price 14 rows 118
+price 15 rows 7
+price 16 rows 1

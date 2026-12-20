@@ -1,0 +1,6 @@
+residual 523824 466
+residual 559108 975
+residual 564313 939
+residual 442726 136
+residual 564313 997
+residual 559108 1059 0

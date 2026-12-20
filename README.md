@@ -6,6 +6,8 @@ How many moves does the hardest 4×4×4 Rubik’s Cube position require? This st
 
 **Public research note v0.1 — 17 December 2026.** Project initiated and coordinated by [0xseanlee](https://github.com/0xseanlee). AI-generated research and AI-assisted computational review. **Not peer reviewed.**
 
+[Quarter-turn proof packages](QUARTER-TURNS.md) cover the SSQTM lower bound of 38 and the conditional upper bounds of 75 BQTM, 82 SSQTM and 85 OBQTM. The package includes verification scripts and the remaining assumptions.
+
 ## How the 4x4 lower bounds depend on the move metric
 
 For the ordinary six-color 4×4×4 cube modulo proper whole-cube rotations, counting permitted 90°, 180° and 270° turns as one:
