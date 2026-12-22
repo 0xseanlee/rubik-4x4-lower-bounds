@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the v1.0.0 preprint and its versioned research materials."
+title: "Candidate Lower Bounds and Conditional Upper Bounds on God's Number of the 4×4×4 Rubik's Cube"
+authors:
+  - family-names: Lee
+    given-names: Chi-Hsuan
+    affiliation: Independent Researcher
+version: 1.0.0
+date-released: 2026-12-22
+url: "https://0xseanlee.me/research/rubik-4x4-lower-bounds/"
+repository-code: "https://github.com/0xseanlee/rubik-4x4-lower-bounds"
+abstract: >-
+  We study maximum solving distance on the ordinary six-color 4×4×4 Rubik's Cube with free proper whole-cube rotations. A corner-conditioned counting argument compares the number of canonical move sequences reaching fixed corners with the corresponding population of legal cube states. The resulting candidate lower bounds are 33 single-slice turns (SSTM), 30 block turns (BTM), and 38 single-slice quarter turns (SSQTM), with a parity refinement for the last metric. We also derive conditional upper bounds of 75 BQTM, 82 SSQTM and 85 OBQTM by combining finite stage checks with external coverage hypotheses. The exact God's number remains open.
+keywords:
+  - "Rubik's Cube"
+  - "God's number"
+  - "4x4x4"
+  - "SSTM"
+  - "BTM"
+  - "SSQTM"
+  - "BQTM"
+  - "OBQTM"
+  - "computational mathematics"
