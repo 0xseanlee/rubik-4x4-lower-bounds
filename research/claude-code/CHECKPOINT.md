@@ -2,7 +2,7 @@
 
 Latest: **CLAUDE_CHECKPOINT_001** → `checkpoints/CLAUDE_CHECKPOINT_001.md`
 Branch: `claude/exciting-meitner-npfw3n` · base commit `c905536`
-Checkpoint commit: (filled in by the follow-up commit)
+Checkpoint commit: `7ec53f770dc5d1ce6433b140f00c5dafac675049` (content of CLAUDE_CHECKPOINT_001); this pointer was added by the next commit
 
 ## Digests
 ```
