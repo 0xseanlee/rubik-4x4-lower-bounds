@@ -1,5 +1,26 @@
 # RESEARCH_PLAN — Claude branch (revised 2026-12-24 after owner priority override; status updated in session 2)
 
+## Status after session 3 (CLAUDE_CHECKPOINT_004)
+
+Under the owner directive of 2026-12-24 (OBTM ≥ 36 about 70%, BTM ≥ 31 about 30%,
+independent choice of methods):
+
+* Phase 3′ was carried out.
+  * The relation densities were measured to OBTM weight 8 and BTM weight 7
+    (EXP_009).
+  * The centre-colour fallback was evaluated exactly (EXP_010, FA_006).
+  * The uniform-pruning assumption was tested on two corner quotients (EXP_011).
+  * The resulting barrier is analysed in `proofs/CLAUDE_BARRIER_001_counting_barrier.md`.
+* Conclusion: neither target is reachable by covering-word counting with labeled
+  relations, corner fibers or short colour relations. The heuristic (CONJ_005) says
+  both targets are true.
+* Remaining directions (OPEN_PROBLEMS OP-1/OP-2), in order of plausibility:
+  1. An upper bound on the number of H-cosets meeting a ball (peer question
+     Q_CLAUDE_001).
+  2. A structured family of long relations recognisable by an automaton.
+  3. A rigorous lower bound for |B_G(35)|, which would turn the negative
+     CONJ_003 into a theorem.
+
 ## Status after session 2 (CLAUDE_CHECKPOINT_003)
 
 * Phase 1 (EXP_004–006) and Phase 2 (EXP_007; EXP_008 folded into EXP_007) are

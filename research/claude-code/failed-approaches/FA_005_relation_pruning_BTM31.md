@@ -57,3 +57,17 @@ The required average reduction is 9.16%; weights ≤ 5 give 1.02% and weight 6 a
   growth-rate reduction.
 
 Do not extend this method for BTM 31.
+
+## Addendum (session 3, CLAUDE_EXP_011 and EXP_009)
+
+* The uniform-pruning assumption behind the ≈ 13·F figure was tested on two corner
+  quotients (corner orientation with 729 states; corner permutation with 5040).
+  Relations of weight ≤ 4 were used, at D = 30.
+* In the fiber with the fewest words, pruning keeps 1.014× (ORI) and 1.015× (PERM)
+  the global pruned/unpruned ratio. Hard fibers are pruned *less*, so the uniform
+  figure is optimistic.
+* Shell sampling to weight 7 (relation densities 0.595, 0.305, 0.149% at w = 5–7)
+  extrapolates to |B_G(30)| ≈ 41.5·N, ≈ 12.5·F in the best fiber under uniformity.
+  This is what *all* group relations together could give, still a factor of about
+  12.5 too many.
+* The verdict stands.

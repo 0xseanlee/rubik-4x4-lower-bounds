@@ -1,7 +1,7 @@
 # CHECKPOINT (pointer)
 
-Latest: **CLAUDE_CHECKPOINT_003** → `checkpoints/CLAUDE_CHECKPOINT_003.md`
-(supersedes 001 and 002, which are kept).
+Latest: **CLAUDE_CHECKPOINT_004** → `checkpoints/CLAUDE_CHECKPOINT_004.md`
+(supersedes 001–003, which are kept).
 
 Branch: `claude/laughing-noether-nt00ft`. History:
 * `c905536`: base (= `main`).
@@ -9,19 +9,20 @@ Branch: `claude/laughing-noether-nt00ft`. History:
 * `be0cf12cbcb32ebbd9480dd00d9e7d9e5b4f769d`: hash pointer.
 * `a83cadb5fcedc1addb6d60f7f44037a54914f0c4`: checkpoint 002, head of PR #1 on
   `claude/exciting-meitner-npfw3n`.
-* The next commit adds checkpoint 003.
+* `892912b`: checkpoint 003 (PR #2, not merged).
+* The next commit adds checkpoint 004.
 
 ## Digests (SHA-256; excludes this file and `checkpoints/`)
 ```
 8fb71385b145d58c11b43c9b62106c7d27db8e6f0a8c6fd7b1e65f68086987d2  ./BASELINE_AUDIT.md
-8ea49f808a2bc56b64d775afd8d148f98c8c8ab6554dbf62b512d9f6418dc6e5  ./CHANGELOG.md
-751b075c1eabd13372738ed669072d0c49a6fc6bb2cf5e8353881e8522fa133b  ./CURRENT_STATE.md
+d3d8186f3e8ba86b0ddab18cf3bc83823d6c6c922e19c4d2c317ee441f6b4437  ./CHANGELOG.md
+ef00edef1b142aa0b30ec7642a238fe080dade8adf263e8c4a9a337f16c2951b  ./CURRENT_STATE.md
 858bf94392f463348fc2f505156201c0a022ed1f60bfd8a2910488b1ca41a434  ./ENVIRONMENT.md
-67ae69d9befe1b8e231f9efa59674054ee1c4179d1f2da6c2ad91214da862e56  ./EXPERIMENT_LOG.md
-becf787af4b6ab79535092a1ee4dc8a639b2da73a9370a48ec09a913ca53b48c  ./OPEN_PROBLEMS.md
-b9bd514c4a4e35ffe02fdc9476b7c8e37bab1ead0be017569b190b211266ce0b  ./PROOF_LEDGER.md
-cd395ecc22ffc2ee55a22f1ea948014b2d740f407accb8a6d28422ba456cf60a  ./README.md
-d531bad2b4ac49fed001a00b86d894f068f393555d0553e0eed95f670bb4422f  ./RESEARCH_PLAN.md
+f2c8b706c95633a5e90e39f1387496d9153ed0da3a6a8104037b9b2e8d1efbd8  ./EXPERIMENT_LOG.md
+2df3d65bb771932094b99232220bb5d2379af58f6f9172e987b0edfa08d6df1f  ./OPEN_PROBLEMS.md
+11b8dbdf5286f9bdb0a47318ed6872e464048ef5119ac2d7f292193de5e74bd3  ./PROOF_LEDGER.md
+7c80dbe76cc9771d9509566bffd39478642977b01022a17ec991e40a476918d5  ./README.md
+2fe0e7cd5f4be4ef6648ecbf8b6910e43a894f95ce52408a035143024a205ea5  ./RESEARCH_PLAN.md
 d3ac8001a5bb3df277d2f0404f864f272d31ce88349513da3d594f9d68cf2cc3  ./certificates/CLAUDE_CERT_001_OBTM_minred_w6.txt.gz
 79917836d0ce71e44e3c802e73b683db2a2f68600c37f7213a34909a415e9566  ./certificates/CLAUDE_CERT_002_BTM_minred_w5.txt.gz
 bbc7ad461046de859da2f88f3e10ea073a9d6b9e3fa581a63117e1f04bb87540  ./certificates/README.md
@@ -38,13 +39,19 @@ dc72a62e17df24a8d718332811a5f0a3b8ff206aa20bab6919e4054437b86130  ./experiments/
 4078988eeecdc823ad078ffd2de941e830d6c9d9d71fa1ccb1dd2d4026d02bb6  ./experiments/exp006_pruned_growth/pruned_check.py
 06ba6b2d59fe8c94f18868989c7d0e1ae4d18696d9f2b35793f17a94baefbafd  ./experiments/exp007_wing_sign_exact/README.md
 fe9d5fd7d54b9446770fdebdd6f01e38c58c22e2064545c0cf6ad3c2c4be3079  ./experiments/exp007_wing_sign_exact/wingsign_exact.cpp
+b8f32d2325bf3566fe176cd7fb22e72b507a9a8f62a5869b250e6cb556b7ed4d  ./experiments/exp009_shells_colour/README.md
+c0f5a017750a5d93621d65d251fd05dd2d08625ddf86a361e45fc25947097d94  ./experiments/exp009_shells_colour/ballx.cpp
+236e3d271177cb22049de024defae9c1e88a8974cee42a4f052b53c44f04a0db  ./experiments/exp011_fiber_pruning/README.md
+a1e4e245581d7f7290415374322a90065f22ccb15923874cde1b63b990ab7b27  ./experiments/exp011_fiber_pruning/fiberprune.cpp
 ecca572b9b11f3cc1bb7dcb7280b9268d942eaba3c6ec8fba47a3dca9ccd731f  ./failed-approaches/FA_001_corner_conditioning_OBTM36.md
 f5cfeb79f27b9f2e4ff1bdfa8b14ab6f50af6663f6019a9a5fab8da3ff2bacfb  ./failed-approaches/FA_002_corner_conditioning_BTM31.md
 db4c23debe5558822786fcf50215c5295d1a835e8b39011851069538eb10c9ed  ./failed-approaches/FA_003_wing_sign_refinement.md
 0fdfacb959cade99b089cac79c8d7787e382a5a8edbd43f86fde52578af119c7  ./failed-approaches/FA_004_relation_pruning_OBTM36.md
-97af86204729d423ae88dbc5a4e76d257680e8f25fa098373bf3a33b10eab080  ./failed-approaches/FA_005_relation_pruning_BTM31.md
+859bb22f5c362801c70451f0444ab054cc7d5b70fbcd73766b60d2dcdcbde209  ./failed-approaches/FA_005_relation_pruning_BTM31.md
+36ae139bb514d7f7c6c120af8180798362935cd6d86fe57d2b5cf5f12620a3af  ./failed-approaches/FA_006_centre_colour_relations.md
 8fc13fa420c1f4c1fec315d8c0fd855aa0736e6c79fbd4faf529afbbb5b065c6  ./formalization/README.md
 30e2ea4b8be526aca27cd2934a7c5ea25cd1871ddb8b89d5a4a736a9e9fe0b43  ./literature/README.md
+9115ff200f6ec9b471b56ef36d9f6e4851a591e836e4dc252353829ba0005694  ./proofs/CLAUDE_BARRIER_001_counting_barrier.md
 cb77751f2b34298b29fac47c2a317fe4afce9fd637345529d5131cda853c1749  ./proofs/CLAUDE_CONJ_002_quarter_upper_composition.md
 bd550ec21f6d673c0b9cf33cd12dbe0fbcfb7b51cc97a615b1a0884481edc489  ./proofs/CLAUDE_PROOF_001_reduced_factor_covering.md
 5b00ece40f2bb39997b0b10ff7dc17e40b7db8bb4704d7abc66f0df94c597d5d  ./proofs/CLAUDE_PROOF_002_wing_sign_refinement.md
@@ -66,6 +73,10 @@ f8b31a188ba70f9bdf2a5899822647a9a92125145e09f84e0221d7b695b76a78  ./results/CLAU
 6936e22e9ff8113709eaa7d0e28480081b4aed8673d654ba9012a4599ccaa14a  ./results/CLAUDE_EXP_006_python_check.txt
 489d306ec20731272766972268383d8a39bf6336ead47cfd246ddac671a88e9d  ./results/CLAUDE_EXP_007_BTM_d29-31.txt
 8be0a84b2bcf61d1f9b8b3962657ea72524ff391d73a804f485db925e8997bdc  ./results/CLAUDE_EXP_007_OBTM_d33-36.txt
+ca58e1de4d1f2b4c83a07dc4b4ca601cdf82622bbd2654101da6ef98d3cfbd29  ./results/CLAUDE_EXP_009_010_BTM_W5.txt
+58d179b24f0f7e8da126e372f078f8f53c4e3de85ac43c4a473124056bc3e347  ./results/CLAUDE_EXP_009_010_OBTM_W6.txt
+cb36f770dbe30ad27e68183c8525bcb7ffe0527eadf5629f3e1b3ff5e0d10363  ./results/CLAUDE_EXP_011_BTM_ORI_W4.txt
+558e45bd193648a4b2fd1eac38e890032cd0c3c0b18353503d5862d1d7264f42  ./results/CLAUDE_EXP_011_BTM_PERM_W4.txt
 f31cdfc0d8d24bf16e8e9b60a2704ef7bb2d0e3a07ac61334245e7afac9d202b  ./verification/CLAUDE_AUDIT_002_errata_dependency_audit.md
 3d3c860e7a2d1fa76c7b69ffe3c449fb67e2152c4da1a6cfe15cd5b1f662c3b3  ./verification/README.md
 ```

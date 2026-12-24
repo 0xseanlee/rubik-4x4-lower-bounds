@@ -1,9 +1,9 @@
 # OPEN_PROBLEMS — BTM and OBTM lower bounds (priority override 2026-12-24)
 
-Revised in session 2 (CLAUDE_CHECKPOINT_003). Entries record their status and the
+Revised in session 3 (CLAUDE_CHECKPOINT_004). Entries record their status and the
 evidence that settled them.
 
-## OP-1  OBTM G ≥ 36  (immediate target) — OPEN; all planned methods FAILED
+## OP-1  OBTM G ≥ 36  (primary target, about 70% of effort) — OPEN; every method tried FAILED; barrier analysed
 
 Current best: 35 (Rokicki 2011; its counting step was re-derived exactly here,
 CLAUDE_RESULT_008).
@@ -14,32 +14,32 @@ CLAUDE_RESULT_008).
 | + corner conditioning (best fiber) | 2.24820399 | EXP_007 (exact) | FAILED (FA_001) |
 | + wing sign | 2.24820399 (balanced split) | EXP_007 (exact) | FAILED (FA_003) |
 | + labeled-group relations, weight ≤ 6, global | 2.0509 | EXP_006 (exact) | FAILED (FA_004) |
-| + relations, weight ≤ 7 (estimate) | ≈ 2.02 | EXP_004 sampling, extrapolated | FAILED (FA_004) |
+| + relations of every weight (labeled ball itself) | ≈ 1.9–2.0 (extrapolated) | EXP_009 shells to weight 8 | FAILED (CONJ_003) |
+| + centre-colour relations of weight ≤ 6, even with a colouring oracle | gain < 0.1% | EXP_010 (exact) | FAILED (FA_006) |
 
-The relation density per weight peaks at w = 5 (0.24%) and falls to 0.10% at
-w = 7. The group shell deficit levels off at about −0.37%. CLAUDE_CONJ_003: even
-all group relations together probably leave the labeled ball of radius 35 above N
-(extrapolation, not proved). A proof of OBTM ≥ 36 therefore needs an idea outside "alternating words
-modulo group relations, counted globally or per corner fiber". Candidates not yet
-evaluated, none of them promising on current evidence:
+**Barrier (CLAUDE_BARRIER_001).**
+* Any certificate built from relations valid in the labeled group must count at least
+  `|B_G(35)|`. The relation densities halve with each weight (0.243, 0.199, 0.093,
+  0.047% at w = 5–8), and the shell ratio is almost stationary at 20.651. So
+  `|B_G(35)| ≈ 2·N` (CONJ_003, now strongly supported).
+* The remaining collapse from about 2·N labeled elements to at most N positions
+  would have to come from centre-colour coincidences. Short ones are negligible
+  (EXP_010). In the random-coset heuristic, the decisive ones are generic elements
+  of `H` of length about 70.
+* The same heuristic predicts that OBTM ≥ 36 is **true**: about 13% of positions lie
+  beyond 35, and the diameter is probably 37 (CLAUDE_CONJ_005).
 
-1. **Colour-conditional (coset) relations in the interior.**
-   * A relation `y' = y·h`, with `h` permuting centres, is usable at a point of a
-     word iff the permuted slots hold equal colours there.
-   * Exploiting it needs the DP state to carry centre colours. The full colour
-     quotient has 3.2·10¹⁵ states; tracking one colour class has 10,626.
-   * For OBTM the visible-only collapse is small (vis₆/g₆ = 0.99953), so the
-     potential gain is small. **Not recommended for OBTM.**
-2. **A single hard position with a distance certificate ≥ 36.** This would need a
-   search to depth 35 with admissible heuristics. It is infeasible by any
-   estimate here (branching ≈ 20.7).
-3. **Owner decision requested.** On current evidence OBTM ≥ 36 is not reachable by
-   this project's counting framework. The owner may wish to keep the override,
-   redirect effort, or accept a documented negative result.
+Remaining routes:
 
-## OP-2  BTM G ≥ 31 — OPEN; all planned methods FAILED
+1. **Certify global coset coincidences**, i.e. give an upper bound on the number of
+   `H`-cosets meeting `B_G(35)`. No method is known. The question was posted to the
+   peer discussion folder (Q_CLAUDE_001).
+2. **A single hard position with a distance certificate ≥ 36.** This needs a
+   search over about 10⁴⁵ words, which is infeasible.
 
-Current best: 30 (project candidate). Its finite computation is now
+## OP-2  BTM G ≥ 31 (secondary target, about 30% of effort) — OPEN; every method tried FAILED
+
+Current best: 30 (project candidate). Its finite computation is
 INDEPENDENTLY REPRODUCED in exact arithmetic (CLAUDE_RESULT_003b).
 
 | Method | Remaining factor at budget 30 | Evidence | Status |
@@ -47,14 +47,16 @@ INDEPENDENTLY REPRODUCED in exact arithmetic (CLAUDE_RESULT_003b).
 | canonical words, global | 59.25537994 | EXP_007 (exact) | — |
 | + corner conditioning (best fiber) | 17.84381166 | EXP_007 (exact) | FAILED (FA_002) |
 | + wing sign | 17.84381166 | EXP_007 (exact) | FAILED (FA_003) |
-| + relations ≤ 5, global | 44.769 | EXP_006 | FAILED (FA_005) |
-| + relations ≤ 5 in the best fiber (uniform-reduction assumption, not computed) | ≈ 13.5 | EXP_006 × EXP_007 | FAILED (FA_005) |
-| + relations ≤ 6 (estimate) | ≈ 13 | EXP_004 sampling, extrapolated, same assumption | FAILED (FA_005) |
+| + relations ≤ 5, global | 44.769 | EXP_006 (exact) | FAILED (FA_005) |
+| + relations ≤ 5 in the best fiber | > 13.5 (the uniform estimate is a lower value; pruning is weaker in hard fibers) | EXP_006 × EXP_007, EXP_011 | FAILED (FA_005) |
+| + relations ≤ 7 | relation densities 0.595, 0.305, 0.149% at w = 5–7 | EXP_009 | FAILED |
+| + centre-colour relations ≤ 5 (prefix and interior) | prefix ≈ 1–2%; interior density ≤ 4·10⁻⁴ | EXP_009/010 | FAILED (FA_006) |
 
-The relation densities peak at w = 4 (0.63%) and fall to 0.31% at w = 6. BTM's
-visible-only collapse is large (vis₅/g₅ = 0.98968), but it is only usable at the
-prefix or through colour-conditional relations (see OP-1 item 1). Its effect in the interior
-of words was not measured. It would have to supply a factor of about 13.
+* The centre-colour direction requested by the owner was investigated in full
+  (FA_006). Its potential falls short by about three orders of magnitude.
+* The random-coset heuristic says BTM ≥ 31 is probably **true**. But only about
+  10⁻⁶ of the best corner fiber lies beyond 30, so no counting certificate can
+  reach it (CLAUDE_BARRIER_001, CLAUDE_CONJ_005).
 
 ## OP-3  Wing-sign split — CLOSED (FAILED, exact)
 

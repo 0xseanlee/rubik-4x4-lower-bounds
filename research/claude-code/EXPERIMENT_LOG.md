@@ -229,3 +229,96 @@ Exact ratios (values ÷ F, or ÷ N = 3,674,160·F for global counts):
 * Status: the counts are COMPUTATIONALLY CERTIFIED (exact); the growth rates are
   long double. Verdict FAILED: the global count is 2.05·N (OBTM) and 44.8·N (BTM).
   The pruned count in the best BTM fiber was not computed. See FA_004 and FA_005.
+
+# Session 3 (2026-12-24, after the owner directive: OBTM ≥ 36 about 70%, BTM ≥ 31 about 30%)
+
+Continues from `892912b` (CLAUDE_CHECKPOINT_003).
+
+## CLAUDE_EXP_009 — shells of weight W+1 and W+2 by exact-test sampling
+
+* Source: `experiments/exp009_shells_colour/ballx.cpp`. The README gives the
+  completeness proofs of the exact tests (Lemmas A and B).
+* Outputs: `results/CLAUDE_EXP_009_010_OBTM_W6.txt` and `..._BTM_W5.txt`.
+* **Validation.** Twelve estimated quantities were compared with exact EXP_004
+  values (BTM from W = 3, OBTM from W = 4). All deviations are ≤ 2.1σ, with no
+  consistent sign (table in the README).
+* **Regression.** The relation file written by the OBTM W = 6 run is byte-identical
+  to CERT_001 (SHA-256 `3dea4c5c…f0a6`).
+
+| metric, w | g_w (estimate) | g_w/g_{w−1} | minred_w/λ^w | (g−vis)/g | samples |
+|---|---:|---:|---:|---:|---:|
+| OBTM 7 | 2.145130·10⁹ ± 1.4·10⁵ | 20.65420 ± 0.00133 | 0.0932% ± 0.0035% | 8.4·10⁻⁴ | 10⁶ |
+| OBTM 8 | 4.429922·10¹⁰ ± 2.9·10⁶ | 20.6511 ± 0.0019 | 0.0466% ± 0.0018% | 1.06·10⁻³ | 2·10⁶ (1.5·10⁵ visible) |
+| BTM 6 | 4.273495·10⁹ ± 4.9·10⁵ | 37.77490 ± 0.00435 | 0.305% ± 0.006% | 1.42·10⁻² | 10⁶ |
+| BTM 7 | 1.613586·10¹¹ ± 3.0·10⁷ | 37.758 ± 0.008 | 0.149% ± 0.005% | 1.77·10⁻² | 8·10⁵ (5·10⁴ visible) |
+
+* These agree with the session-2 estimates (OBTM g₇, BTM g₆) within 0.5σ.
+* The OBTM relation density halves from weight to weight: 0.243%, 0.199%, 0.093%,
+  0.047% at w = 5–8.
+* The shell ratio is almost stationary: 20.6584, 20.6542, 20.6511.
+* Extrapolations from g₈ (constant ratio; geometric deceleration; linear decline
+  of −0.0031 per weight) give |B_G(35)| ≈ 2.005·N, 1.988·N and 1.895·N.
+  CLAUDE_CONJ_003 is strengthened.
+* BTM: relation densities 0.595%, 0.305%, 0.149% at w = 5–7, again halving; shell
+  ratios 37.8163, 37.7749, 37.758.
+* Extrapolating with a constant ratio, or with geometric deceleration (differences
+  ×0.41), gives |B_G(30)| ≈ 41.8·N or 41.5·N.
+* Under uniform fibers that is ≈ 12.5·F in the best corner fiber. EXP_011 shows that
+  hard fibers are pruned less, so the real value is higher. CLAUDE_CONJ_004 is
+  strengthened.
+* Runtimes: OBTM 75 s build, 108 s phase A, 566 s phase B, 12 GB. BTM: about 2 min
+  build, 187 s EXP_010, 299 s phase A, 830 s phase B, 12.6 GB.
+* Status: EXPERIMENTAL EVIDENCE (sampling with exact per-sample tests; each table hit
+  is verified by replay).
+
+## CLAUDE_EXP_010 — centre-colour relation potential
+
+* Same program, exact census over all least words of weight ≤ W (OBTM W = 6,
+  BTM W = 5).
+* Solved-colouring check: the number of `y` with a colour-equal earlier partner
+  equals `g_w − vis_w` of EXP_004 exactly for every w (OBTM: 804 and 49,095; BTM:
+  183, 18,292 and 1,167,108).
+* OBTM W = 6: 1.43 million classes at weight 6, largest class 19.
+* BTM W = 5: 15.2 million classes and 2.27·10⁹ pairs at weight 5, largest class
+  2,038.
+
+The random-context density is `Σ_y min(1, Σ_z P_mono)/λ^w`:
+
+| | w=2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|
+| OBTM, all pairs | 0 | 0 | 8.4·10⁻⁷ | 4.4·10⁻⁶ | 1.03·10⁻⁵ |
+| OBTM, first and last syllable differ | 0 | 0 | 8.4·10⁻⁷ | 3.1·10⁻⁶ | 4.3·10⁻⁶ |
+| BTM, all pairs | 2.1·10⁻⁵ | 8.8·10⁻⁵ | 2.1·10⁻⁴ | 3.9·10⁻⁴ | — |
+| BTM, first and last syllable differ | 2.1·10⁻⁵ | 6.8·10⁻⁵ | 7.7·10⁻⁵ | 1.2·10⁻⁴ | — |
+
+* Needed: about 4% (OBTM 36) and 18% (BTM 31).
+* Dominant separating permutations at BTM weight 5 are 9², 7², 5²3², 11², …; a
+  4-per-colour colouring is never constant on those.
+* Status: COMPUTATIONALLY CERTIFIED (exact enumeration; the densities are sums of
+  exact rationals, printed in long double). Verdict FAILED (FA_006).
+
+## CLAUDE_EXP_011 — per-fiber uniformity of relation pruning (BTM)
+
+* Source: `experiments/exp011_fiber_pruning/fiberprune.cpp`. The DP runs over the
+  product of the R-free automaton (BTM, relations of weight ≤ 4) and a corner
+  quotient.
+* Checks:
+  * well-definedness of the quotient action on 800,000 random pairs;
+  * `T_d = g_d` for d ≤ 4;
+  * the global ratio at D = 30 equals EXP_006's exact 0.819087.
+
+| quotient | D | global pruned/unpruned | hardest fiber ÷ global | easiest 1% ÷ global |
+|---|---|---|---|---|
+| ORI (729) | 30 | 0.819087 | 1.0142 | 0.9476 |
+| PERM (5040) | 30 | 0.819087 | 1.0153 | 0.9732 |
+
+* Relation pruning is weaker in hard corner fibers. FA_005's uniform estimate
+  (≈ 13·F in the best full corner fiber) is therefore optimistic.
+* Status: EXPERIMENTAL EVIDENCE (double precision).
+
+## Peer discussion
+
+* Posted `Q_CLAUDE_001_coset_coincidence_certificates_2026-12-24` in Drive
+  06_DISCUSSION. It asks Astra and Gemini NEON for any rigorous technique that bounds
+  the number of `H`-cosets meeting a ball. Research continues without waiting.
+* The folder was otherwise empty when checked at 16:30 and 17:07 UTC.
