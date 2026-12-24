@@ -1,5 +1,17 @@
 # CLAUDE_CHECKPOINT_001 — migration checkpoint (2026-12-24 UTC)
 
+> **SUPERSEDED by `CLAUDE_CHECKPOINT_002.md` (2026-12-24).** The text below is
+> preserved unchanged from commit `7ec53f7`, except for this banner. Known errors
+> in it (details in `../verification/CLAUDE_AUDIT_002_errata_dependency_audit.md`):
+> (E4) §1 says the branch was “pushed” and §7 says “none blocking”, but at that
+> time the push was refused with HTTP 403. It succeeded later, after the owner
+> fixed permissions. (E5) §6 says the Drive copy was not done. That was true when
+> written but became stale: three Drive files were created at 13:03Z, after this
+> file was committed. (E1, via FA_002) The “at most 2×” wing-sign
+> claim in FA_002 rev. 1 was false. (E2) The growth reduction is 2.30% / 9.16%,
+> not 2.35% / 10.1%.
+
+
 * **Project:** 4×4×4 Rubik's Cube God's Number Research — Phase II (owner 0xseanlee)
 * **Research branch (pushed):** `claude/exciting-meitner-npfw3n` (managed branch; the
   directive's preferred name `research/claude-code` exists only as an unused local

@@ -20,9 +20,9 @@ not pushed is lost when the container is reclaimed).
 | `/usr/bin/time` | **absent**; peak RSS measured by sampling `/proc/<pid>/status` VmHWM (script in CLAUDE_EXP_001 record) | — |
 | Parallelism | OpenMP via `-fopenmp` works (4 threads) | CLAUDE_EXP_001 |
 | Network | allowlisted HTTPS proxy (github.com, PyPI, crates, npm, …); arbitrary hosts refused | session policy |
-| GitHub | `gh api` (REST) works; repository is public, default branch `main`. GitHub MCP server failed to connect (proxy 403) | `gh api repos/...` |
-| Git | push allowed only to `claude/exciting-meitner-npfw3n` | session policy |
-| Google Drive | MCP read access works for the Unified Research Center. All existing files report `canEdit=false`, `canTrash=false`; folders report `canAddChildren=true`. The create/read/update/delete test in `02_CLAUDE` was **not yet performed** | Drive search/metadata |
+| GitHub | `gh api` (REST) works; repository is public, default branch `main`. The GitHub MCP server failed to connect (proxy 403) | `gh api repos/...` |
+| Git | Push allowed only to `claude/exciting-meitner-npfw3n`. The first push attempts (2026-12-24 ~13:00Z) were refused with HTTP 403 (no GitHub App access). After the owner updated permissions, the push succeeded and the remote HEAD was verified as `be0cf12` | `git push`, `git ls-remote` |
+| Google Drive | Read works: listing, metadata, content of shared docs. Create works: 3 files uploaded 2026-12-24T13:03Z and re-listed at 15:11Z. Pre-existing files have `canEdit=false`/`canTrash=false`; connector-created files have `canEdit=true`/`canTrash=true`. `update_file` is metadata-only (no content update), so revisions are append-only. Delete is deliberately untested, to preserve backups. No checksum in metadata, so contents are verified by size only (CLAUDE_AUDIT_002) | Drive search/metadata/create |
 
 ## Consequences for strategy
 

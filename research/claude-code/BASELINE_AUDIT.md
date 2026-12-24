@@ -65,7 +65,10 @@ No stronger rigorous OBTM or BTM lower bound was found in the sources read.
   conditional on Rokicki 2015 stage-3 diameters *and* an unresolved PLL-parity
   target equivalence (Drive Proof 11 §2 flags this). Repository: SSQTM ≤ 82,
   OBQTM ≤ 85, conditional on Byun/Lv stage coverage. Two different conditional
-  chains; neither is a standalone proof. Out of scope.
+  chains; neither is a standalone proof. Out of scope. Combining Drive's stage
+  1+2 with the repository's stage 3 *might* give SSQTM ≤ 79 / OBQTM ≤ 82. That
+  is recorded only as the unverified **CLAUDE_CONJ_002**, whose crux is the
+  interface between Drive's stage-2b target and the repository's E (cut bit).
 * **D3 (unlocated claims).** “Centers-only ATM 17 → 16”, “96-sticker SSTM ≥ 16 and
   SSQTM ≥ 20” were not found in the sources read. 51,482,970 appears in the Drive
   literature survey as Scherphuis's two-opposite-centers stage size. Status: UNLOCATED.

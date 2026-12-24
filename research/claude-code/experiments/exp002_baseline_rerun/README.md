@@ -11,9 +11,11 @@ no diff output (byte-identical), compare.py printed the two target lines,
 exit status 0, wall 2m37.1s (user 2m34.6s), 2026-12-24T12:55:29Z–12:58:06Z.
 Peak memory not measured (`/usr/bin/time` absent).
 
-Status: INDEPENDENTLY REPRODUCED **only in the sense of re-execution in a new
-environment** of the project's own code. It confirms determinism and the
-recorded integers, not the mathematical reduction.
+Status: REPORTED BASELINE, re-executed. It reran the project's own code in a
+new environment and confirms determinism and the recorded integers. It does not
+confirm the mathematical reduction and is **not** an independent reproduction.
+Rev. 1 of this file said “INDEPENDENTLY REPRODUCED … in the sense of
+re-execution”; the label was overstated (CLAUDE_AUDIT_002 E3).
 
 SHA-256 of the inputs at rerun time:
 ```

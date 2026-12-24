@@ -52,8 +52,10 @@ Interpretation:
   `census.txt`, `meet.txt`, `extra.txt`; compare.py lines
   `BTM budget 29 rank 123080 1007574467656414230685562627103782860668 shortfall 1006817078047883314841603847545817139332`
   and the SSTM analogue; exit 0; wall 2m37.1s.
-* Status: re-execution of project code in a fresh environment (determinism and
-  recorded integers confirmed). Not a new independent derivation.
+* Status: REPORTED BASELINE, re-executed. The project's own code ran in a fresh
+  environment, confirming determinism and the recorded integers. It is not an
+  independent reproduction or derivation (relabelled in rev. 2,
+  CLAUDE_AUDIT_002 E3).
 
 ---
 
@@ -70,8 +72,11 @@ Interpretation:
 * Positions are REPORTED BASELINE (Norskog 2011; BTM depth 4 also in
   `audit/shallow_audit.log`). These are **visible** coincidences, an upper bound
   on what interior relation pruning can use (CLAUDE_PROOF_001, remark 1).
-* Derived requirement: OBTM ≥ 36 needs an effective growth reduction of
-  2.2571^(1/35) − 1 ≈ 2.35% per unit weight on average over 35 (global count);
-  BTM ≥ 31 needs 17.844^(1/30) − 1 ≈ 10.1% per unit weight (best fiber).
+* Derived requirement (corrected in rev. 2, CLAUDE_AUDIT_002 E2): OBTM ≥ 36 needs
+  the effective growth rate to fall by the factor 2.2571^(1/35) = 1.02353, i.e.
+  by 2.30% (20.7305 → ≤ 20.254) on average over 35 (global count; 2.29% for the
+  best fiber). BTM ≥ 31 needs the factor 17.844^(1/30) = 1.10082, i.e. a 9.16%
+  reduction (38.2510 → ≤ 34.748) in the best fiber. (Rev. 1 wrote “2.35%” and
+  “10.1%”, which are the factors minus one.)
   Observed one-step shell ratios at d = 4: OBTM 20.708 (positions) vs 20.731
   (words), −0.11%; BTM 37.805 vs 38.252, −1.17%.
