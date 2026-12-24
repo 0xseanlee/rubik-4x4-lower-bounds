@@ -1,0 +1,24 @@
+fiber F = 2.014392e+39
+== OBTM  generators/axis rows (cost: r0 r1 r2 r3)
+   1: 0 3 3 3
+   2: 9 6 6 6
+   3: 6 7 7 7
+  d=33  avg ratio 0.0052521  min ratio 0.0052167 at 39366  target123080 0.0052301
+  d=34  avg ratio 0.10888  min ratio 0.10832 at 39366  target123080 0.10853
+  d=35  avg ratio 2.2571  min ratio 2.2482 at 192456  target123080 2.2517
+  d=36  avg ratio 46.791  min ratio 46.65 at 1458  target123080 46.705
+  d=37  avg ratio 970  min ratio 967.78 at 15309  target123080 968.65
+  d=38  avg ratio 20109  min ratio 20074 at 15309  target123080 20087
+rc=0 wall=6.752127014s peakRSS_kB=592432
+fiber F = 2.014392e+39
+== BTM  generators/axis rows (cost: r0 r1 r2 r3)
+   1: 9 3 3 3
+   2: 6 12 13 12
+   3: 0 1 0 1
+  d=27  avg ratio 0.0010588  min ratio 0.00021579 at 926240  target123080 0.0002688
+  d=28  avg ratio 0.040499  min ratio 0.0095256 at 2486935  target123080 0.011666
+  d=29  avg ratio 1.5491  min ratio 0.41479 at 627623  target123080 0.50019
+  d=30  avg ratio 59.255  min ratio 17.844 at 3225314  target123080 21.217
+  d=31  avg ratio 2266.6  min ratio 759.31 at 1453345  target123080 891.3
+  d=32  avg ratio 86699  min ratio 31997 at 3295189  target123080 37120
+rc=0 wall=6.948771136s peakRSS_kB=592360
