@@ -28,3 +28,28 @@
 * CLAUDE_CHECKPOINT_002 added. Checkpoint 001 is kept, with a superseded banner
   and its body unchanged.
 * History preserved: the corrections are a new commit on top of `be0cf12`.
+
+## 2026-12-24 (session 2, CLAUDE_CHECKPOINT_003)
+* Migration:
+  * The new managed branch `claude/laughing-noether-nt00ft` was fast-forwarded
+    from `c905536` to the checkpoint-002 commit `a83cadb`.
+  * The old branch `claude/exciting-meitner-npfw3n` and PR #1 were left
+    untouched.
+* CLAUDE_EXP_007 (exact corner × wing-sign census; it also supplies the exact
+  OBTM table planned as EXP_008).
+* CLAUDE_EXP_004 (exact labeled-group ball, sampling), CLAUDE_EXP_005
+  (certificates CLAUDE_CERT_001/002 with independent verification) and
+  CLAUDE_EXP_006 (pruned-language growth).
+* FA_003 (wing sign), FA_004 (relation pruning, OBTM 36) and FA_005 (relation
+  pruning, BTM 31) were added.
+* PROOF_LEDGER:
+  * CONJ_001 is certified;
+  * RESULT_001/002 are now exact;
+  * new results RESULT_003b and RESULT_008–013;
+  * new conjectures CONJ_003/004.
+* OPEN_PROBLEMS was rewritten with statuses: OP-3, OP-4 and OP-5 are closed and
+  OP-6 is added. RESEARCH_PLAN has a status header.
+* Noted: `experiments/independent/README.md` refers to `middle.cpp` and
+  `results/middle.txt`, which are not in the repository. Nothing here depends on
+  them.
+* No file outside `research/claude-code/` was modified.

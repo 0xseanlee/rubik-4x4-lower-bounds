@@ -1,4 +1,19 @@
-# RESEARCH_PLAN — Claude branch (revised 2026-12-24 after owner priority override)
+# RESEARCH_PLAN — Claude branch (revised 2026-12-24 after owner priority override; status updated in session 2)
+
+## Status after session 2 (CLAUDE_CHECKPOINT_003)
+
+* Phase 1 (EXP_004–006) and Phase 2 (EXP_007; EXP_008 folded into EXP_007) are
+  **done**.
+* Phase 1's decision rule has fired: the pruned global count is *above* the
+  population (exactly computed: OBTM 2.05×, BTM 44.8×), not 10% below it. Phase 3
+  (exact big-integer pruned counts) is therefore **not** started.
+* Phase 3′ applies. The negative results are documented in FA_003–FA_005, with
+  CLAUDE_CONJ_003/004.
+* The remaining open directions are listed in OPEN_PROBLEMS OP-1/OP-2. None is
+  promising enough to start without an owner decision.
+
+The original plan follows unchanged.
+
 
 **Scope:** improve the strongest known lower bounds for **OBTM (35)** and
 **BTM (30, project candidate)** on the visible 4×4×4 modulo proper rotations,

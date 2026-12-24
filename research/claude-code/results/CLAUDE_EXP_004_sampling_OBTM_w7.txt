@@ -1,0 +1,14 @@
+metric OBTM  per-axis cost rows: s1=9 s2=27 s3=27
+w A_w cand_w g_w red_w minred_w vis_w | g_w/g_{w-1} A_w/A_{w-1} g_w/A_w
+1 27 27 27 0 0 0 | 27.000000 27.000000 1.000000   minred by length:
+2 567 567 567 0 0 0 | 21.000000 21.000000 1.000000   minred by length:
+3 11745 11745 11742 3 3 0 | 20.708995 20.714286 0.999745   minred by length: L3:3
+4 243486 243432 243152 280 226 0 | 20.707886 20.731034 0.998628   minred by length: L2:3 L3:12 L4:211
+5 5047596 5041422 5027471 13951 9305 0 | 20.676248 20.730539 0.996013   minred by length: L3:366 L4:3327 L5:5612
+6 104639202 104258754 103859254 399500 157943 0 | 20.658350 20.730503 0.992546   minred by length: L3:2328 L4:8667 L5:124446 L6:22502
+sampling weight 7: exact candidate count 2154080214 (strata: k1=1869466572 k2=271483434 k3=13130208)
+samples 2000000: reducible 8384 (element at weight <= 6: 2210; same-weight smaller word: 6174), minimal reducible 1512
+estimate g_7 = 2.145050e+09 +- 9.84e+04 ; g_7/g_6 = 20.65343 +- 0.00095 ; minred_7 = 1.6285e+06 +- 4.19e+04
+consistency checks performed: 488991753 (corner and wing sticker assignments are functions of the key)
+tables: group 2^28 slots (est 109942624), visible 2^1 slots
+rc=0 wall=330.008234379s peakRSS_kB=5511456
