@@ -1,0 +1,35 @@
+# CHECKPOINT (pointer)
+
+Latest: **CLAUDE_CHECKPOINT_001** → `checkpoints/CLAUDE_CHECKPOINT_001.md`
+Branch: `claude/exciting-meitner-npfw3n` · base commit `c905536`
+Checkpoint commit: (filled in by the follow-up commit)
+
+## Digests
+```
+f91722d28e0ea6b4def3e376640ba40a71fd4ad791c06e6ed8d50aa29e28c190  ./BASELINE_AUDIT.md
+c1dbd2be946d276c6c5cfb6b8f75054fbe850be170f54b9ca9879468af658b8e  ./CHANGELOG.md
+b0d8f19b71b5c96e6882da55a4a4bb7b95e45f62a7a12922b7178531f7c0f2e8  ./CURRENT_STATE.md
+6adcfb99603e269e0244276cdc48b80295583fbc399a469acf6f592c59c5a340  ./ENVIRONMENT.md
+5989ccef5377a62a4338c167e4693178ca3b1624cf196e42f2fbeb105f8b424d  ./EXPERIMENT_LOG.md
+05fc4b09be86df5f88a986230009720d25c2b53e3706ba93106b91ab25fb41dd  ./OPEN_PROBLEMS.md
+c7911e04f45086740d1d9bfaf7b6a30c0553a5ef42ee99ee86783ac6db6252d0  ./PROOF_LEDGER.md
+5ac2380050b3c23942988e82f9b4959a1fafc10a6ed641e41733e54df62d812b  ./README.md
+ba736aa2a9a0c07316eb85c275f874590f525a7f855b9c06f094561c41b07e6e  ./RESEARCH_PLAN.md
+9cdef33119fecc7b131bc582361e994d99f99d95ca02c197518b57597b30e148  ./certificates/README.md
+02e3fd0c477b471d2bdbee5e9e72a153c5235b8d0e64beaf3d49e272968a20ee  ./experiments/exp001_margins/README.md
+7f4cea9d83460f3e2c0c38f8e36da479d912c7a3a654b3ca59d356a6753ee0e1  ./experiments/exp001_margins/margins.cpp
+929d5cf6baaab2b460865a9c2193e7496f9c08675b203cb75154665b53d57803  ./experiments/exp001_margins/peak.sh
+f2997c878a211db028bd29604ed97edf353071785fe21360ff98ae27ef325aa3  ./experiments/exp002_baseline_rerun/README.md
+b57a9ee1aeeb1ed68cc48cb0fab679a2bdf5abed2d306944ea576b205147f3ad  ./experiments/exp003_shallow_redundancy/redundancy.py
+ecca572b9b11f3cc1bb7dcb7280b9268d942eaba3c6ec8fba47a3dca9ccd731f  ./failed-approaches/FA_001_corner_conditioning_OBTM36.md
+0274e84f7939a17937c7a6d5c26c72a754443e50892f22c8dfa13b547cf62f08  ./failed-approaches/FA_002_corner_conditioning_BTM31.md
+8fc13fa420c1f4c1fec315d8c0fd855aa0736e6c79fbd4faf529afbbb5b065c6  ./formalization/README.md
+30e2ea4b8be526aca27cd2934a7c5ea25cd1871ddb8b89d5a4a736a9e9fe0b43  ./literature/README.md
+bd550ec21f6d673c0b9cf33cd12dbe0fbcfb7b51cc97a615b1a0884481edc489  ./proofs/CLAUDE_PROOF_001_reduced_factor_covering.md
+5b00ece40f2bb39997b0b10ff7dc17e40b7db8bb4704d7abc66f0df94c597d5d  ./proofs/CLAUDE_PROOF_002_wing_sign_refinement.md
+c683753828681c32e70dd86cad7881738342edeb53a1a80d5f280c3dd8d01f48  ./results/CLAUDE_EXP_001_margins.txt
+3d93c10b97f699a027453c6e6a9c5a341e46e104d9f391049898bbbfb693f741  ./results/CLAUDE_EXP_001_obtm_btm_rerun_OMP2.txt
+15d803bf1a2b6798a416a94b22448fd7732ab1a06c32e194360e3c64fbe7b7aa  ./results/CLAUDE_EXP_002_baseline_verify.log
+e687a83800a9174117416ba88c59203d6a32c8199ad4f56e7b892c6b61771f08  ./results/CLAUDE_EXP_003_shallow_redundancy.txt
+80db0129076a831f78cc15bb56bc9bcfb89837c0ef6962f5c5b115d3c553625f  ./verification/README.md
+```
