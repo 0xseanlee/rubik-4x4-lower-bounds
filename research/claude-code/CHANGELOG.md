@@ -97,3 +97,12 @@
 * No existing file outside `research/claude-code/` was modified. PR #1 and PR #2 were not
   merged.
 
+## 2026-12-25 (formal verification of SSQTM ≥ 38)
+
+* CLAUDE_AUDIT_004: Gemini's Lean proof of SSQTM ≥ 38 passed the clean build, the axiom audit,
+  the independent kernels and the model review. It is proposed for the formal repository in
+  its PR #1.
+* CLAUDE_EXP_015: the 5103-class quotient of that proof does not certify SSTM ≥ 33, BTM ≥ 30 or
+  OBTM ≥ 36.
+* No existing file outside `research/claude-code/` was modified. PR #1 and PR #2 of this
+  repository were not merged.

@@ -390,3 +390,10 @@ inflated.
 
 * The corner distribution equals the 2×2×2 half-turn distribution.
 * Status: COMPUTATIONALLY CERTIFIED.
+
+## CLAUDE_EXP_015 — the 5103-class corner quotient in other metrics
+
+* Files: `experiments/exp015_quotient5103/` (programs and `output.txt`). About 17 s.
+* Exact integers. The smallest words/population ratio is 1.24117 for SSTM 33, 1.00952 for BTM 30 and
+  2.25569 for OBTM 36, so none is certified. SSQTM 38 has 0.95869. See
+  `verification/CLAUDE_AUDIT_004_ssqtm38_lean.md`.

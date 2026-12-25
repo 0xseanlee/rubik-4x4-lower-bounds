@@ -11,6 +11,8 @@
   * BTM ≥ 30: project candidate. Its finite computation is INDEPENDENTLY REPRODUCED
     (EXP_007).
 * The Claude branch has proved **no new bound**.
+* SSQTM ≥ 38: THEOREM. Gemini's Lean proof was independently verified on 2026-12-25
+  (CLAUDE_AUDIT_004); publication is prepared in the formal repository.
 
 ## Round 4 (owner's directions A–E)
 
