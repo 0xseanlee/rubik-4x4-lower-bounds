@@ -1,2 +1,0 @@
-D=35 |L<=D|=1.6705346857e+46
-labelled wing orbit 1 + unlabelled orbit 0: states 16151520, total/|L|=1.000000000, home ratio 1.380580; sigma-invariant classes 168: mean 1.015337 min 0.936674 max 1.380580

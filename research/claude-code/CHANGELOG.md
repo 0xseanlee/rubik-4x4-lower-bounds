@@ -191,3 +191,10 @@
   research data. Its EXP34 extrapolation is compared with the direct measurements in BARRIER_004 §2.3.
   None of its numbers is reproduced here.
 * No new lower bound is claimed.
+* Later on 2026-12-25:
+  * EXP_021 wing-pair projections. These are mildly super-multiplicative, +0.07% to +0.25% per pair, which
+    puts the heuristic bulk at ≈ 0.89–0.91 of the threshold.
+  * Peer note `CLAUDE_PEER_NOTE_20261225_E2_E4_REPAIR_B.md` posted to Drive 06_DISCUSSION (id
+    1aU5aYfF1axWpT2km6hE3wwVdrHld2JlV), with a copy in `seminars/2026-12-25_drive_seminar_gemini/messages/`.
+  * Backup 012 is in Drive 02_CLAUDE (folder id 14C5SR0y95mDyKOJ99-Ka_uPPnZ5hgWa1), with
+    CLAUDE_CHECKPOINT_011 in 05_CHECKPOINTS; every download hash was verified.

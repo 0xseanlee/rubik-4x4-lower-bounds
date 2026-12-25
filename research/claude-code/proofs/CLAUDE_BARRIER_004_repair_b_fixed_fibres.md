@@ -159,14 +159,19 @@ equals |L≤35| to 10⁻⁹ or better).
 | centres C(24,12) (2,704,156) | **1.13904** (min 0.9627, solved 3.1436) | all 8 centre σ-orbits jointly |
 | wings, 4 unlabelled orbits (2,704,156), 8 choices | 0.9888–1.0019 | no enrichment |
 | wings, 1 labelled orbit (12,144), 8 orbits | 1.0031–1.0090, mean 1.0043 | orbit 0 (near the anchor) 1.0090 |
-| wings, labelled orbit 1 + unlabelled orbit 0 (16,151,520) | 1.01534 (168 classes) | vs 1.0038 × (orbit 0 alone ≤ 1.009): about multiplicative |
+| wings, labelled orbit 1 + unlabelled orbit 0 / 2 / 3 (16,151,520 each) | 1.01534 / 1.00766 / 1.00840 (168 classes) | products of the single labelled factors: 1.0128 / 1.0069 / 1.0069; pair excess +0.07% to +0.25% |
 
 **Heuristic product for the best fibres** (independence assumed; HEURISTIC):
 
   ρ × 0.9976 (corner) × 1.1390 (centres) × 1.0043⁸ (wings, per orbit) ≈ 2.66 < 3,
 
-that is, 0.885 of the threshold. The spike lower bound (§2.2) takes another 0.011–0.036. That leaves a margin of
-about 8–10% for:
+that is, 0.885 of the threshold.
+
+The wing pairs are slightly super-multiplicative. If an excess of about +0.1% compounded over all 28 orbit pairs,
+the bulk would be ≈ 2.74, or 0.91 of the threshold. The second orbit in these pairs is unlabelled, so fully
+labelled pairs could show more.
+
+The spike lower bound (§2.2) takes another 0.011–0.036. That leaves a margin of roughly 5–10% for:
 * the unknown spike factor;
 * joint wing–centre modes;
 * all higher-order structure.
