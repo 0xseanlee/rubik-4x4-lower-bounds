@@ -11,6 +11,7 @@ if not IsBound(PARTS) then PARTS:=1; PART:=0; fi;       # split the classes of P
 Print("orders of P: ", List(ccs, c->Size(Representative(c))), "\n");
 for ci in Filtered([1..Length(ccs)], i-> i mod PARTS = PART) do
   P := Representative(ccs[ci]); gP := SmallGeneratingSet(P);
+  if IsBound(SKIPTRIVIAL) and Size(P)=1 then Print("trivial P skipped (its indices are 5040*3^k)\n"); continue; fi;
   if Length(gP)=0 then M := GModuleByMats([], 6, GF(3)); else
     M := GModuleByMats(List(gP, g-> List(pc, b-> vec(b^g))), GF(3)); fi;
   all := MTX.BasesSubmodules(M); nsub := nsub + Length(all);
