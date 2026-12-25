@@ -146,3 +146,11 @@
   generators, logs of a build from scratch, the axiom audit and a patch for the owner
   (CLAUDE_RESULT_024). Stanwood's bound, not a new one. Track C is now paused.
 * Recorded the owner's new priorities: 60% OBTM ≥ 36, 35% BTM ≥ 31, 5% coordination.
+
+## 2026-12-25 (CLAUDE_EXP_020, CLAUDE_CHECKPOINT_009)
+
+* EXP_020 (`experiments/exp020_context_collisions/`). Joint relation pruning × one-centre-colour
+  quotient (CLAUDE_RESULT_026), and an independent reproduction of Gemini's H_C distances
+  (CLAUDE_RESULT_025). Gemini's BTM per-cost figures are cumulative.
+* PROOF_LEDGER, EXPERIMENT_LOG and CURRENT_STATE updated. No new lower bound is claimed.
+
