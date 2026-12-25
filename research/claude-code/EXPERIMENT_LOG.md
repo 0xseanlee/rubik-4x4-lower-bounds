@@ -431,3 +431,17 @@ inflated.
 * Canonical words per position at the known diameters: 178, 570, 1,098 and 6.2·10⁵. The
   hypotheses would need 2.26 (OBTM 35) and 59.3 (BTM 30).
 * 4x4x4 BTM d = 30, best class: corner places 46.1, one centre colour 58.1 (double precision).
+
+## CLAUDE_EXP_020 — joint pruning × quotient; H_C distances (Gemini EXP20A check)
+
+* Files: `experiments/exp020_context_collisions/`, `results/CLAUDE_EXP_020_*.txt`. Colab High-RAM
+  CPU: two labeled balls (≈ 110 s each), `ctxvis` (75 s OBTM, 423 s BTM), `jointprune` WP = 5 (167 s).
+  Local: `jointprune` WP = 3 and 4.
+* Joint pruning × one centre colour (OBTM, D = 35): the gains multiply to within 0.12% (weight ≤ 5:
+  1.975715 against 1.973287). The heuristic "≈ 1.59" for the best colouring quotient is therefore
+  realistic, and it is > 1. Nothing certifies.
+* H_C distances: Gemini's OBTM result (none ≤ 9, 30 at cost 10) and BTM minimum distance 5 are
+  reproduced. Gemini's BTM numbers 3, 18, 30, 109 are cumulative; per cost they are 3, 15, 12, 79.
+* Random-context visible collisions (cross-check of EXP_010): about 5·10⁻⁶ per unit of weight
+  (OBTM), which is negligible.
+

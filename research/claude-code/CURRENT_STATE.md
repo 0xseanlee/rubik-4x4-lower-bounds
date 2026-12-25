@@ -7,8 +7,11 @@
 * **Track C is paused at a safe checkpoint.** SSTM ≥ 33 passes the Lean kernel with the three
   standard axioms (CLAUDE_RESULT_024, `formalization/sstm33/`). It is not a new bound, not
   published and not merged. The steps to resume are in that folder's README.
-* **Now running:** EXP_020, the joint computation of colouring quotient × relation pruning. The
-  ratio "about 1.59" quoted below was only a product of two separate results; EXP_020 measures it.
+* **EXP_020 done.** It computed colouring quotient × relation pruning jointly, for one centre
+  colour and relations of weight ≤ 5. The gains multiply to within 0.12%, so "about 1.59" (a
+  product of two separate results) is a realistic estimate of the joint value. It is above 1 and
+  certifies nothing. The full joint computation (1.2·10¹³ states per layer) is out of reach.
+  Gemini's H_C distances are reproduced (CLAUDE_RESULT_025); its BTM figures are cumulative.
 * No new lower bound is claimed.
 
 ## Phase IV (owner's directive after CLAUDE_BACKUP_007)
