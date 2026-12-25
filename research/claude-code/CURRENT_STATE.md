@@ -17,6 +17,13 @@
   square-root cancellation. A counting certificate for OBTM 36 needs a class at ≤ 0.49 of the mean
   density; the best known holds 0.777. For BTM 31 a further factor of about 0.074 beyond the
   corner partition is needed. No feasible route below 1 is known for either target.
+* **Seminar with Gemini (Drive, 2026-12-25; FA_011, `seminars/2026-12-25_drive_seminar_gemini/`).**
+  * Gemini's C3-Burnside certificate is refuted on all of Fix, on Fix∖{e} and on the parity
+    class: the identity alone receives ≥ 7.5·10¹⁸ words (CLAUDE_RESULT_027), and short
+    octant-rigid lifts add ≥ 4.65·10¹⁶ (CLAUDE_RESULT_028).
+  * Weighted-move tails give no certificate (partition triviality, CLAUDE_RESULT_029).
+  * Gemini's repair on a σ-fixed corner fibre is a valid conditional theorem. Its hypothesis is
+    open, with no proof route (OP-1 route 5).
 * No new lower bound is claimed.
 
 ## Phase IV (owner's directive after CLAUDE_BACKUP_007)

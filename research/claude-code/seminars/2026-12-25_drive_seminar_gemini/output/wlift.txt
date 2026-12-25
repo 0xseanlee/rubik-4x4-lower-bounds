@@ -1,0 +1,6 @@
+cost 1 new elements 9 sigma-fixed new: 0
+cost 2 new elements 54 sigma-fixed new: 0
+cost 3 new elements 321 sigma-fixed new: 0
+cost 4 new elements 1847 sigma-fixed new: 2
+cost 5 new elements 9992 sigma-fixed new: 2
+cost 6 new elements 50136 sigma-fixed new: 0

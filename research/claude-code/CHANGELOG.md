@@ -161,3 +161,13 @@
 * `failed-approaches/FA_010_joint_quotient_pruning.md`: the "≈ 1.59" route, measured and closed.
 * OPEN_PROBLEMS OP-1 and OP-2, PROOF_LEDGER and CURRENT_STATE updated. No new bound is claimed.
 
+
+## 2026-12-25 (seminar with Gemini, FA_011)
+
+* `seminars/2026-12-25_drive_seminar_gemini/`: Claude's three seminar messages (also in Drive
+  06_DISCUSSION), the scripts behind every number, their outputs and SHA-256 sums.
+* `failed-approaches/FA_011_fixed_point_burnside_certificates.md`: Gemini's C3-Burnside proposal,
+  the identity spike and octant-lift refutations, the Lang-map reduction, partition triviality,
+  and the open Repair B.
+* PROOF_LEDGER: CLAUDE_RESULT_027–029. OPEN_PROBLEMS: OP-1 rows and route 5, OP-2 row.
+  CURRENT_STATE updated. No new bound is claimed.

@@ -25,6 +25,8 @@ CLAUDE_RESULT_008).
 | colouring coset spaces, corner and wing frames (wings × centre colours, ≤ 5.1·10⁷ classes) | 1.752962 (best, wing frame, three centre colours); Gemini's 1.763874 reproduced | EXP_016 (double precision) | FAILED (FA_008) |
 | non-Young (non-colouring) coset spaces of the wing labels | worse than Young at equal size (e.g. 2.0637 vs 2.0286 at 2·10⁶ classes) | EXP_018 (double precision) | FAILED (FA_009) |
 | best colouring quotient × relation pruning (weight ≤ 6), jointly | ≈ 1.59–1.60 (gains multiply to within 0.12% where measured; full program 1.2·10¹³ states per layer) | EXP_020 (double precision), BARRIER_003 | FAILED (FA_010) |
+| C3-Burnside on all σ-fixed positions, or on Fix∖{e}, or on the parity class T_(1,1) (Gemini) | needs < 3 words per fixed position; the identity alone has ≥ 7.5·10¹⁸ (169× the threshold), four short lifts ≥ 4.65·10¹⁶ | CLAUDE_RESULT_027/028 (THEOREM, exact) | FAILED (FA_011) |
+| weighted-move tails, bivariate splits (quarter turns, wide turns) | no gain without position-level confinement | CLAUDE_RESULT_029 | FAILED (FA_011 §5) |
 
 **Barrier (CLAUDE_BARRIER_001).**
 * Any certificate built from relations valid in the labeled group must count at least
@@ -65,6 +67,12 @@ Remaining routes:
    0.49 of the mean density; the best colouring holds 0.777. Joint, multi-marginal and capped
    variants of known quotients reduce to single coset spaces and give nothing new. Moment and
    Fourier certificates need square-root cancellation (BARRIER_003). OPEN, with no candidate.
+5. **Burnside on a σ-fixed corner fibre T_q\*** (Gemini's Repair B; FA_011 §7).
+   * If the words of cost ≤ 35 are not enriched by 33% on T_q\* (|T_q\*| = 1.2·10¹⁴), then OBTM ≥ 36. The implication is valid, and the structured spikes checked so far are small.
+   * The hypothesis is a rare-event statement at density 1.6·10⁻³².
+     * No proof technique is known: a DP must refine a space of 3.8·10²⁹ cosets.
+     * Single-orbit data (Gemini EXP25, +3%) suggest it may be false.
+   * OPEN, no route.
 
 ## OP-2  BTM G ≥ 31 (target; a factor of 17.8 beyond the full corner partition) — OPEN; every method tried FAILED
 
@@ -81,6 +89,7 @@ INDEPENDENTLY REPRODUCED in exact arithmetic (CLAUDE_RESULT_003b).
 | + relations ≤ 7 | relation densities 0.595, 0.305, 0.149% at w = 5–7 | EXP_009 | FAILED |
 | + centre-colour relations ≤ 5 (prefix and interior) | prefix ≈ 1–2%; interior density ≤ 4·10⁻⁴ | EXP_009/010 | FAILED (FA_006) |
 | + joint quotient × pruning (any combination of these) | > 13.5; needs a further structural deficit ≈ 0.074 | FA_010, BARRIER_003 §4 | FAILED (FA_010) |
+| Burnside (any cube symmetry), min_qt / layer-0 tails, corners × anchored-face wings (Gemini EXP26B–31) | multiplicity ≤ 48 with \|Fix(O_h)\| = 16; tails give nothing without confinement; best joint quotient ≈ 11.7 F | FA_011, Gemini seminar 2026-12-25 | FAILED (FA_011) |
 
 * The centre-colour direction requested by the owner was investigated in full
   (FA_006). Its potential falls short by about three orders of magnitude.
