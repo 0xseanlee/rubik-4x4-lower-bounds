@@ -7,7 +7,9 @@ Read("common.g");
 out := OUTFILE; PrintTo(out, "");
 ccs := ConjugacyClassesSubgroups(Q); n := 0; nsub := 0;
 row := g -> JoinStringsWithSeparator(List(toRD(g),String)," ");
-for ci in [1..Length(ccs)] do
+if not IsBound(PARTS) then PARTS:=1; PART:=0; fi;       # split the classes of P over PARTS processes
+Print("orders of P: ", List(ccs, c->Size(Representative(c))), "\n");
+for ci in Filtered([1..Length(ccs)], i-> i mod PARTS = PART) do
   P := Representative(ccs[ci]); gP := SmallGeneratingSet(P);
   if Length(gP)=0 then M := GModuleByMats([], 6, GF(3)); else
     M := GModuleByMats(List(gP, g-> List(pc, b-> vec(b^g))), GF(3)); fi;
