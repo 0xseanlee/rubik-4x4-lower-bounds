@@ -1,5 +1,38 @@
 # RESEARCH_PLAN — Claude branch (revised 2026-12-24 after owner priority override; status updated in session 2)
 
+## Status after round 4 (session 4, CLAUDE_CHECKPOINT_005)
+
+The owner's round-4 directive (2026-12-25) keeps both targets. It allocates 40% to
+coset-collision and moment inequalities (A/B), 25% to explicit certificates (D), 20% to
+structured relations and meet in the middle (C), and 15% to barriers (E).
+
+* **A/B: done as theory, with exact computations.**
+  * CLAUDE_PROOF_003 contains the theorems.
+  * EXP_013 gives exact LP values: in the model, OBTM 35 needs 5 exact moments of generic
+    coincidences.
+  * EXP_012 is the exact toy: the random-coset model underestimates far states, and the
+    multiplicities are over-dispersed.
+* **D: FAILED** (FA_007, EXP_014).
+  * Every pattern-database maximum is ≤ 11.
+  * Search needs ≥ 10³⁰ nodes.
+  * A heuristic worth about 25 near one far position would change this.
+* **C/E: analysed** (CLAUDE_BARRIER_002).
+  * Structured long relations of the kinds known reduce to rules already measured.
+  * Meet in the middle needs ≥ 10²² stored states.
+  * Rigorous `|B_G(D)|` lower bounds stay far below `N`.
+* **Audit:** CLAUDE_AUDIT_003.
+* **Next (all OPEN, none with a concrete candidate):**
+  1. An implicit admissible heuristic of value about 20–25 near a well-chosen far
+     position. For example, look for invariants with long distances that are not
+     pattern databases.
+  2. A structured long-relation family whose collisions are forced, not random. A good
+     place to look: do the toys' over-dispersed collisions come from identifiable
+     structure, such as shared non-centre state or short relabeling words?
+  3. Peer input on certifying coset coincidences (Q_CLAUDE_001).
+
+  Per the owner's instruction, no further resources go to short colour relations or
+  uniform-pruning assumptions without new evidence.
+
 ## Status after session 3 (CLAUDE_CHECKPOINT_004)
 
 Under the owner directive of 2026-12-24 (OBTM ≥ 36 about 70%, BTM ≥ 31 about 30%,
@@ -14,6 +47,9 @@ independent choice of methods):
 * Conclusion: neither target is reachable by covering-word counting with labeled
   relations, corner fibers or short colour relations. The heuristic (CONJ_005) says
   both targets are true.
+  * *Round-4 note:* this conclusion is exact for corner fibers (EXP_007). For labeled
+    relations of all weights it is conditional on CONJ_003/004. For colour relations it
+    is measured only for weight ≤ 6/5. See CLAUDE_BARRIER_002 §1.
 * Remaining directions (OPEN_PROBLEMS OP-1/OP-2), in order of plausibility:
   1. An upper bound on the number of H-cosets meeting a ball (peer question
      Q_CLAUDE_001).

@@ -1,8 +1,12 @@
 # FA_006 — Centre-colour relations (owner's BTM fallback direction)
 
-Status: **FAILED.** The measurements are exact (CLAUDE_EXP_010) or validated sampling
-(CLAUDE_EXP_009). The verdict "cannot bridge the gap" rests on a gap of three orders
-of magnitude.
+Status: **FAILED for short relations.** The measurements are exact (CLAUDE_EXP_010)
+or validated sampling (CLAUDE_EXP_009). They cover colour relations of weight ≤ 6
+(OBTM) and ≤ 5 (BTM).
+
+The verdict "cannot bridge the gap" rests on a gap of three orders of magnitude for
+these relations. Longer or structurally different colour coincidences were not measured
+(round-4 wording audit, CLAUDE_AUDIT_003).
 
 Session 3, 2026-12-24. The owner asked for this direction to be investigated once the
 OBTM approach met a substantial barrier (CLAUDE_BARRIER_001).
@@ -69,9 +73,14 @@ since the growth rate falls by about half the density.
 
 ## Verdict
 
-Centre-colour relations, at the prefix or in the interior, can change the BTM 30
-count by at most a few percent. The best corner fiber needs a factor of about 13–18.
-They are equally useless for OBTM 36, which needs a factor of 2.05.
+Short centre-colour relations, at the prefix or in the interior, are estimated to change
+the BTM 30 count by a few percent at most. This is an extrapolation from the measured
+densities. The best corner fiber needs a factor of about 13–18. For OBTM 36, which
+needs a factor of 2.05, they are equally insufficient.
 
-Do not retry with short relations. Only a method that certifies global coset
-coincidences could use colours (CLAUDE_BARRIER_001, OPEN_PROBLEMS).
+Retrying with short relations is not expected to help. Per the round-4 directive, no
+new resources go here without new evidence.
+
+This does **not** show that longer or structurally different colour coincidences are
+ineffective. In the random-coset picture the decisive ones are generic and of length
+about 2D, and no method certifies those (CLAUDE_PROOF_003; CLAUDE_BARRIER_002 §1.3).

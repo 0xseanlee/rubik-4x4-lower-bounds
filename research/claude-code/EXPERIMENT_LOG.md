@@ -322,3 +322,71 @@ The random-context density is `Σ_y min(1, Σ_z P_mono)/λ^w`:
   06_DISCUSSION. It asks Astra and Gemini NEON for any rigorous technique that bounds
   the number of `H`-cosets meeting a ball. Research continues without waiting.
 * The folder was otherwise empty when checked at 16:30 and 17:07 UTC.
+
+# Round 4 (session 4, 2026-12-25)
+
+Machine: 4 cores, 15 GB RAM. Several jobs shared the CPU, so the wall times are
+inflated.
+
+## Audit runs of EXP_009 (CLAUDE_AUDIT_003)
+
+* Source: `experiments/exp009_shells_colour/ballx.cpp`, patched:
+  * new `AUDIT` mode;
+  * word-length guard fixed to `Wt ≤ 6`;
+  * `isLeast` and `isVisLeast` now report the code path.
+* Regression in normal mode, `BTM 3 3 … 20000 20000 5000 7`: output identical to the
+  session-3 binary apart from timings; minred file byte-identical.
+* `OBTM 3 3 au_o3 0 300000 0 11 AUDIT` (8 min):
+  * weight 4: all 243,432 candidates, 0 mismatches;
+  * weight 5: 300,000 of 5,037,876 candidates, 0 mismatches.
+* `BTM 2 2 au_b2 0 200000 0 11 AUDIT`:
+  * weight 3: all 79,170 candidates, 0 mismatches;
+  * weight 4: 200,000 of 3,017,088 candidates, 0 mismatches (5 min).
+* An exhaustive OBTM weight-5 audit was started and stopped after about 40 CPU-minutes
+  (estimated 3 CPU-hours). Its weight-4 part, identical to the above, is kept.
+* Status: COMPUTATIONALLY CERTIFIED for these radii. This is not independent
+  reproduction, because it is the same code.
+
+## CLAUDE_EXP_012 — exact toy collision testbed
+
+* Source: `experiments/exp012_collision_toy/toy.cpp`. The labeled level is
+  corner permutation × 4 labeled centres of colour 1 (1,285,320,960 states). The
+  coloured level is unordered, with 53,555,040 states.
+* `toy OBTM 1`: 12.3 min wall time. `toy BTM 1`: 15.5 min.
+  * Both report 600,000 action checks OK, and every labeled state is reached.
+  * Labeled/coloured eccentricities: OBTM 10/9, BTM 9/8.
+* `analyze_toy.py` gives exact dispersion and the exact LP on the exact moments.
+* Headline numbers:
+  * OBTM D = 7, μ = 3.36: 14.6% uncovered, against 3.5% for Poisson and 6.2% for the
+    per-fiber independent model;
+  * OBTM D = 8: 448 uncovered, against 1.8 for Poisson;
+  * BTM D = 7, μ = 13.7: 1.58% uncovered, against 1.1·10⁻⁶ for Poisson;
+  * Var/Mean up to 2.27 (OBTM) and 7.00 (BTM);
+  * the first LP order that certifies is 5, 17 and 10 respectively.
+* Status: COMPUTATIONALLY CERTIFIED (toy); EXPERIMENTAL EVIDENCE for the cube.
+
+## CLAUDE_EXP_013 — exact LP for moment certificates
+
+* `moment_lp.py`, `partner_requirement.py`. They use an exact rational simplex and run
+  in under 1 minute.
+* A first attempt with scipy's floating-point LP gave values violating a valid
+  Bonferroni bound at r ≥ 7. It was discarded and replaced.
+* Results: CLAUDE_PROOF_003 §5.
+* Status: COMPUTATIONALLY CERTIFIED for the heuristic Poisson inputs.
+
+## CLAUDE_EXP_014 — exact quotient (pattern-database) eccentricities
+
+* `quot.cpp`. Its modes are CORNER, CENTRE k and WING k. Outputs:
+  `results/CLAUDE_EXP_014_quotients.txt`.
+* A first draft asserted a false wing reference-facelet invariant; the program
+  detected the failure, and the check was replaced by the correct position-action check.
+* Timings: OBTM CENTRE 2 took 5.9 min, and WING 6 took 3.6 min.
+* Results:
+
+  | | corners | 1 colour | 2 colours | 3 wings | 4 wings | 5 wings | 6 wings |
+  |---|---|---|---|---|---|---|---|
+  | OBTM | 11 | 6 | 10 | 7 | 8 | 9 | 10 |
+  | BTM | 11 | 5 | 8 | 7 | 7 | 8 | 9 |
+
+* The corner distribution equals the 2×2×2 half-turn distribution.
+* Status: COMPUTATIONALLY CERTIFIED.

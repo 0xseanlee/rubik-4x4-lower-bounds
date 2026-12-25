@@ -167,3 +167,16 @@ g++ -O3 -march=native -fopenmp -std=c++17 ballx.cpp -o ballx
 
 The default seed is 20261224. The production outputs are in
 `../../results/CLAUDE_EXP_009_010_*.txt`.
+
+### Round 4 changes (session 4, 2026-12-25; CLAUDE_AUDIT_003)
+
+* **Audit mode.** A trailing argument `AUDIT` builds the exact tables to `Wt+2`. It runs
+  the tests with radius `Wt`, ignoring entries of weight `> Wt`, and compares each
+  verdict with the ground truth. `NA` and `NB` are then sample sizes per phase; 0 means
+  all candidates.
+* `isLeast` and `isVisLeast` are now wrappers over `leastCode` and `visCode`, which
+  report the path that found a witness. Their verdicts are unchanged.
+* **Guard fixed.** The guard is now `Wt ≤ 6` (it was `W ≤ 7`). Phase B builds words of
+  up to `Wt+2` syllables, and the word code holds 8.
+* **Regression.** In normal mode the output is identical to the session-3 binary,
+  checked on BTM W = 3 with seed 7.

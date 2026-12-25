@@ -158,7 +158,12 @@ static uint64_t monoCount(const vector<int>& cyc){
 int main(int argc,char**argv){
   if(argc<8){ fprintf(stderr,"usage: %s OBTM|BTM W VW out_prefix NA NB NBV [seed]\n",argv[0]); return 2; }
   string metric=argv[1]; int W=atoi(argv[2]), VW=atoi(argv[3]); string out=argv[4]; long NA=atol(argv[5]), NB=atol(argv[6]), NBV=atol(argv[7]); uint64_t SEED=argc>8?strtoull(argv[8],0,10):20261224ULL; if(VW!=W){ fprintf(stderr,"this program needs VW==W\n"); return 2; }
-  if(W>7){ fprintf(stderr,"W<=7 (word code limit)\n"); return 2; }
+  // AUDIT mode (session 4): the tests run with radius Wt = W, but the tables are built exactly to
+  // W+2, so that every verdict can be compared with the ground truth.  Lookups used by the tests
+  // ignore table entries of weight > Wt.  NA/NB = 0 means "all candidates", otherwise a uniform sample.
+  bool AUDIT = argc>9 && string(argv[9])=="AUDIT"; const int Wt=W; if(AUDIT){ W=Wt+2; VW=W; }
+  // words are packed 8 syllables per uint64_t: phase B builds words of length <= Wt+2
+  if(Wt>6 || W>7){ fprintf(stderr,"Wt<=6 and build radius <=7 (word code limit)\n"); return 2; }
   buildStickers(); buildPieces();
   for(int c=1;c<8;c++){ int n=0; for(auto&s:S) if(s.type==0 && cornerPiece[s.local]==c && s.ax!=0) cornerOther[c][n++]=s.local; if(n!=2) abort(); }
   memset(wingSeen,-1,sizeof wingSeen); memset(cornerSeen,-1,sizeof cornerSeen);
@@ -242,7 +247,7 @@ int main(int argc,char**argv){
   auto range=[&](int w){ return make_pair(blk[w][w>0?1:0].first, blk[w][w].second); };
 
   // ================= EXP_010: centre-colour relation potential =================
-  {
+  if(!AUDIT){
     if(n>=(1ull<<27)) abort();
     vector<uint64_t> hv(n);
     #pragma omp parallel for schedule(static)
@@ -297,37 +302,43 @@ int main(int argc,char**argv){
 
   // ================= EXP_009: exact tests =================
   auto lookupG=[&](const State& s)->long{ Key k; if(!makeKeyRO(s,k,nullptr)) return -1; long r=G.find(k); if(r<0) return -1;
-    if(!(replay(G.rec[r].word)==s)){ fprintf(stderr,"G verify failed\n"); abort(); } return r; };
+    if(!(replay(G.rec[r].word)==s)){ fprintf(stderr,"G verify failed\n"); abort(); } if(wweight(G.rec[r].word)>Wt) return -1; return r; };
   auto visEq=[&](const State& a,const State& b){ if(memcmp(a.c,b.c,24)||memcmp(a.w,b.w,48)) return false; for(int q=0;q<24;q++) if(centerColor[a.z[q]]!=centerColor[b.z[q]]) return false; return true; };
   auto lookupV=[&](const State& s)->long{ Key k, vk; if(!makeKeyRO(s,k,&vk)) return -1; long r=V.find(vk); if(r<0) return -1;
-    if(!visEq(replay(V.rec[r].word),s)){ fprintf(stderr,"V verify failed\n"); abort(); } return r; };
+    if(!visEq(replay(V.rec[r].word),s)){ fprintf(stderr,"V verify failed\n"); abort(); } if(wweight(V.rec[r].word)>Wt) return -1; return r; };
   auto lessW=[&](uint64_t z,uint64_t y){ int wz=wweight(z), wy=wweight(y); if(wz!=wy) return wz<wy; int lz=wlen(z), ly=wlen(y); if(lz!=ly) return lz<ly; return lexcmp(z,y)<0; };
   // y least?  valid for wt(y) <= W+2 (see README for the completeness argument)
-  auto isLeast=[&](uint64_t y,const State& g)->bool{
-    int wy=wweight(y); if(wy>W+2) abort();
-    long r=lookupG(g); if(r>=0) return G.rec[r].word==y; if(wy<=W){ fprintf(stderr,"element of weight <= W missing\n"); abort(); }
+  // returns 0 if y is least, otherwise the path that found a lesser witness:
+  // 1 direct lookup, 2 left peel, 3 right peel, 4 peel on both ends
+  auto leastCode=[&](uint64_t y,const State& g)->int{
+    int wy=wweight(y); if(wy>Wt+2) abort();
+    long r=lookupG(g); if(r>=0) return G.rec[r].word==y ? 0 : 1; if(wy<=Wt){ fprintf(stderr,"element of weight <= W missing\n"); abort(); }
     auto witness=[&](uint64_t z){ if(!lessW(z,y)) return false; if(!(replay(z)==g)){ fprintf(stderr,"witness verify failed\n"); abort(); } return true; };
     for(int a=0;a<189;a++){ long rr=lookupG(compose(syl[inv[a]],g)); if(rr<0) continue; uint64_t m=G.rec[rr].word; int lm=wlen(m);
-      if(!lm || sylAx[wsyl(m,0)]==sylAx[a]) continue; if(witness((m<<8)|(uint64_t)(a+1))) return false; }
+      if(!lm || sylAx[wsyl(m,0)]==sylAx[a]) continue; if(witness((m<<8)|(uint64_t)(a+1))) return 2; }
     for(int c=0;c<189;c++){ long rr=lookupG(compose(g,syl[inv[c]])); if(rr<0) continue; uint64_t m=G.rec[rr].word; int lm=wlen(m);
-      if(!lm || sylAx[wsyl(m,lm-1)]==sylAx[c]) continue; if(witness(wpush(m,lm,c))) return false; }
-    if(wy==W+2) for(int c: cost1){ State gc=compose(g,syl[inv[c]]); for(int a: cost1){ long rr=lookupG(compose(syl[inv[a]],gc)); if(rr<0) continue;
+      if(!lm || sylAx[wsyl(m,lm-1)]==sylAx[c]) continue; if(witness(wpush(m,lm,c))) return 3; }
+    if(wy==Wt+2) for(int c: cost1){ State gc=compose(g,syl[inv[c]]); for(int a: cost1){ long rr=lookupG(compose(syl[inv[a]],gc)); if(rr<0) continue;
         uint64_t m=G.rec[rr].word; int lm=wlen(m); if(!lm || sylAx[wsyl(m,0)]==sylAx[a] || sylAx[wsyl(m,lm-1)]==sylAx[c]) continue;
-        if(witness((wpush(m,lm,c)<<8)|(uint64_t)(a+1))) return false; } }
-    return true; };
+        if(witness((wpush(m,lm,c)<<8)|(uint64_t)(a+1))) return 4; } }
+    return 0; };
+  auto isLeast=[&](uint64_t y,const State& g)->bool{ return leastCode(y,g)==0; };
   // y (labeled least) visibly least?  valid for wt(y) <= VW+2
-  auto isVisLeast=[&](uint64_t y,const State& g)->bool{
-    int wy=wweight(y); if(wy>VW+2) abort();
-    long r=lookupV(g); if(r>=0) return V.rec[r].word==y; if(wy<=VW){ fprintf(stderr,"position of weight <= VW missing\n"); abort(); }
+  // 0 if y (labeled least) is visibly least; otherwise 1 direct, 2 one right peel, 3 two right peels
+  auto visCode=[&](uint64_t y,const State& g)->int{
+    int wy=wweight(y); if(wy>Wt+2) abort();
+    long r=lookupV(g); if(r>=0) return V.rec[r].word==y ? 0 : 1; if(wy<=Wt){ fprintf(stderr,"position of weight <= VW missing\n"); abort(); }
     auto witness=[&](uint64_t z){ if(!lessW(z,y)) return false; if(!visEq(replay(z),g)){ fprintf(stderr,"visible witness verify failed\n"); abort(); } return true; };
     for(int c=0;c<189;c++){ State gc=compose(g,syl[inv[c]]); long rr=lookupV(gc);
-      if(rr>=0){ uint64_t m=V.rec[rr].word; int lm=wlen(m); if(lm && sylAx[wsyl(m,lm-1)]!=sylAx[c] && witness(wpush(m,lm,c))) return false; }
-      if(wy==VW+2 && sylCost[c]==1) for(int b=0;b<189;b++){ if(sylAx[b]==sylAx[c]) continue; long r2=lookupV(compose(gc,syl[inv[b]])); if(r2<0) continue;
-        uint64_t m=V.rec[r2].word; int lm=wlen(m); if(!lm || sylAx[wsyl(m,lm-1)]==sylAx[b]) continue; if(witness(wpush(wpush(m,lm,b),lm+1,c))) return false; } }
-    return true; };
+      if(rr>=0){ uint64_t m=V.rec[rr].word; int lm=wlen(m); if(lm && sylAx[wsyl(m,lm-1)]!=sylAx[c] && witness(wpush(m,lm,c))) return 2; }
+      if(wy==Wt+2 && sylCost[c]==1) for(int b=0;b<189;b++){ if(sylAx[b]==sylAx[c]) continue; long r2=lookupV(compose(gc,syl[inv[b]])); if(r2<0) continue;
+        uint64_t m=V.rec[r2].word; int lm=wlen(m); if(!lm || sylAx[wsyl(m,lm-1)]==sylAx[b]) continue; if(witness(wpush(wpush(m,lm,b),lm+1,c))) return 3; } }
+    return 0; };
+  auto isVisLeast=[&](uint64_t y,const State& g)->bool{ return visCode(y,g)==0; };
   vector<int> byCost[4][4]; for(int k=1;k<=Lc;k++) for(int e=0;e<4;e++) for(int s=0;s<189;s++) if(sylCost[s]==k && sylAx[s]!=e) byCost[k][e].push_back(s);
   auto unif=[&](uint64_t& x){ return (double)(smix(x)>>11)*(1.0/9007199254740992.0); };
 
+  if(AUDIT) goto audit;
   // ---- phase A: weight W+1, y = p.s, p least ----
   { int W1=W+1; vector<double> wk(Lc+1,0); double tot=0;
     for(int k=1;k<=Lc;k++){ auto r=range(W1-k); wk[k]=(double)(r.second-r.first)*(W1-k==0?3.0:2.0)*srow[k]; tot+=wk[k]; }
@@ -368,6 +379,54 @@ int main(int argc,char**argv){
     printf("g_%d = %.6e +- %.2e  (g_%d/g_%d estimate from phase A is printed above)\n",W2,L_.first,L_.second,W2,W2-1);
     printf("minred_%d = %.4e +- %.2e  (density minred/lam^w = %.4e +- %.2e); hits %ld\n",W2,M_.first,M_.second,M_.first/pow(lam,W2),M_.second/pow(lam,W2),nm);
     printf("least but visibly redundant: %ld of %ld samples -> (g-vis)_%d = %.4e +- %.2e, (g-vis)/lam^w = %.4e\n",nlv-nv,NV,W2,R_.first,R_.second,R_.first/pow(lam,W2)); fflush(stdout); }
+  if(false){ audit:
+    // ground truth from the exact tables of radius Wt+2 (no weight filter)
+    auto truthLeast=[&](uint64_t y)->bool{ State g=replay(y); Key k; if(!makeKeyRO(g,k,nullptr)) abort(); long r=G.find(k); if(r<0) abort(); return G.rec[r].word==y; };
+    auto truthVis=[&](uint64_t y)->bool{ State g=replay(y); Key k,vk; if(!makeKeyRO(g,k,&vk)) abort(); long r=V.find(vk); if(r<0) abort(); return V.rec[r].word==y; };
+    printf("\n== AUDIT of the exact tests: test radius Wt=%d, truth tables to weight %d (seed %llu)\n",Wt,W,(unsigned long long)SEED);
+    for(int phase=1;phase<=2;phase++){
+      int wt=Wt+phase;
+      // candidate list: phase 1 (p,s) with p least of weight wt-k; phase 2 (a,m,c) with m least of weight wt-k-l >= 1
+      struct Cand { size_t idx; int a, c; };   // phase 1: idx=p, c=s, a=-1
+      vector<Cand> cand;
+      if(phase==1){ for(int k=1;k<=Lc;k++){ if(wt-k<0) continue; auto r=range(wt-k); for(size_t i=r.first;i<r.second;i++){ uint64_t p=G.rec[i].word; int L=wlen(p);
+            for(int s: byCost[k][L?sylAx[wsyl(p,L-1)]:3]) cand.push_back({i,-1,s}); } } }
+      else { for(int k=1;k<=Lc;k++) for(int l=1;l<=Lc;l++){ int wm=wt-k-l; if(wm<1||wm>Wt) continue; auto r=range(wm); for(size_t i=r.first;i<r.second;i++){ uint64_t m=G.rec[i].word; int lm=wlen(m);
+            for(int a: byCost[k][sylAx[wsyl(m,0)]]) for(int c: byCost[l][sylAx[wsyl(m,lm-1)]]) cand.push_back({i,a,c}); } } }
+      size_t total=cand.size(); long NS = phase==1? NA : NB; vector<size_t> pick;
+      if(NS<=0 || (size_t)NS>=total){ pick.resize(total); iota(pick.begin(),pick.end(),0); }
+      else { pick.resize(NS); uint64_t x=SEED^(0x77ull*phase); for(long i=0;i<NS;i++) pick[i]=smix(x)%total; }
+      long nT=0, mis=0, misV=0, misM=0, tl=0, tv=0, tm=0, pathL[5]={0}, pathV[4]={0};
+      #pragma omp parallel for schedule(dynamic,256) reduction(+:nT,mis,misV,misM,tl,tv,tm)
+      for(size_t q=0;q<pick.size();q++){ const Cand& cd=cand[pick[q]]; uint64_t y, y0=0, y1=0;
+        if(phase==1){ uint64_t p=G.rec[cd.idx].word; y=wpush(p,wlen(p),cd.c); }
+        else { uint64_t m=G.rec[cd.idx].word; int lm=wlen(m); y=(wpush(m,lm,cd.c)<<8)|(uint64_t)(cd.a+1); y1=wpush(m,lm,cd.c); y0=(m<<8)|(uint64_t)(cd.a+1); }
+        State g=replay(y); int code=leastCode(y,g); bool tL=truthLeast(y); nT++; if(tL) tl++;
+        #pragma omp atomic
+        pathL[code]++;
+        if((code==0)!=tL){ mis++;
+          #pragma omp critical
+          fprintf(stderr,"MISMATCH least: %s test=%d truth=%d\n",wstr(y).c_str(),code,(int)tL); }
+        if(tL){ int vc=visCode(y,g); bool tV=truthVis(y); if(tV) tv++;
+          #pragma omp atomic
+          pathV[vc]++;
+          if((vc==0)!=tV){ misV++;
+            #pragma omp critical
+            fprintf(stderr,"MISMATCH vis: %s test=%d truth=%d\n",wstr(y).c_str(),vc,(int)tV); } }
+        else { bool vM, tM;
+          if(phase==1){ uint64_t suf=wdrop1(y); vM=isLeast(suf,replay(suf)); tM=truthLeast(suf); }
+          else { vM=isLeast(y1,replay(y1)) && isLeast(y0,replay(y0)); tM=truthLeast(y1)&&truthLeast(y0); }
+          if(tM) tm++; if(vM!=tM){ misM++;
+            #pragma omp critical
+            fprintf(stderr,"MISMATCH minred: %s test=%d truth=%d\n",wstr(y).c_str(),(int)vM,(int)tM); } } }
+      printf("weight %d (%s): %zu candidates, tested %ld (%s); truth: least %ld, visibly least %ld, minimal reducible %ld\n",wt,phase==1?"y = p.s":"y = a.m.c",total,nT,
+        pick.size()==total?"all":"uniform sample",tl,tv,tm);
+      printf("  mismatches: least %ld, visibly least %ld, minimal reducible %ld\n",mis,misV,misM);
+      printf("  least-test paths: least %ld | direct %ld | left peel %ld | right peel %ld | both ends %ld\n",pathL[0],pathL[1],pathL[2],pathL[3],pathL[4]);
+      printf("  visible-test paths (on truly least y): visibly least %ld | direct %ld | one right peel %ld | two right peels %ld\n",pathV[0],pathV[1],pathV[2],pathV[3]);
+      if(pick.size()==total) printf("  exhaustive count check: least candidates %ld vs g_%d = %zu (difference = least words of length <= 2, not candidates)\n",tl,wt,gw[wt]);
+      fflush(stdout); }
+  }
   printf("consistency checks performed: %llu (corner and wing sticker assignments are functions of the key)\n",(unsigned long long)assertChecks);
   return 0;
 }

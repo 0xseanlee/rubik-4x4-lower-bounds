@@ -7,8 +7,20 @@ Status: **ANALYSIS.**
 * §3 is a HEURISTIC model; it is CONJECTURE, not proof.
 
 Nothing here proves that OBTM ≥ 36 or BTM ≥ 31 cannot be proved. The note explains
-which quantity a counting proof would have to control, and gives the evidence that
-no method tried so far, nor any finite-state refinement of them, can control it.
+which quantity a counting proof would have to control. It gives evidence that the
+methods tried so far cannot control it.
+
+Whether some other finite-state refinement could is **OPEN**. The evidence concerns
+relations of weight ≤ 8 (labeled) and ≤ 6 (colour), together with the random-coset
+heuristic.
+
+> **Round 4 revision (2026-12-25).** The wording was audited (CLAUDE_AUDIT_003).
+> * The precise scope is in CLAUDE_BARRIER_002 §1: proven limitations, conditional
+>   limitations, and what is not ruled out.
+> * The moment and multiplicity theory is in CLAUDE_PROOF_003.
+> * An exact toy shows that the random-coset model of §3 *underestimates* the uncovered
+>   fraction, by factors of 2.4–250 (CLAUDE_EXP_012). The §3 figures are model figures
+>   with unknown error.
 
 Written 2026-12-24 (session 3). Inputs: EXP_004, EXP_006, EXP_007, EXP_009 and
 EXP_010.
@@ -129,7 +141,8 @@ So the model predicts that both targets are **true**. It even predicts an OBTM
 diameter of about 37 and a BTM diameter of about 31. These predictions are
 CLAUDE_CONJ_005.
 
-The model also says why counting cannot certify them.
+In the model, counting certificates cannot certify them, for these reasons
+(HEURISTIC).
 
 * **Which coincidences matter.** In the model, the coincident pairs inside `B_G(D)`
   number about `|B_G(D)|²/(2N)` (a birthday count). This is of order `|B_G(D)|`
@@ -137,9 +150,12 @@ The model also says why counting cannot certify them.
 * **They are long.** For a typical coincident pair `(y, z)`, the element
   `ev(y)ev(z)⁻¹ ∈ H` is a generic element of length close to `2D`: `y` and `z` share no
   common prefix, suffix or factor.
-* **Why they cannot be written down.** Such coincidences are not instances of any
-  short rewriting rule, so no forbidden-factor language or fiber DP can see them.
-  §2.3 shows that the short coincidences are negligible.
+* **Why short rules do not see them (heuristic).** In the model, such coincidences have
+  span ≈ 2D (CLAUDE_PROOF_003, Lemma 4.2). So they are not instances of the short
+  rewriting rules measured here.
+  * Whether some *structured* family of long relations could be recognised by a finite
+    automaton is OPEN. The failed short-relation experiments do not settle it.
+  * §2.3 shows that the short coincidences are negligible.
 * **Solved-context coincidences are a different, small effect.** They are structured
   (face-centre permutations). They do exist at small weight and exceed the random
   model there, but they grow slowly (§2.2). At OBTM weight 7 only 0.08% of the
@@ -151,8 +167,8 @@ The model also says why counting cannot certify them.
    * `|B_G(35)| < N`, which contradicts CONJ_003, whose evidence is strengthened by
      §2.1;
    * a certificate for global `H`-coincidences, for which no method is known.
-   A fiber method does not help, because the OBTM walk is mixed at depth 35: the best
-   corner fiber is within 0.4% of the mean, and the wing sign adds nothing.
+   Corner-fiber methods do not help: the best corner fiber is within 0.4% of the mean,
+   and the wing sign adds nothing (exact, EXP_007).
 
    *General form (elementary).* Let π map positions onto a set Q, and let `W_q` be
    the number of words of weight ≤ D whose position lies in `π⁻¹(q)`. Then
@@ -173,9 +189,12 @@ The model also says why counting cannot certify them.
 2. For BTM ≥ 31 the gap is a factor of about 13–18 even inside the best corner fiber.
    All labeled relations together are expected to give a factor of about 1.4
    (17.8·F → ≈ 12.5·F, extrapolated).
-3. A non-counting proof, such as an exhaustive search showing that one position
-   needs ≥ 36 moves, would have to exclude all ~10⁴⁵ words of weight ≤ 35. That is
-   infeasible with any known pruning.
+3. A search certificate for one position must examine every position within
+   `35 − h_max` of it, by the adversary argument of CLAUDE_FA_007.
+   * The best exact pattern-database maximum is `h_max = 11`, which gives about
+     `5·10³¹` nodes for OBTM. That is infeasible.
+   * An admissible heuristic worth about 25 near one far position would change this.
+     None is known (FA_007).
 
 **What would change this conclusion:**
 * the measured relation densities rising again at weights ≥ 9;

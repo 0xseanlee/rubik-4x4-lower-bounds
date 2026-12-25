@@ -1,0 +1,31 @@
+mu=2, r=5, n_max=20: LP optimum = 8/9 = 0.888888889
+mu=2, r=5, n_max=40: LP optimum = 8/9 = 0.888888889
+mu=2, r=5, n_max=80: LP optimum = 8/9 = 0.888888889
+mu=2, r=4, n_max=20: LP optimum = 29/30 = 0.966666667
+mu=2, r=4, n_max=40: LP optimum = 59/60 = 0.983333333
+mu=2, r=4, n_max=80: LP optimum = 119/120 = 0.991666667
+mu=2, r=4, n_max=160: LP optimum = 239/240 = 0.995833333
+mu=2, r=3, n_max=20: LP optimum = 1
+mu=2, r=3, n_max=40: LP optimum = 1
+mu=2, r=3, n_max=80: LP optimum = 1
+mu=2.050926, r=3, n_max=40: LP optimum = 1.000000000 (exactly 1)
+mu=2.050926, r=3, n_max=160: LP optimum = 1.000000000 (exactly 1)
+mu=2.050926, r=4, n_max=40: LP optimum = 0.998760954
+mu=2.050926, r=4, n_max=160: LP optimum = 1.000000000 (exactly 1)
+mu=2.050926, r=5, n_max=40: LP optimum = 0.896003548
+mu=2.050926, r=5, n_max=160: LP optimum = 0.896003548
+mu=2.25711425, r=3, n_max=40: LP optimum = 1.000000000 (exactly 1)
+mu=2.25711425, r=3, n_max=160: LP optimum = 1.000000000 (exactly 1)
+mu=2.25711425, r=4, n_max=40: LP optimum = 1.000000000 (exactly 1)
+mu=2.25711425, r=4, n_max=160: LP optimum = 1.000000000 (exactly 1)
+mu=2.25711425, r=5, n_max=40: LP optimum = 0.921955333
+mu=2.25711425, r=5, n_max=160: LP optimum = 0.921955333
+
+OBTM 35 labeled ball (CONJ_003), mu=2.0: best bound |R|/N with at most k-1 certified partners per element -> k=1: 2.0000; k=2: 1.1353; k=3: 0.9373; k=4: 0.8834; k=5: 0.8692; k=8: 0.8647; k=inf: 0.8647
+OBTM 35 pruned words, mu=2.050926: best bound |R|/N with at most k-1 certified partners per element -> k=1: 2.0509; k=2: 1.1574; k=3: 0.9497; k=4: 0.8920; k=5: 0.8764; k=8: 0.8714; k=inf: 0.8714
+OBTM 35 canonical words, mu=2.25711425: best bound |R|/N with at most k-1 certified partners per element -> k=1: 2.2571; k=2: 1.2467; k=3: 0.9987; k=4: 0.9249; k=5: 0.9032; k=8: 0.8954; k=inf: 0.8953
+BTM 30 best fiber labeled (extrapolated), mu=12.5: best bound |R|/N with at most k-1 certified partners per element -> k=1: 12.5000; k=2: 6.2500; k=3: 4.1668; k=4: 3.1255; k=5: 2.5015; k=8: 1.5783; k=inf: 1.0000
+
+real	0m0.646s
+user	0m0.508s
+sys	0m0.004s

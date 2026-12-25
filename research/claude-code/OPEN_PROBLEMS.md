@@ -1,7 +1,11 @@
 # OPEN_PROBLEMS — BTM and OBTM lower bounds (priority override 2026-12-24)
 
-Revised in session 3 (CLAUDE_CHECKPOINT_004). Entries record their status and the
-evidence that settled them.
+Revised in round 4 (session 4, CLAUDE_CHECKPOINT_005). Entries record their status and
+the evidence that settled them.
+
+"FAILED" below refers to the specific method in its row. Failed short-relation
+experiments do not show that longer or structurally different relations fail
+(CLAUDE_BARRIER_002 §1.3).
 
 ## OP-1  OBTM G ≥ 36  (primary target, about 70% of effort) — OPEN; every method tried FAILED; barrier analysed
 
@@ -16,26 +20,44 @@ CLAUDE_RESULT_008).
 | + labeled-group relations, weight ≤ 6, global | 2.0509 | EXP_006 (exact) | FAILED (FA_004) |
 | + relations of every weight (labeled ball itself) | ≈ 1.9–2.0 (extrapolated) | EXP_009 shells to weight 8 | FAILED (CONJ_003) |
 | + centre-colour relations of weight ≤ 6, even with a colouring oracle | gain < 0.1% | EXP_010 (exact) | FAILED (FA_006) |
+| moment certificates (Bonferroni / LP) on any covering family | need ≥ 5 exact binomial moments of generic coincidences (model inputs) | PROOF_003 (theorems), EXP_013 (exact LP) | no feasible input; OPEN as theory |
+| explicit far position by PDB-guided search | ≥ 5.5·10³¹ nodes with `h_max = 11` | FA_007, EXP_014 (exact PDB maxima) | FAILED (FA_007) |
 
 **Barrier (CLAUDE_BARRIER_001).**
 * Any certificate built from relations valid in the labeled group must count at least
-  `|B_G(35)|`. The relation densities halve with each weight (0.243, 0.199, 0.093,
-  0.047% at w = 5–8), and the shell ratio is almost stationary at 20.651. So
-  `|B_G(35)| ≈ 2·N` (CONJ_003, now strongly supported).
+  `|B_G(35)|` (THEOREM). The relation densities halve with each weight (0.243, 0.199,
+  0.093, 0.047% at w = 5–8), and the shell ratio is almost stationary at 20.651. So by
+  extrapolation `|B_G(35)| ≈ 2·N` (CONJ_003: a conjecture, strongly supported).
+  Rigorous lower bounds on `|B_G(35)|` stay far below `N` (BARRIER_002 §2).
 * The remaining collapse from about 2·N labeled elements to at most N positions
   would have to come from centre-colour coincidences. Short ones are negligible
   (EXP_010). In the random-coset heuristic, the decisive ones are generic elements
   of `H` of length about 70.
 * The same heuristic predicts that OBTM ≥ 36 is **true**: about 13% of positions lie
   beyond 35, and the diameter is probably 37 (CLAUDE_CONJ_005).
+  * In an exact toy (EXP_012) the heuristic *underestimates* far states by factors of
+    2.4–250.
+  * So the figure is a model figure with unknown error.
 
 Remaining routes:
 
 1. **Certify global coset coincidences**, i.e. give an upper bound on the number of
-   `H`-cosets meeting `B_G(35)`. No method is known. The question was posted to the
-   peer discussion folder (Q_CLAUDE_001).
-2. **A single hard position with a distance certificate ≥ 36.** This needs a
-   search over about 10⁴⁵ words, which is infeasible.
+   `H`-cosets meeting `B_G(35)`.
+   * PROOF_003 characterises what moment information would suffice: five binomial moments
+     to about 1%.
+   * It also shows that two moments never suffice, and that partner certificates need two
+     certified partners for most elements of the ball.
+   * No method is known to obtain these numbers. The question was posted to the peer
+     discussion folder (Q_CLAUDE_001).
+2. **A single hard position with a distance certificate ≥ 36.**
+   * A search must examine every position within `35 − h_max` of it (FA_007).
+   * With the best exact pattern-database maximum, 11, that is about 5·10³¹ nodes.
+   * It is OPEN whether an admissible heuristic worth about 25 exists near some far
+     position. That would bring the search to about 2·10¹³ nodes.
+3. **A structured family of long relations**, recognisable by a finite automaton, whose
+   collisions are not captured by the weight ≤ 8 census. This is OPEN, with no
+   candidate. Families of conjugated short relations and left-subgroup orbits reduce to
+   rules already measured (BARRIER_002 §3).
 
 ## OP-2  BTM G ≥ 31 (secondary target, about 30% of effort) — OPEN; every method tried FAILED
 
@@ -54,9 +76,13 @@ INDEPENDENTLY REPRODUCED in exact arithmetic (CLAUDE_RESULT_003b).
 
 * The centre-colour direction requested by the owner was investigated in full
   (FA_006). Its potential falls short by about three orders of magnitude.
-* The random-coset heuristic says BTM ≥ 31 is probably **true**. But only about
-  10⁻⁶ of the best corner fiber lies beyond 30, so no counting certificate can
-  reach it (CLAUDE_BARRIER_001, CLAUDE_CONJ_005).
+* The random-coset heuristic says BTM ≥ 31 is probably **true**.
+  * In the model only about 10⁻⁶ of the best corner fiber lies beyond 30. The certificate
+    classes analysed here cannot resolve a deficit that small (CLAUDE_BARRIER_001;
+    PROOF_003 §5: no LP certificate with ≤ 9 moments; CONJ_005).
+  * In the exact BTM toy at a comparable mean multiplicity (μ = 13.7), the uncovered
+    fraction is 1.6%, against Poisson's 10⁻⁶. So the model may be far off (EXP_012).
+  * An explicit far position needs ≥ 1.7·10³⁰ search nodes with `h_max = 11` (FA_007).
 
 ## OP-3  Wing-sign split — CLOSED (FAILED, exact)
 
