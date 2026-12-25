@@ -130,8 +130,10 @@ including the exact minimum fiber at 35.
   * SSTM: index **8,505** (P ≅ C₂×S₄ acting on six corners as on the faces of a cube), with an
     exact certificate; the minimality is a double-precision computation. Also 17,010 and 21,870
     (Fano GL(3,2)).
-* **Problem 4: SSTM ≥ 33 in Lean without `native_decide`.** OPEN. The Fano quotient has the packed
-  shape 30 × 3⁶ (formalization/README.md). Not started.
+* **Problem 4: SSTM ≥ 33 in Lean without `native_decide`** (main.tex l. 1617). A proof now passes
+  the Lean kernel with the three standard axioms (CLAUDE_RESULT_024, formalization/sstm33/). It
+  uses the Fano quotient, 30 × 3⁶ classes. Still to do: a build on a second machine and a human
+  review. Paused by the owner on 2026-12-25.
 
 ## OP-8  Rival hypotheses G_OBTM = 35 and G_BTM = 30 (owner's audit request; about 10% of effort)
 

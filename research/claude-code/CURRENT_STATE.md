@@ -1,4 +1,31 @@
-# CURRENT_STATE (2026-12-25, at CLAUDE_CHECKPOINT_007)
+# CURRENT_STATE (2026-12-25, priority override after CLAUDE_CHECKPOINT_008)
+
+## Priority override (owner, 2026-12-25; replaces the Phase IV percentages below)
+
+* **60% OBTM ≥ 36, 35% BTM ≥ 31, 5% peer review and coordination.** The goal is a genuinely new
+  bound. No substantial time goes to certificates for existing bounds.
+* **Track C is paused at a safe checkpoint.** SSTM ≥ 33 passes the Lean kernel with the three
+  standard axioms (CLAUDE_RESULT_024, `formalization/sstm33/`). It is not a new bound, not
+  published and not merged. The steps to resume are in that folder's README.
+* **Now running:** EXP_020, the joint computation of colouring quotient × relation pruning. The
+  ratio "about 1.59" quoted below was only a product of two separate results; EXP_020 measures it.
+* No new lower bound is claimed.
+
+## Phase IV (owner's directive after CLAUDE_BACKUP_007)
+
+* **Priorities.** About 60% OBTM ≥ 36, 25% BTM ≥ 31, 10% a kernel-only Lean proof of SSTM ≥ 33
+  (Stanwood's open problem 4), 5% competing hypotheses and peer review. The goal is a genuinely
+  improved bound; a smaller certificate for an existing bound is not one. Colouring and non-Young
+  coset spaces are not to be enlarged further without a new feasibility theorem.
+* **Merge status, checked 2026-12-25 (no file was overwritten or reverted).**
+  * This repository: `main` is at `c905536`, an ancestor of `claude/laughing-noether-nt00ft`.
+    PR #1 and PR #2 are open and not merged, so nothing here needs reconciling.
+  * Formal repository: `main` is at `cc01007` ("Publish formal proof of SSQTM lower bound 38"),
+    tagged `v1.0.0` with a published release by the owner. The Claude publication PR #1 there
+    (head `31d0b00`, which already merged `main`) is still open; the owner's PR #2 is open too.
+  * The SSQTM ≥ 38 Lean proof is therefore on the formal repository's `main`. Track C work starts
+    from `cc01007`.
+
 
 CLAUDE_CHECKPOINT_007 is a backup checkpoint: research was paused and nothing below changed. It
 classifies all results by status (`checkpoints/CLAUDE_CHECKPOINT_007.md`). Permanent backup rules

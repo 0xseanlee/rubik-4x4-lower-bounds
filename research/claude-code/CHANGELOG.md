@@ -133,3 +133,16 @@
 * `CLAUDE.md`: the owner's permanent backup rules.
 * Full backup to Google Drive (02_CLAUDE/CLAUDE_BACKUP_007_2026-12-25): archive, Git bundles,
   state documents and manifest. The Colab-only scan logs were recovered into the archive.
+
+## 2026-12-25 (Phase IV, after CLAUDE_CHECKPOINT_007)
+* The owner resumed research with the Phase IV priorities (60/25/10/5).
+* Merge status checked and recorded in CURRENT_STATE: no research PR merged; the formal
+  repository's `main` (`cc01007`, tag `v1.0.0`) holds the SSQTM ≥ 38 release. Nothing was
+  reverted or overwritten.
+
+## 2026-12-25 (CLAUDE_CHECKPOINT_008)
+
+* Added `formalization/sstm33/`: a Lean proof of SSTM ≥ 33 without `native_decide`, with the
+  generators, logs of a build from scratch, the axiom audit and a patch for the owner
+  (CLAUDE_RESULT_024). Stanwood's bound, not a new one. Track C is now paused.
+* Recorded the owner's new priorities: 60% OBTM ≥ 36, 35% BTM ≥ 31, 5% coordination.

@@ -35,3 +35,9 @@ For the Fano quotient the expected kernel work is about 4.3 times that of the SS
 
 This is formalisation of known bounds (owner's 10% share). It must not displace the work on new
 bounds.
+
+## Update 2026-12-25 (CLAUDE_CHECKPOINT_008)
+
+The plan above was carried out. `sstm33/` holds the Lean proof of SSTM ≥ 33, its generators, build
+logs and a patch for the owner. The statements "has still written no Lean proof" and "not started"
+above describe the state at checkpoint 006. The work is paused by the owner's order.
