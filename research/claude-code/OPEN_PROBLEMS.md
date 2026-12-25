@@ -22,6 +22,7 @@ CLAUDE_RESULT_008).
 | + centre-colour relations of weight ≤ 6, even with a colouring oracle | gain < 0.1% | EXP_010 (exact) | FAILED (FA_006) |
 | moment certificates (Bonferroni / LP) on any covering family | need ≥ 5 exact binomial moments of generic coincidences (model inputs) | PROOF_003 (theorems), EXP_013 (exact LP) | no feasible input; OPEN as theory |
 | explicit far position by PDB-guided search | ≥ 5.5·10³¹ nodes with `h_max = 11` | FA_007, EXP_014 (exact PDB maxima) | FAILED (FA_007) |
+| colouring coset spaces, corner and wing frames (wings × centre colours, ≤ 1.8·10⁷ classes) | 1.763874 (best; Gemini's quotient reproduced) | EXP_016 (double precision) | FAILED (FA_008) |
 
 **Barrier (CLAUDE_BARRIER_001).**
 * Any certificate built from relations valid in the labeled group must count at least
