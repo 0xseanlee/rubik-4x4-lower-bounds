@@ -1,4 +1,9 @@
-# CURRENT_STATE (2026-12-25, at CLAUDE_CHECKPOINT_006)
+# CURRENT_STATE (2026-12-25, at CLAUDE_CHECKPOINT_007)
+
+CLAUDE_CHECKPOINT_007 is a backup checkpoint: research was paused and nothing below changed. It
+classifies all results by status (`checkpoints/CLAUDE_CHECKPOINT_007.md`). Permanent backup rules
+are in `CLAUDE.md`.
+
 
 ## Latest round (owner's priority updates of 2026-12-25)
 

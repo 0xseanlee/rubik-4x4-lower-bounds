@@ -125,3 +125,11 @@
   quotient. Not started.
 * OPEN_PROBLEMS gains OP-7 and the new target list. CURRENT_STATE gains the latest round.
 * No file outside `research/claude-code/` was modified. PR #1 and PR #2 were not merged.
+
+## 2026-12-25 (CLAUDE_CHECKPOINT_007, backup)
+* The owner's backup task. Research was paused and no result changed.
+* CLAUDE_CHECKPOINT_007 classifies every result: Lean-kernel-verified, exact, unformalised,
+  heuristic, excluded.
+* `CLAUDE.md`: the owner's permanent backup rules.
+* Full backup to Google Drive (02_CLAUDE/CLAUDE_BACKUP_007_2026-12-25): archive, Git bundles,
+  state documents and manifest. The Colab-only scan logs were recovered into the archive.
