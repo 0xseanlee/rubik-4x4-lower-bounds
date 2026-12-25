@@ -1,4 +1,4 @@
-# OPEN_PROBLEMS — BTM and OBTM lower bounds (priority override 2026-12-24)
+# OPEN_PROBLEMS — lower bounds (OBTM, BTM, SSTM, SSQTM; owner priorities of 2026-12-25)
 
 Revised in round 4 (session 4, CLAUDE_CHECKPOINT_005). Entries record their status and
 the evidence that settled them.
@@ -7,7 +7,7 @@ the evidence that settled them.
 experiments do not show that longer or structurally different relations fail
 (CLAUDE_BARRIER_002 §1.3).
 
-## OP-1  OBTM G ≥ 36  (primary target, about 70% of effort) — OPEN; every method tried FAILED; barrier analysed
+## OP-1  OBTM G ≥ 36  (primary target, the closest of the four; most of the 85% share) — OPEN; every method tried FAILED; barrier analysed
 
 Current best: 35 (Rokicki 2011; its counting step was re-derived exactly here,
 CLAUDE_RESULT_008).
@@ -22,7 +22,8 @@ CLAUDE_RESULT_008).
 | + centre-colour relations of weight ≤ 6, even with a colouring oracle | gain < 0.1% | EXP_010 (exact) | FAILED (FA_006) |
 | moment certificates (Bonferroni / LP) on any covering family | need ≥ 5 exact binomial moments of generic coincidences (model inputs) | PROOF_003 (theorems), EXP_013 (exact LP) | no feasible input; OPEN as theory |
 | explicit far position by PDB-guided search | ≥ 5.5·10³¹ nodes with `h_max = 11` | FA_007, EXP_014 (exact PDB maxima) | FAILED (FA_007) |
-| colouring coset spaces, corner and wing frames (wings × centre colours, ≤ 1.8·10⁷ classes) | 1.763874 (best; Gemini's quotient reproduced) | EXP_016 (double precision) | FAILED (FA_008) |
+| colouring coset spaces, corner and wing frames (wings × centre colours, ≤ 5.1·10⁷ classes) | 1.752962 (best, wing frame, three centre colours); Gemini's 1.763874 reproduced | EXP_016 (double precision) | FAILED (FA_008) |
+| non-Young (non-colouring) coset spaces of the wing labels | worse than Young at equal size (e.g. 2.0637 vs 2.0286 at 2·10⁶ classes) | EXP_018 (double precision) | FAILED (FA_009) |
 
 **Barrier (CLAUDE_BARRIER_001).**
 * Any certificate built from relations valid in the labeled group must count at least
@@ -60,7 +61,7 @@ Remaining routes:
    candidate. Families of conjugated short relations and left-subgroup orbits reduce to
    rules already measured (BARRIER_002 §3).
 
-## OP-2  BTM G ≥ 31 (secondary target, about 30% of effort) — OPEN; every method tried FAILED
+## OP-2  BTM G ≥ 31 (target; a factor of 17.8 beyond the full corner partition) — OPEN; every method tried FAILED
 
 Current best: 30 (project candidate). Its finite computation is
 INDEPENDENTLY REPRODUCED in exact arithmetic (CLAUDE_RESULT_003b).
@@ -120,12 +121,42 @@ including the exact minimum fiber at 35.
    digits. A modular-arithmetic NumPy re-implementation is a cheap upgrade.
 3. Human review of CLAUDE_PROOF_001/002. Lean is still not installed.
 
-## Out of current scope (suspended by owner)
+## OP-7  Stanwood's open problems 3 and 4 (secondary, about 10% of effort)
 
-* SSTM, SSQTM, OBQTM, BQTM and ATM lower bounds.
-* All upper bounds, including CLAUDE_CONJ_002 (SSQTM ≤ 79 / OBQTM ≤ 82, an
-  **unverified conjecture**).
-* Lean formalization (Lean not installed).
+* **Problem 3: smallest index of H ≤ C with H\C proving BTM ≥ 30 / SSTM ≥ 33.** The wording was
+  checked against main.tex l. 1615–1616 and the definition at l. 950. EXP_017 gives:
+  * BTM: index **2,520**, with exact certificates; the minimality is a double-precision
+    computation (CLAUDE_RESULT_020/021).
+  * SSTM: index **8,505** (P ≅ C₂×S₄ acting on six corners as on the faces of a cube), with an
+    exact certificate; the minimality is a double-precision computation. Also 17,010 and 21,870
+    (Fano GL(3,2)).
+* **Problem 4: SSTM ≥ 33 in Lean without `native_decide`.** OPEN. The Fano quotient has the packed
+  shape 30 × 3⁶ (formalization/README.md). Not started.
+
+## OP-8  Rival hypotheses G_OBTM = 35 and G_BTM = 30 (owner's audit request; about 10% of effort)
+
+* Neither is excluded or confirmed (EXP_019). A confirmation needs an upper-bound proof, which no
+  known method can supply at these sizes.
+* The failure of a certificate is not evidence of coverage. In the 2x2x2 at d = G − 1, coset
+  certificates fail by a factor of 20–90 although uncovered positions exist.
+* Calibration on four solved cases is strong heuristic evidence against G_OBTM = 35 (2.26 words
+  per position, against ≥ 178 at every known diameter). It is moderate heuristic evidence against
+  G_BTM = 30 (59.3 words per position, a range where solved puzzles still had uncovered
+  positions).
+* Possible next steps, low priority: more calibration cases, for example subgroups of the 3x3x3
+  with known diameters, or puzzles with indistinguishable pieces, to test the effect of centre
+  identification.
+
+## Targets and scope (owner's priority updates of 2026-12-25)
+
+* New lower bounds are the primary objective, at about 85% of effort: OBTM ≥ 36, BTM ≥ 31,
+  SSTM ≥ 34 and SSQTM ≥ 39. Plain word counts per position at the needed budgets are 2.257,
+  59.26, 47.03 and 28.34. For SSQTM that is odd words of cost ≤ 37 per odd position. The full
+  corner partition lowers the last three only to 17.84, 17.91 and 10.31. So OBTM ≥ 36 is the only
+  target within a factor of about 2.
+* Stanwood's problems and proof optimisation take about 10%, and peer collaboration about 5%.
+* Out of scope: OBQTM, BQTM and ATM lower bounds, and all upper bounds, including
+  CLAUDE_CONJ_002 (SSQTM ≤ 79 / OBQTM ≤ 82, an **unverified conjecture**).
 
 The SSTM shells in `results/CLAUDE_EXP_004_SSTM_W4_modelcheck.txt` serve only
 as a model check against Norskog.

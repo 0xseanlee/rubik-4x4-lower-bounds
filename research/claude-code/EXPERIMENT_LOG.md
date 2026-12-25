@@ -397,3 +397,37 @@ inflated.
 * Exact integers. The smallest words/population ratio is 1.24117 for SSTM 33, 1.00952 for BTM 30 and
   2.25569 for OBTM 36, so none is certified. SSQTM 38 has 0.95869. See
   `verification/CLAUDE_AUDIT_004_ssqtm38_lean.md`.
+
+## CLAUDE_EXP_016 — colouring coset spaces in the corner and wing frames (OBTM 36)
+
+* Files: `experiments/exp016_frame_colourings/`. Local runs (seconds to minutes) and Colab High-RAM
+  CPU runs: four of about 13 minutes and two of about 70 minutes with 4 threads.
+* Double precision. The best ratio is **1.752962**: 51,482,970 classes (centres x−, x+ and the
+  other 16 as three colours, wing frame). Gemini's 1.763874 was reproduced. Nothing certifies.
+  FA_008.
+
+## CLAUDE_EXP_017 — small corner coset spaces (Stanwood's open problem 3)
+
+* Files: `experiments/exp017_small_corner_cosets/`. GAP enumeration in parts (local and Colab).
+  The scans ran on both machines: `scan.cpp`, plus `agg.cpp` as a cross-check.
+* Exact certificates (independent sticker model):
+  * BTM ≥ 30 with index 2,520 (ratio 0.95627846), 5,040, 5,670, 8,505 and 11,340;
+  * SSTM ≥ 33 with index 8,505 and 17,010 (ratio 0.95692505), and with index 21,870 from the
+    Fano GL(3,2) (ratio 0.94499544).
+* Minimality, double precision: nothing below 2,520 certifies BTM ≥ 30, the best being 1.003960.
+  Nothing below 8,505 certifies SSTM ≥ 33, the best being 1.064623.
+  The near miss for SSTM, index 20,412 with ratio 1.00047253, was confirmed with exact integers.
+
+## CLAUDE_EXP_018 — non-Young wing coset spaces (OBTM 36)
+
+* Files: `experiments/exp018_nonyoung_wings/`. Local, one core, seconds to minutes per run.
+* At equal size, Young subgroups beat C₄, V₄, D₄, A₄, PGL(2,5) and S₂≀S₃. FA_009.
+
+## CLAUDE_EXP_019 — audit of the rival hypotheses G_OBTM = 35, G_BTM = 30
+
+* Files: `experiments/exp019_hypothesis_audit/`. Local, under a minute.
+* 2x2x2 (exact): the distance distributions match the published ones (HTM 11, QTM 14). Coset
+  certificates at d = G − 1 fail by a factor of 20–90 although positions are uncovered.
+* Canonical words per position at the known diameters: 178, 570, 1,098 and 6.2·10⁵. The
+  hypotheses would need 2.26 (OBTM 35) and 59.3 (BTM 30).
+* 4x4x4 BTM d = 30, best class: corner places 46.1, one centre colour 58.1 (double precision).

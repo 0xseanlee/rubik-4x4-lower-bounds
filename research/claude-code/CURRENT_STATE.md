@@ -1,4 +1,46 @@
-# CURRENT_STATE (2026-12-25, at CLAUDE_CHECKPOINT_005, research round 4)
+# CURRENT_STATE (2026-12-25, at CLAUDE_CHECKPOINT_006)
+
+## Latest round (owner's priority updates of 2026-12-25)
+
+* **Targets.** New lower bounds are primary, at about 85% of effort: OBTM ≥ 36, BTM ≥ 31,
+  SSTM ≥ 34 and SSQTM ≥ 39. Stanwood's open problems and proof optimisation take about 10%,
+  and peers about 5%. Every new bound needs an independent exact recount and a full Lean kernel
+  proof before publication.
+* **Distance to the targets.** Plain words per position at the needed budgets are 2.257 (OBTM 35),
+  59.26 (BTM 30), 47.03 (SSTM 33) and 28.34 (SSQTM, odd words of cost ≤ 37). The full corner
+  partition gives 2.248, 17.84, 17.91 and 10.31. Only OBTM ≥ 36 is within a factor of about 2.
+* **OBTM ≥ 36: OPEN; no new bound.**
+  * The best ratio known is **1.752962** (EXP_016: 51,482,970 classes, three centre colours,
+    wing frame).
+  * Non-Young wing coset spaces are weaker than colourings (EXP_018, FA_009).
+  * Combining with the weight-6 relation pruning of FA_004 would give about 1.59, if the two
+    gains multiply. That is a heuristic estimate, not a computation.
+* **Stanwood's open problem 3 (EXP_017).** The wording was checked (main.tex l. 1615–1616,
+  definition l. 950).
+  * BTM ≥ 30: certified with index 2,520 instead of 15,309. That is the minimum, by a
+    double-precision scan of all subgroups below it.
+  * SSTM ≥ 33: certified with index 8,505 instead of 76,545. The subgroup is C₂×S₄ acting on six
+    corners as on the faces of a cube, with a 2-dimensional twist subgroup. That is also the
+    minimum, by a double-precision scan. Fano GL(3,2) gives 21,870.
+
+  The certificates are exact integers. They give no new bounds.
+* **Stanwood's open problem 4** (SSTM ≥ 33 in Lean without `native_decide`) looks reachable with
+  the Fano quotient, 30 × 3⁶ packed classes. Planned, not started (formalization/README.md).
+* **Rival hypotheses (owner's audit, EXP_019).** G_OBTM = 35 and G_BTM = 30 are neither excluded
+  nor confirmed.
+  * Calibration on the 2x2x2 (exact) and the 3x3x3 (reported) puts full coverage only at ≥ 178
+    canonical words per position. The hypotheses would need full coverage at 2.26 (OBTM) and
+    59.3 (BTM). That is strong heuristic evidence against G_OBTM = 35 and moderate evidence
+    against G_BTM = 30.
+  * In the 2x2x2, coset certificates at d = G − 1 fail by a factor of 20–90 although positions
+    are uncovered. Failed certificates therefore say nothing about coverage.
+* **Theorems in force.** SSQTM ≥ 38 (Gemini's Lean proof, independently verified;
+  publication prepared, awaiting the owner). BTM ≥ 30, SSTM ≥ 33 and OBTM ≥ 35 are Stanwood's and
+  Rokicki's results. The Claude branch has proved no new bound.
+
+The state at CLAUDE_CHECKPOINT_005 follows unchanged.
+
+# (previous) CURRENT_STATE (2026-12-25, at CLAUDE_CHECKPOINT_005, research round 4)
 
 ## Scope and bounds
 

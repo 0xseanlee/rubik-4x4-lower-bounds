@@ -1,6 +1,6 @@
 # FA_008 — Colouring coset spaces of computable size for OBTM 36
 
-Status: **FAILED** for every coset space tried, the largest finished one with 1.8·10⁷ classes.
+Status: **FAILED** for every coset space tried, the largest finished ones with 5.1·10⁷ classes.
 The values are EXPERIMENTAL EVIDENCE (double-precision dynamic programs, CLAUDE_EXP_016).
 The extrapolation in §3 is a CONJECTURE.
 
@@ -31,6 +31,8 @@ The best values (ratio = R₃₅ · minimum density; < 1 would certify):
 | 2 labelled wings × one centre colour | 5,865,552 | 1.8500 |
 | wing 0 × opposite pair, corner frame (Gemini's, reproduced) | 17,651,304 | **1.7639** |
 | wing frame + one more wing × opposite pair | 16,915,833 | 1.8105 |
+| centres x−, x+ and the rest as three colours, corner frame | 51,482,970 | 1.8120 |
+| the same, wing frame | 51,482,970 | **1.7530** (best value known) |
 
 The full table is in `experiments/exp016_frame_colourings/README.md`.
 

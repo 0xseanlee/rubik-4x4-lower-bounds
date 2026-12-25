@@ -86,8 +86,8 @@ wings and corners the start is chosen through the colouring string.
 | corner | wing 0 × opposite pair z | 17,651,304 | 1.793284 |
 | wing | wing 1 × opposite pair x | 16,915,833 | 1.810513 |
 | wing | wing 2 × opposite pair x | 16,915,833 | 1.818997 |
-| corner | centres x−, x+ as two colours | 51,482,970 | pending |
-| wing | centres x−, x+ as two colours | 51,482,970 | pending |
+| corner | centres x−, x+ as two colours | 51,482,970 | 1.812033 |
+| wing | centres x−, x+ as two colours | 51,482,970 | **1.752962** |
 
 Wing indices follow the place list in `gen_OBTM.txt`. Wing 0 is (−3,−3,−1), next to the
 anchor corner, and wing 1 is its partner on the same edge.

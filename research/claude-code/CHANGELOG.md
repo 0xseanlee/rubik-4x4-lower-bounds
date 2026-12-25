@@ -106,3 +106,22 @@
   OBTM ≥ 36.
 * No existing file outside `research/claude-code/` was modified. PR #1 and PR #2 of this
   repository were not merged.
+
+## 2026-12-25 (session 5, CLAUDE_CHECKPOINT_006)
+* Owner's research-priority updates: new lower bounds about 85% (OBTM ≥ 36, BTM ≥ 31,
+  SSTM ≥ 34, SSQTM ≥ 39), Stanwood's open problems and proof optimisation about 10%, peers
+  about 5%.
+* CLAUDE_EXP_016 finished. The best OBTM ratio is 1.752962 (51,482,970 classes, wing frame).
+  FA_008 records the failure.
+* CLAUDE_EXP_017 (Stanwood's open problem 3):
+  * BTM ≥ 30 is certified with index 2,520, the minimum by computation.
+  * SSTM ≥ 33 is certified with index 8,505 (C₂×S₄), the minimum by computation. It is also
+    certified with 17,010 and 21,870 (Fano GL(3,2)).
+  * Exact certificates: CLAUDE_RESULT_020/021.
+* CLAUDE_EXP_018 / FA_009: non-Young wing coset spaces are weaker than colourings for OBTM.
+* CLAUDE_EXP_019 (owner's hypothesis audit): exact 2x2x2 calibration, 3x3x3 word counts, and BTM
+  d = 30 coset minima. CLAUDE_RESULT_023 and CLAUDE_HYP_001 record the results. OP-8 is new.
+* formalization/README.md: plan for a kernel-only Lean proof of SSTM ≥ 33 with the Fano
+  quotient. Not started.
+* OPEN_PROBLEMS gains OP-7 and the new target list. CURRENT_STATE gains the latest round.
+* No file outside `research/claude-code/` was modified. PR #1 and PR #2 were not merged.
