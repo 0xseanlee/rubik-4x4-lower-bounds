@@ -24,6 +24,18 @@
   * Weighted-move tails give no certificate (partition triviality, CLAUDE_RESULT_029).
   * Gemini's repair on a σ-fixed corner fibre is a valid conditional theorem. Its hypothesis is
     open, with no proof route (OP-1 route 5).
+* **After the seminar (EXP_021, CLAUDE_BARRIER_004, CLAUDE_RESULT_030).**
+  * The E2 census finds 1247 σ-fixed positions with d ≤ 12. Repair B is refuted (exact) on the 5 fibres with
+    d_cor ≤ 7.
+  * On the 98 fibres with d_cor ≥ 10 it is not refuted. Exact D = 35 projections put the heuristic bulk at
+    ≈ 0.885 of the threshold.
+  * Certifying it is one class count among 6.1·10³¹ classes. L²/spectral/twisted-character methods fail
+    by ≥ 2.7·10¹⁵ (integrality lemma).
+  * Free symmetry multiplicity is ≤ 3, which closes the symmetry route for BTM 31.
+  * 2×2×2 QTM calibration: σ-Burnside beats counting by one step (exact).
+* **Comparator.** `lake comparator --paranoid` (Lean 4.37.1) accepts the formal repository's v1.0.0 proof of
+  `PhysicalCube.lower_bound_38` against `PhysicalCube/Statement.lean`, in all six kernels. The statement was
+  not changed. See `verification/CLAUDE_AUDIT_005_comparator.md`.
 * No new lower bound is claimed.
 
 ## Phase IV (owner's directive after CLAUDE_BACKUP_007)

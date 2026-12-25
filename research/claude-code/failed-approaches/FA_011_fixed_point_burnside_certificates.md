@@ -118,6 +118,13 @@ A full census of σ-fixed elements of T_q\* with d ≤ 22 is missing (ML-2).
 * *Plausibly false:* Gemini's EXP25 shows a +3% enrichment on the non-start σ-fixed states of one centre orbit, and T_q\* fixes 16 such orbits.
 * *No proof route if true:* §4.
 
+**Update (after the seminar; EXP_021, CLAUDE_BARRIER_004).**
+* ML-2 is done: the census of σ-fixed positions with d ≤ 12 has 1247 positions.
+* Repair B is refuted for the 5 fibres with d_cor ≤ 7.
+* For the d_cor ≥ 10 fibres it is not refuted, and the exact low-frequency projections are favourable
+  (≈ 0.885 of the threshold, heuristic).
+* Certification is one class count in a coset space of 6.1·10³¹ classes. L² methods miss by ≥ 2.7·10¹⁵.
+
 ## 8. Lessons
 
 * A fixed-point certificate compares a rare set's word mass with a multiplicity.

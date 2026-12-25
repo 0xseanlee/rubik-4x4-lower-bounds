@@ -1,0 +1,156 @@
+Resolving dependencies
+Building Challenge
+⚠ [3/5] Built Challenge (341ms)
+warning: Challenge.lean:99:8: declaration uses `sorry`
+Build completed successfully (5 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PhysicalCube.lower_bound_38, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building PhysicalCube.Proof
+✔ [4/31] Built PhysicalCube.Statement (361ms)
+⚠ [6/31] Built Rubik4x4.CubeModel (10s)
+warning: Rubik4x4/CubeModel.lean:204:32: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8/31] Built Rubik4x4.StabilizerData (921ms)
+✔ [10/31] Built Rubik4x4.Metrics (86s)
+✔ [12/31] Built Rubik4x4.FiberCard (28s)
+⚠ [14/31] Built Rubik4x4.LowerBound (55s)
+warning: Rubik4x4/LowerBound.lean:70:19: This simp argument is unused:
+  heq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:159:68: This simp argument is unused:
+  hjb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hj_gt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:167:90: This simp argument is unused:
+  hjb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show ¬j.val < b.val by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:176:36: This simp argument is unused:
+  show ¬j = i by intro h; subst h; omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hia]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:191:61: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hne_ab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:197:61: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hne_ab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:204:63: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:204:68: This simp argument is unused:
+  hib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hia]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:205:63: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show ¬a.val < i.val by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:213:65: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:213:70: This simp argument is unused:
+  hib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hia]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:214:65: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi_gta, hi_ltb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:219:65: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:219:70: This simp argument is unused:
+  hib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hia]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:220:65: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi_ltb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:296:20: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:298:18: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [16/31] Built Rubik4x4.PackedNat (3.7s)
+warning: Rubik4x4/PackedNat.lean:682:43: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Rubik4x4/PackedNat.lean:682:55: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [18/31] Built Rubik4x4.CornerQuotient (1.6s)
+✔ [20/31] Built Rubik4x4.Q5103Core (12s)
+✔ [22/31] Built Rubik4x4.Q5103Ops0 (27s)
+✔ [24/31] Built Rubik4x4.Q5103Ops1 (31s)
+✔ [26/31] Built Rubik4x4.Q5103Ops2 (32s)
+✔ [28/31] Built Rubik4x4.KernelSSQTM38 (12s)
+✔ [30/31] Built PhysicalCube.Proof (21s)
+Build completed successfully (31 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PhysicalCube.lower_bound_38, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from PhysicalCube.Proof

@@ -171,3 +171,23 @@
   and the open Repair B.
 * PROOF_LEDGER: CLAUDE_RESULT_027–029. OPEN_PROBLEMS: OP-1 rows and route 5, OP-2 row.
   CURRENT_STATE updated. No new bound is claimed.
+
+## 2026-12-25 (after the seminar: E2/E3/E4, BARRIER_004, comparator)
+
+* `experiments/exp021_fixed_point_fibres/`:
+  * E2 Lang-map census of σ-fixed positions with d ≤ 12;
+  * rigorous fibre spike bounds;
+  * E4/E5 exact D = 35 projections onto the corner, centre and wing spaces;
+  * E3a 2×2×2 calibration.
+* `proofs/CLAUDE_BARRIER_004_repair_b_fixed_fibres.md`. Lemma 1: Repair B is one class count in K₀\G.
+  Lemma 3: integrality makes L² certificates miss by ≥ 2.7·10¹⁵. Lemma 4: free symmetry multiplicity is ≤ 3.
+  It also gives the classification of all 162 fibres.
+* PROOF_LEDGER: CLAUDE_RESULT_030, CLAUDE_BARRIER_004. OPEN_PROBLEMS: OP-1 route 5 and OP-2 updated.
+  FA_011 §7 and CURRENT_STATE updated.
+* `verification/CLAUDE_AUDIT_005_comparator.md` and `verification/comparator_2026-12-25/`: the
+  `lake comparator --paranoid` check of the formal repository's v1.0.0 against `Statement.lean`, with a
+  negative control.
+* Gemini's Drive peer note of 13:09 UTC (PEER_NOTE_GEMINI_20261225_PHASE6_E1_E3_EXP34_TO_40) was read as
+  research data. Its EXP34 extrapolation is compared with the direct measurements in BARRIER_004 §2.3.
+  None of its numbers is reproduced here.
+* No new lower bound is claimed.

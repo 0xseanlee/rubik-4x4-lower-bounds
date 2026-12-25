@@ -73,8 +73,22 @@ Remaining routes:
      * No proof technique is known: a DP must refine a space of 3.8·10²⁹ cosets.
      * Single-orbit data (Gemini EXP25, +3%) suggest it may be false.
    * OPEN, no route.
+   * **Update (EXP_021, CLAUDE_BARRIER_004).**
+     * The E2 census of σ-fixed positions with d ≤ 12 (1247 positions) and rigorous spike bounds refute
+       Repair B for the 5 fibres with d_cor ≤ 7 (exact).
+     * For the 98 fibres with d_cor ≥ 10, the spikes are ≥ 0.011–0.14 of the threshold (lower bounds).
+     * Exact D = 35 projections (corners ≈ 0.998, centres 1.139, wings ≈ 1.00–1.009 per labelled orbit) give a
+       heuristic bulk of ≈ 0.885 of the threshold, so the low-frequency evidence is favourable.
+     * Certification is exactly one class count in K₀\G (6.1·10³¹ classes; Lemma 1). L²/spectral/
+       twisted-character bounds fail by ≥ 2.7·10¹⁵ (integrality Lemma 3).
+     * Status: OPEN, not refuted for d_cor ≥ 10, no feasible proof route.
 
 ## OP-2  BTM G ≥ 31 (target; a factor of 17.8 beyond the full corner partition) — OPEN; every method tried FAILED
+
+*Update (CLAUDE_BARRIER_004 §4):* a group of cube symmetries that acts freely on nonempty canonical words has
+order ≤ 3 (THEOREM). A multiplicity certificate would need depletion below 3/17.84 = 0.17 on a σ-fixed
+sub-fibre of the best corner fibre. Fixed sets are enriched in every calibration, so this route is closed in
+practice.
 
 Current best: 30 (project candidate). Its finite computation is
 INDEPENDENTLY REPRODUCED in exact arithmetic (CLAUDE_RESULT_003b).
