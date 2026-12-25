@@ -12,6 +12,11 @@
   product of two separate results) is a realistic estimate of the joint value. It is above 1 and
   certifies nothing. The full joint computation (1.2·10¹³ states per layer) is out of reach.
   Gemini's H_C distances are reproduced (CLAUDE_RESULT_025); its BTM figures are cumulative.
+* **Feasibility (BARRIER_003, FA_010).** Joint, multi-marginal and capped combinations of known
+  quotients reduce to single coset spaces. Moment and Fourier certificates would need
+  square-root cancellation. A counting certificate for OBTM 36 needs a class at ≤ 0.49 of the mean
+  density; the best known holds 0.777. For BTM 31 a further factor of about 0.074 beyond the
+  corner partition is needed. No feasible route below 1 is known for either target.
 * No new lower bound is claimed.
 
 ## Phase IV (owner's directive after CLAUDE_BACKUP_007)

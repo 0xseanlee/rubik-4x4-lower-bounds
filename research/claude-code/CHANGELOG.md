@@ -154,3 +154,10 @@
   (CLAUDE_RESULT_025). Gemini's BTM per-cost figures are cumulative.
 * PROOF_LEDGER, EXPERIMENT_LOG and CURRENT_STATE updated. No new lower bound is claimed.
 
+## 2026-12-25 (BARRIER_003, FA_010)
+
+* `proofs/CLAUDE_BARRIER_003_combining_certificates.md`: lemmas on joint and multi-marginal
+  tracking, capping, a Fourier second-moment identity and random-model class sizes.
+* `failed-approaches/FA_010_joint_quotient_pruning.md`: the "≈ 1.59" route, measured and closed.
+* OPEN_PROBLEMS OP-1 and OP-2, PROOF_LEDGER and CURRENT_STATE updated. No new bound is claimed.
+

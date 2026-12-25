@@ -24,6 +24,7 @@ CLAUDE_RESULT_008).
 | explicit far position by PDB-guided search | ≥ 5.5·10³¹ nodes with `h_max = 11` | FA_007, EXP_014 (exact PDB maxima) | FAILED (FA_007) |
 | colouring coset spaces, corner and wing frames (wings × centre colours, ≤ 5.1·10⁷ classes) | 1.752962 (best, wing frame, three centre colours); Gemini's 1.763874 reproduced | EXP_016 (double precision) | FAILED (FA_008) |
 | non-Young (non-colouring) coset spaces of the wing labels | worse than Young at equal size (e.g. 2.0637 vs 2.0286 at 2·10⁶ classes) | EXP_018 (double precision) | FAILED (FA_009) |
+| best colouring quotient × relation pruning (weight ≤ 6), jointly | ≈ 1.59–1.60 (gains multiply to within 0.12% where measured; full program 1.2·10¹³ states per layer) | EXP_020 (double precision), BARRIER_003 | FAILED (FA_010) |
 
 **Barrier (CLAUDE_BARRIER_001).**
 * Any certificate built from relations valid in the labeled group must count at least
@@ -60,6 +61,10 @@ Remaining routes:
    collisions are not captured by the weight ≤ 8 census. This is OPEN, with no
    candidate. Families of conjugated short relations and left-subgroup orbits reduce to
    rules already measured (BARRIER_002 §3).
+4. **A quotient with a strong structural deficit.** Its best class would hold at most about
+   0.49 of the mean density; the best colouring holds 0.777. Joint, multi-marginal and capped
+   variants of known quotients reduce to single coset spaces and give nothing new. Moment and
+   Fourier certificates need square-root cancellation (BARRIER_003). OPEN, with no candidate.
 
 ## OP-2  BTM G ≥ 31 (target; a factor of 17.8 beyond the full corner partition) — OPEN; every method tried FAILED
 
@@ -75,6 +80,7 @@ INDEPENDENTLY REPRODUCED in exact arithmetic (CLAUDE_RESULT_003b).
 | + relations ≤ 5 in the best fiber | > 13.5 (the uniform estimate is a lower value; pruning is weaker in hard fibers) | EXP_006 × EXP_007, EXP_011 | FAILED (FA_005) |
 | + relations ≤ 7 | relation densities 0.595, 0.305, 0.149% at w = 5–7 | EXP_009 | FAILED |
 | + centre-colour relations ≤ 5 (prefix and interior) | prefix ≈ 1–2%; interior density ≤ 4·10⁻⁴ | EXP_009/010 | FAILED (FA_006) |
+| + joint quotient × pruning (any combination of these) | > 13.5; needs a further structural deficit ≈ 0.074 | FA_010, BARRIER_003 §4 | FAILED (FA_010) |
 
 * The centre-colour direction requested by the owner was investigated in full
   (FA_006). Its potential falls short by about three orders of magnitude.
