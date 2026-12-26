@@ -8,6 +8,7 @@ independent derivation and count. All counts at OBTM cost ≤ 35.
 | `spike2.py` | exact word counts of the block subgroup J (2×2×2 group) for all states; min over the 162 σ-fixed corner states | `output/spike2.txt` |
 | `check444.py` | independent check in the full model that the 162 elements x_q are σ-fixed (wings, labelled centres, corners) | `output/check444.out` |
 | `axissub.py` | exact number of words that keep the centre axes; class-projected mean over T_q | `output/axissub.out` |
+| `heavy_l2.py` | exact lower bounds for the L² norm of the word density on quotients, from heavy classes | `output/heavy_l2.txt` |
 | `tqproj2.py`, `tqtop.py` | exact T_q-averages of N_35/ρ on the four- and eight-piece colouring spaces (tables from EXP_025) | `output/tqproj2.out`, `output/tqtop.out` |
 | `tq.py`, `tq2.py`, `tq3.py`, `tqcc2.py` | pair-model estimates of the T_q-average (HEURISTIC, superseded by the exact counts) | in this file |
 

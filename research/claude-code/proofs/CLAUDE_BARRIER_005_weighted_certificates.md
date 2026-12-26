@@ -57,8 +57,40 @@ by ‖R_high‖₂·‖g‖₂. For g = 1_A with density p and exact low part ra
   | least density p, V = 0.443 | 2.3 | 3.8 | 7.5 | 22 | 239 (all impossible) |
 
   The measured cold sets have r ≈ 0.4 at density about 10⁻³–10⁻⁴. They miss even the first row by a wide margin.
-* **Conclusion.** The barrier blocks every argument that treats R_high only through its L² norm, at any density. It
-  does **not** block an argument in which g itself has no high part (§3), or an exact count (§4).
+* **Conclusion.** For weights on the *full* position space, the barrier blocks every argument that treats R_high only
+  through its L² norm, at any density. It does **not** block an argument in which g itself has no high part (§3), or an
+  exact count (§4).
+
+### Intermediate quotients: integrality is harmless, heavy classes are not
+
+If g depends only on the class in a quotient Q with M equal classes, then only the projection R_Q matters. The integer
+noise of R_Q has variance of order M/|L|. That is below 10⁻⁶ for M ≤ 10³⁹, so Lemma 3 does not apply there. (An earlier
+version of this section overlooked this.) But another lower bound appears.
+
+**Lemma (heavy classes).** If a set of words of mass s (as a fraction of L) lands in at most c of the M classes, then
+E_u[R_Q²] ≥ s²·M/c.
+
+*Proof.* Cauchy–Schwarz on the c classes. ∎
+
+Exact word counts give (`experiments/exp023_heavy_subgroups/heavy_l2.py`):
+
+| quotient Q | words | M | E_u[R_Q²] ≥ |
+|---|---|---|---|
+| centres by axis | axis-preserving | 9.5·10⁹ | 17.9 |
+| coloured centres | face turns of the 3×3×3 only (mass 2.16·10⁻⁷) | 3.2·10¹⁵ | 6.3 |
+| wing matchings × coloured centres | face turns only | 1.0·10²⁷ | 2.0·10¹² |
+| labelled wings × corners | face turns only | 2.3·10³⁰ | 1.0·10⁻⁴ (this is a bound on the excess over the constant part) |
+
+An L² argument needs ‖R_high‖₂ ≤ (θ−r)·√p, which is about 5·10⁻⁴ for the measured sets. So:
+* **Any quotient that refines "centres by axis" or "coloured centres" is out**, unless the heavy words are first separated
+  from the rest. The heavy classes do not meet the cold set, so a separation is not absurd. But it leaves a density
+  that is no longer the output of the walk, and no spectral estimate applies to it. (The exact low part has norm about 1.1, so
+  the bounds above 6 are carried by R_high. ESTIMATE.)
+* **Wings × corners** (no centres) is not clearly excluded. The excess norm from the face-turn words alone is at least 0.010, about
+  20 times the allowance. Whether that part belongs to R_high depends on how many bodies the exact low part covers (ESTIMATE:
+  it does for a low part of up to about three bodies). The measured coldness is also weaker: ratio about
+  0.54 ± 0.03 on a fraction 10⁻³ of the positions, 0.49 ± 0.05 on 3·10⁻⁴ (`exp022_cold_set_statistics/wkonly.py`). A
+  proof would also need a rigorous spectral bound on all high-body representations of S₂₄. None is known. OPEN.
 
 ## 3. Low-body weights
 
@@ -168,7 +200,9 @@ See EXP_022 for the preregistered test. In short (EXPERIMENTAL EVIDENCE):
 | item | status |
 |---|---|
 | Weighted principle (Theorems 1, 2) | THEOREM (elementary) |
-| L² arguments, any density | barred (exact form THEOREM; the density table is an ESTIMATE) |
+| L² arguments on the full position space, any density | barred (exact form THEOREM; the density table is an ESTIMATE) |
+| L² arguments on quotients that refine centre colourings | barred by heavy classes (THEOREM, exact counts), unless the heavy words are split off |
+| L² arguments on wings × corners | OPEN, unlikely: heavy excess 0.010 against an allowance of about 5·10⁻⁴; no spectral bound known |
 | Sums over an acyclic family of quotients (Theorem 3) | THEOREM: no gain over the best single class |
 | Low-body squares | FAILED at ≤ 28 bodies in the families tried |
 | Single class counts | infeasible (index ≳ 10¹⁸–10²⁰, ESTIMATE) |

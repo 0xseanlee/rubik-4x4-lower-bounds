@@ -89,7 +89,7 @@ Remaining routes:
 * **Statement.** Find an explicit g ≥ 0 and a deterministic, checkable proof that E_words[g] < 0.4430435·E_uniform[g] at D = 35.
   This proves OBTM ≥ 36 (CLAUDE_BARRIER_005, Theorem 1).
 * **Evidence that such g exists.** EXP_022: a frozen g has ratio 0.4148 ± 0.0024 (z = −11.35).
-* **Known obstructions.** L² arguments (integrality), low-body squares (FA_012), acyclic sums of quotients (Theorem 3), and single
+* **Known obstructions.** L² arguments (integrality on the full space, heavy classes on quotients with centre colours), low-body squares (FA_012), acyclic sums of quotients (Theorem 3), and single
   classes below index ≈ 10¹⁸ (estimate).
 * **Not excluded.** Cyclic combinations of large quotients, supersolutions with small loss per step, low-rank propagation with a
   supremum-norm bound.

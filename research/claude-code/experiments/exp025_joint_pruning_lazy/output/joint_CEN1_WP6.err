@@ -1,0 +1,4 @@
+quotient CEN1: 10626 states
+well-definedness checks: 800000 OK
+automaton WP=0: patterns 0, states 190 -> minimal 4, transitions 567
+automaton WP=6: patterns 167477, states 238927 -> minimal 27623, transitions 3333414

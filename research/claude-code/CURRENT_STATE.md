@@ -8,7 +8,8 @@
   analysis on 10⁹ samples. The result is z = −11.35 against "diameter ≤ 35". This is evidence, not a proof. An independent
   replication with a second program is preregistered (`PREREGISTRATION_3.md`).
 * **The missing step for a proof (BARRIER_005):** a deterministic evaluation of E_words[g] for one dense weight, to within
-  about 6%. L² arguments are barred at every density. Low-body squares fail at feasible size (FA_012). Acyclic sums of
+  about 6%. L² arguments are barred on the full position space (integrality) and on
+  quotients that see centre colours (heavy classes); wings × corners is open but lacks a spectral bound. Low-body squares fail at feasible size (FA_012). Acyclic sums of
   quotients gain nothing (Theorem 3).
 * **Repair B is FAILED** on all 162 σ-fixed corner fibres (Astra first; independently PROOF_004). The statements about "98
   open fibres" further down are superseded.

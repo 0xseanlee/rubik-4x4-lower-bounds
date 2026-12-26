@@ -1,0 +1,7 @@
+|L| = 16705346856578305514404373714537038078964105920  outer-only words = 3615892015771482829480815056948837866672  mass 2.165e-07 ; block-subgroup words = 3094327439547160663851584716  mass 1.852e-19
+centres by axis, axis-preserving words (axissub.py)            M = 9.466e+09  classes hit <= 6  E_u[R^2] >= 1.791e+01   (noise M/|L| = 5.7e-37)
+wing matchings (edge pairs), outer-only words                  M = 3.162e+11  classes hit <= 1  E_u[R^2] >= 1.482e-02   (noise M/|L| = 1.9e-35)
+coloured centres, outer-only words                             M = 3.247e+15  classes hit <= 24  E_u[R^2] >= 6.338e+00   (noise M/|L| = 1.9e-31)
+wing matchings x coloured centres, outer-only words            M = 1.027e+27  classes hit <= 24  E_u[R^2] >= 2.004e+12   (noise M/|L| = 6.1e-20)
+labelled wings x corners, outer-only words (3x3x3 states x 24) M = 2.280e+30  classes hit <= 1038048078587756544000  E_u[R^2] >= 1.029e-04   (noise M/|L| = 1.4e-16)
+all positions, block-subgroup words                            M = 7.401e+45  classes hit <= 3674160  E_u[R^2] >= 6.911e+01   (noise M/|L| = 4.4e-01)

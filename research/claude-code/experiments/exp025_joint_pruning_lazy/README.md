@@ -24,12 +24,13 @@ the joint count is computed.
 | CEN2 ({x-axis centres \| rest}) | 735,471 | 3 | 1.927213 | 1.915334 | 1.914668 | 1.000348 |
 | CEN2 | 735,471 | 4 | 1.927213 | 1.878844 | 1.876530 | 1.001233 |
 | WING8 (eight wings with \|y\| = 1) | 735,471 | 3 | 1.954415 | 1.941430 | 1.941693 | 0.999864 |
-| WING8 | 735,471 | 4 | running | | | |
-| CEN1 | 10,626 | 6 | running | | | |
+| WING8 | 735,471 | 4 | 1.954415 | 1.902216 | 1.903016 | 0.999580 |
+| CEN1 | 10,626 | 6 | 2.106601 | 1.917836 | 1.914163 | 1.001919 |
 
-**Reading.** The joint value differs from the product by at most 0.13% so far, in both directions. Nothing here comes near 1.
+**Reading.** The joint value differs from the product by at most 0.19%, in both directions (below the product for the
+wings, above it for the centres). Nothing here comes near 1.
 
 * The CEN1, w = 4 row reproduces EXP_020, which used a different program.
-* A first run of CEN1 with w = 6 in double precision was killed for lack of memory. It is repeated in single precision. The
+* A first run of CEN1 with w = 6 in double precision was killed for lack of memory. It was repeated in single precision. The
   single-precision program gives the same six decimals as the double one on CEN1, w = 4.
 * `obtm6.minred.txt` (the relations) comes from EXP_006.
