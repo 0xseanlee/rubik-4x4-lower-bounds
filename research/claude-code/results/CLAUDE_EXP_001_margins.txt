@@ -1,0 +1,74 @@
+fiber F = 2.014392e+39
+== SSTM  generators/axis rows (cost: r0 r1 r2 r3)
+   1: 6 2 2 2
+   2: 9 12 12 12
+   3: 0 2 2 2
+  d=30  avg ratio 0.0023088  min ratio 0.00064727 at 627623  target123080 0.00077597
+  d=31  avg ratio 0.063056  min ratio 0.019773 at 627623  target123080 0.023385
+  d=32  avg ratio 1.7222  min ratio 0.59785 at 627623  target123080 0.69841
+  d=33  avg ratio 47.035  min ratio 17.912 at 926240  target123080 20.689
+  d=34  avg ratio 1284.6  min ratio 532.2 at 1306696  target123080 608.37
+  d=35  avg ratio 35084  min ratio 15696 at 627623  target123080 17771
+== OBTM  generators/axis rows (cost: r0 r1 r2 r3)
+   1: 0 3 3 3
+   2: 9 6 6 6
+   3: 6 7 7 7
+  d=33  avg ratio 0.0052521  min ratio 0.0052167 at 39366  target123080 0.0052301
+  d=34  avg ratio 0.10888  min ratio 0.10832 at 39366  target123080 0.10853
+  d=35  avg ratio 2.2571  min ratio 2.2482 at 192456  target123080 2.2517
+  d=36  avg ratio 46.791  min ratio 46.65 at 1458  target123080 46.705
+  d=37  avg ratio 970  min ratio 967.78 at 15309  target123080 968.65
+  d=38  avg ratio 20109  min ratio 20074 at 15309  target123080 20087
+== BTM  generators/axis rows (cost: r0 r1 r2 r3)
+   1: 9 3 3 3
+   2: 6 12 13 12
+   3: 0 1 0 1
+  d=27  avg ratio 0.0010588  min ratio 0.00021579 at 926240  target123080 0.0002688
+  d=28  avg ratio 0.040499  min ratio 0.0095256 at 2486935  target123080 0.011666
+  d=29  avg ratio 1.5491  min ratio 0.41479 at 627623  target123080 0.50019
+  d=30  avg ratio 59.255  min ratio 17.844 at 3225314  target123080 21.217
+  d=31  avg ratio 2266.6  min ratio 759.31 at 1453345  target123080 891.3
+  d=32  avg ratio 86699  min ratio 31997 at 3295189  target123080 37120
+== SSQTM  generators/axis rows (cost: r0 r1 r2 r3)
+   1: 4 2 0 2
+   2: 6 6 4 6
+   3: 4 6 8 6
+   4: 1 2 4 2
+  d=36  avg ratio 0.8064  min ratio 0.2691 at 123080  target123080 0.2691
+  d=37  avg ratio 14.934  min ratio 5.4115 at 123080  target123080 5.4115
+  d=38  avg ratio 276.55  min ratio 108.11 at 123080  target123080 108.11
+  d=39  avg ratio 5121.4  min ratio 2147.1 at 2123004  target123080 2147.1
+  d=40  avg ratio 94842  min ratio 42410 at 123080  target123080 42410
+  d=41  avg ratio 1.7564e+06  min ratio 8.3351e+05 at 123080  target123080 8.3351e+05
+== OBQTM  generators/axis rows (cost: r0 r1 r2 r3)
+   1: 0 3 0 3
+   2: 6 0 9 0
+   3: 0 10 0 10
+   4: 9 0 6 0
+   5: 0 3 0 3
+   6: 0 0 1 0
+  d=40  avg ratio 3.0579  min ratio 0.39381 at 123080  target123080 0.39381
+  d=41  avg ratio 43.738  min ratio 5.6552 at 130366  target123080 80.937
+  d=42  avg ratio 625.6  min ratio 80.937 at 897194  target123080 80.937
+  d=43  avg ratio 8948.3  min ratio 1160.8 at 1709259  target123080 16611
+  d=44  avg ratio 1.2799e+05  min ratio 16611 at 123080  target123080 16611
+  d=45  avg ratio 1.8307e+06  min ratio 2.3804e+05 at 165072  target123080 3.4058e+06
+== BQTM  generators/axis rows (cost: r0 r1 r2 r3)
+   1: 6 3 0 3
+   2: 9 9 9 9
+   3: 0 4 6 4
+   4: 0 0 1 0
+  d=31  avg ratio 0.033021  min ratio 0.0070677 at 123080  target123080 0.0070677
+  d=32  avg ratio 0.88273  min ratio 0.21332 at 123080  target123080 0.21332
+  d=33  avg ratio 23.598  min ratio 6.3718 at 123080  target123080 6.3718
+  d=34  avg ratio 630.83  min ratio 188.55 at 1191830  target123080 188.55
+  d=35  avg ratio 16864  min ratio 5532.5 at 123080  target123080 5532.5
+  d=36  avg ratio 4.5081e+05  min ratio 1.611e+05 at 123080  target123080 1.611e+05
+== ATM  generators/axis rows (cost: r0 r1 r2 r3)
+   1: 15 16 16 16
+  d=20  avg ratio 0.00020781  min ratio 0.00010507 at 310237  target123080 0.00011842
+  d=21  avg ratio 0.026184  min ratio 0.014876 at 512304  target123080 0.016482
+  d=22  avg ratio 3.2991  min ratio 2.0637 at 1306696  target123080 2.2538
+  d=23  avg ratio 415.69  min ratio 281.6 at 310237  target123080 303.78
+  d=24  avg ratio 52377  min ratio 37908 at 310237  target123080 40462
+  d=25  avg ratio 6.5995e+06  min ratio 5.0462e+06 at 3016189  target123080 5.337e+06

@@ -1,0 +1,9 @@
+fail P1|1,t6,c1/1,orbit37   index   5040 |H|    729 xs      1 ratio 1.390957 x 0123456:0000000 z 5123406:0000000
+fail P1|1,t5,c1/1,orbit30   index  15120 |H|    243 xs      7 ratio 1.264367 x 0512346:0000000 z 0135246:0000000
+fail P1|1,t5,c1/1,orbit31   index  15120 |H|    243 xs     21 ratio 1.280694 x 2340156:0000000 z 3250416:0000000
+fail P1|1,t5,c1/1,orbit32   index  15120 |H|    243 xs     21 ratio 1.284929 x 2013456:0000000 z 5104326:0000000
+fail P1|1,t5,c1/1,orbit33   index  15120 |H|    243 xs    105 ratio 1.249446 x 1342056:0000000 z 2341056:0000000
+fail P1|1,t5,c1/1,orbit34   index  15120 |H|    243 xs     35 ratio 1.298949 x 0345162:0000000 z 0213465:1000002
+fail P1|1,t5,c1/1,orbit35   index  15120 |H|    243 xs     70 ratio 1.208871 x 1243560:0000000 z 1243650:0000000
+fail P1|1,t5,c1/1,orbit36   index  15120 |H|    243 xs    105 ratio 1.206961 x 4502613:0000000 z 2614503:0000000
+END scanned 8 of 37 listed subgroups, first hit index -1

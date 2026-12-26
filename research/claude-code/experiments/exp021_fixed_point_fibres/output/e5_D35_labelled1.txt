@@ -1,0 +1,10 @@
+D=35 |L<=D|=1.6705346857e+46
+labelled wing orbit 0: states 12144, total/|L|=1.000000000, home ratio 1.714342; sigma-invariant classes 24: mean 1.008991 min 0.866550 max 1.714342
+labelled wing orbit 1: states 12144, total/|L|=1.000000000, home ratio 1.020133; sigma-invariant classes 24: mean 1.003793 min 0.965892 max 1.020133
+labelled wing orbit 2: states 12144, total/|L|=1.000000000, home ratio 1.010000; sigma-invariant classes 24: mean 1.003144 min 0.962649 max 1.056088
+labelled wing orbit 3: states 12144, total/|L|=1.000000000, home ratio 1.006862; sigma-invariant classes 24: mean 1.003084 min 0.972004 max 1.010638
+labelled wing orbit 4: states 12144, total/|L|=1.000000000, home ratio 1.010000; sigma-invariant classes 24: mean 1.003144 min 0.962649 max 1.056088
+labelled wing orbit 5: states 12144, total/|L|=1.000000000, home ratio 1.006862; sigma-invariant classes 24: mean 1.003084 min 0.972004 max 1.010638
+labelled wing orbit 6: states 12144, total/|L|=1.000000000, home ratio 1.005358; sigma-invariant classes 24: mean 1.003728 min 0.986659 max 1.011931
+labelled wing orbit 7: states 12144, total/|L|=1.000000000, home ratio 1.014174; sigma-invariant classes 24: mean 1.005531 min 0.981169 max 1.014174
+mean over 8 orbits: 1.004312

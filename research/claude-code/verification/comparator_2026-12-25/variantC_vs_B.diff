@@ -1,0 +1,4 @@
+97c97
+< def Statement : Prop := ∃ s : State, Reachable s ∧ ¬ SolvableIn 37 s
+---
+> def Statement : Prop := ∃ s : State, Reachable s ∧ ¬ SolvableIn 38 s

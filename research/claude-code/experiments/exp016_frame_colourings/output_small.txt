@@ -1,0 +1,64 @@
+## frame 0 0 0 : uniform
+classes 1 (1 x 1 x 1)
+STATS chi2 5.435745e-30  logdens mean -0.00000 sd 0.00000  min -0.00000  q1e-4 -0.00000 q1e-2 -0.00000 median -0.00000 max -0.00000  gauss_pred_min -0.00000
+aaaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxAAAAAAAAAAAAAAAAAAAAAAAA d=35 anchor 000 reached 1/1 words/N 2.257114 (sum check -2.331e-15) min/mean 1.000000  BOUND RATIO min*reach/N 2.257114
+## frame 0 0 0 : 1 wing
+classes 24 (1 x 24 x 1)
+STATS chi2 2.208518e-03  logdens mean -0.00100 sd 0.04348  min -0.05631  q1e-4 -0.05631 q1e-2 -0.05631 median -0.00831 max 0.19212  gauss_pred_min -0.11062
+aaaaaaaawxxxxxxxxxxxxxxxxxxxxxxxAAAAAAAAAAAAAAAAAAAAAAAA d=35 anchor 000 reached 24/24 words/N 2.257114 (sum check -2.887e-15) min/mean 0.945245  BOUND RATIO min*reach/N 2.133526
+## frame 0 0 0 : 2 wings as a set
+classes 276 (1 x 276 x 1)
+STATS chi2 3.022982e-03  logdens mean -0.00139 sd 0.05163  min -0.09268  q1e-4 -0.09268 q1e-2 -0.05789 median -0.01549 max 0.26923  gauss_pred_min -0.17449
+aaaaaaaawwxxxxxxxxxxxxxxxxxxxxxxAAAAAAAAAAAAAAAAAAAAAAAA d=35 anchor 000 reached 276/276 words/N 2.257114 (sum check -3.442e-15) min/mean 0.911485  BOUND RATIO min*reach/N 2.057325
+## frame 0 0 0 : one centre colour
+classes 10626 (1 x 1 x 10626)
+STATS chi2 3.713056e-03  logdens mean -0.00159 sd 0.05447  min -0.06901  q1e-4 -0.06881 q1e-2 -0.06203 median -0.00609 max 0.59309  gauss_pred_min -0.23616
+aaaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxAAAABBBBBBBBBBBBBBBBBBBB d=35 anchor 000 reached 10626/10626 words/N 2.257114 (sum check -4.885e-15) min/mean 0.933316  BOUND RATIO min*reach/N 2.106601
+## frame 0 0 0 : opposite pair merged
+classes 735471 (1 x 1 x 735471)
+STATS chi2 1.869048e+00  logdens mean -0.01184 sd 0.11715  min -0.15801  q1e-4 -0.15517 q1e-2 -0.13280 median -0.03603 max 6.49664  gauss_pred_min -0.62075
+aaaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxAAAABBBBBBBBBBBBBBBBAAAA d=35 anchor 000 reached 735471/735471 words/N 2.257114 (sum check 7.327e-15) min/mean 0.853839  BOUND RATIO min*reach/N 1.927213
+## frame 0 0 0 : adjacent pair merged
+classes 735471 (1 x 1 x 735471)
+STATS chi2 1.614099e-03  logdens mean -0.00077 sd 0.03875  min -0.08023  q1e-4 -0.07979 q1e-2 -0.06638 median -0.00694 max 1.22519  gauss_pred_min -0.20215
+aaaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxAAAAAABBBBBBAABBBBBBBBBB d=35 anchor 000 reached 735471/735471 words/N 2.257114 (sum check 2.176e-14) min/mean 0.922905  BOUND RATIO min*reach/N 2.083102
+## frame 0 0 0 : corner triple
+classes 2704156 (1 x 1 x 2704156)
+STATS chi2 2.878529e-03  logdens mean -0.00135 sd 0.05129  min -0.10084  q1e-4 -0.09884 q1e-2 -0.08362 median -0.00921 max 1.14536  gauss_pred_min -0.28051
+aaaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxAAAAAAABABBBAAABABBBBBBB d=35 anchor 000 reached 2704156/2704156 words/N 2.257114 (sum check -8.504e-14) min/mean 0.904078  BOUND RATIO min*reach/N 2.040608
+## frame 0 0 0 : x-,x+,y- vs rest
+classes 2704156 (1 x 1 x 2704156)
+STATS chi2 1.868387e-02  logdens mean -0.00484 sd 0.08600  min -0.10447  q1e-4 -0.10131 q1e-2 -0.08412 median -0.02043 max 2.22241  gauss_pred_min -0.47287
+aaaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxAAAAAABBBBBBAABBBBBBAAAA d=35 anchor 000 reached 2704156/2704156 words/N 2.257114 (sum check 4.441e-15) min/mean 0.900798  BOUND RATIO min*reach/N 2.033203
+## frame 0 0 1 : opposite pair x
+classes 735471 (1 x 1 x 735471)
+STATS chi2 1.870238e+00  logdens mean -0.01202 sd 0.11863  min -0.18693  q1e-4 -0.17642 q1e-2 -0.14253 median -0.03509 max 6.52205  gauss_pred_min -0.62863
+aaaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxAAAABBBBBBBBBBBBBBBBAAAA d=35 anchor 001 reached 735471/735471 words/N 2.257114 (sum check 3.064e-14) min/mean 0.829499  BOUND RATIO min*reach/N 1.872274
+## frame 0 0 1 : opposite pair z
+classes 735471 (1 x 1 x 735471)
+STATS chi2 1.869070e+00  logdens mean -0.01185 sd 0.11725  min -0.17022  q1e-4 -0.16143 q1e-2 -0.13393 median -0.03586 max 6.49665  gauss_pred_min -0.62127
+aaaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxBBBBBBAAAABBBBAAAABBBBBB d=35 anchor 001 reached 735471/735471 words/N 2.257114 (sum check 9.770e-15) min/mean 0.843482  BOUND RATIO min*reach/N 1.903835
+## frame 0 0 0 : wing 0 x one colour
+classes 255024 (1 x 24 x 10626)
+STATS chi2 6.366024e-03  logdens mean -0.00281 sd 0.07279  min -0.15531  q1e-4 -0.14430 q1e-2 -0.11211 median -0.01417 max 0.76936  gauss_pred_min -0.36599
+aaaaaaaawxxxxxxxxxxxxxxxxxxxxxxxAAAABBBBBBBBBBBBBBBBBBBB d=35 anchor 000 reached 255024/255024 words/N 2.257114 (sum check 2.665e-15) min/mean 0.856150  BOUND RATIO min*reach/N 1.932428
+## frame 0 0 1 : extra wing 1 x one colour
+classes 255024 (1 x 24 x 10626)
+STATS chi2 6.962558e-03  logdens mean -0.00291 sd 0.07353  min -0.12682  q1e-4 -0.11711 q1e-2 -0.09426 median -0.01579 max 1.50296  gauss_pred_min -0.36917
+aaaaaaaaxwxxxxxxxxxxxxxxxxxxxxxxAAAABBBBBBBBBBBBBBBBBBBB d=35 anchor 001 reached 244398/255024 words/N 2.257114 (sum check 5.551e-15) min/mean 0.880889  BOUND RATIO min*reach/N 1.988267
+## frame 0 0 1 : extra wing 2 x one colour
+classes 255024 (1 x 24 x 10626)
+STATS chi2 4.595173e-03  logdens mean -0.00202 sd 0.06182  min -0.12071  q1e-4 -0.10926 q1e-2 -0.08669 median -0.00823 max 0.66773  gauss_pred_min -0.30995
+aaaaaaaaxxwxxxxxxxxxxxxxxxxxxxxxAAAABBBBBBBBBBBBBBBBBBBB d=35 anchor 001 reached 244398/255024 words/N 2.257114 (sum check -6.550e-15) min/mean 0.886293  BOUND RATIO min*reach/N 2.000465
+## frame 0 0 1 : extra wing 8 x one colour
+classes 255024 (1 x 24 x 10626)
+STATS chi2 4.188737e-03  logdens mean -0.00182 sd 0.05855  min -0.11961  q1e-4 -0.10190 q1e-2 -0.07785 median -0.00715 max 0.63370  gauss_pred_min -0.29347
+aaaaaaaaxxxxxxxxwxxxxxxxxxxxxxxxAAAABBBBBBBBBBBBBBBBBBBB d=35 anchor 001 reached 244398/255024 words/N 2.257114 (sum check -1.998e-15) min/mean 0.887264  BOUND RATIO min*reach/N 2.002655
+## frame 0 0 1 : opposite pair x, corner position 0
+classes 5883768 (8 x 1 x 735471)
+STATS chi2 1.870451e+00  logdens mean -0.01210 sd 0.11936  min -0.19825  q1e-4 -0.18162 q1e-2 -0.14669 median -0.03489 max 6.53323  gauss_pred_min -0.67855
+baaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxAAAABBBBBBBBBBBBBBBBAAAA d=35 anchor 001 reached 5883768/5883768 words/N 2.257114 (sum check 7.239e-14) min/mean 0.820161  BOUND RATIO min*reach/N 1.851197
+## frame 0 0 0 : 2 labelled wings x one colour
+classes 5865552 (1 x 552 x 10626)
+STATS chi2 9.197482e-03  logdens mean -0.00392 sd 0.08565  min -0.19890  q1e-4 -0.17024 q1e-2 -0.12662 median -0.02157 max 1.58878  gauss_pred_min -0.48209
+aaaaaaaavwxxxxxxxxxxxxxxxxxxxxxxAAAABBBBBBBBBBBBBBBBBBBB d=35 anchor 000 reached 5865552/5865552 words/N 2.257114 (sum check -1.228e-13) min/mean 0.819635  BOUND RATIO min*reach/N 1.850009

@@ -1,0 +1,54 @@
+# certificates/
+
+| ID | File | Content | Lines | SHA-256 (gzip file) | SHA-256 (uncompressed) |
+|---|---|---|---:|---|---|
+| CLAUDE_CERT_001 | `CLAUDE_CERT_001_OBTM_minred_w6.txt.gz` | all minimal reducible OBTM syllable words of weight ≤ 6, each with its least equal word | 167,477 | `d3ac8001a5bb3df277d2f0404f864f272d31ce88349513da3d594f9d68cf2cc3` | `3dea4c5cb691091e2171b8c5d72b412d0b6b84021f469ae68f711ab1f0c1f0a6` |
+| CLAUDE_CERT_002 | `CLAUDE_CERT_002_BTM_minred_w5.txt.gz` | all minimal reducible BTM syllable words of weight ≤ 5, each with its least equal word | 500,540 | `79917836d0ce71e44e3c802e73b683db2a2f68600c37f7213a34909a415e9566` | `913ea69ed9c872270e041a7c05d53bc5e3668decea504331d24c653621392f4c` |
+
+Both are produced by `experiments/exp004_labeled_ball/ball.cpp` (CLAUDE_EXP_004/005).
+Two runs, with and without visible-position tracking, produced byte-identical files.
+
+## Line format
+
+`w L | y | w' L' | y'`
+
+* `y` is a reducible word of weight `w` with `L` syllables, all of whose proper
+  factors are least. `y'` is the least word with the same labeled-group element.
+* A syllable is written as its index `s = 63·axis + code − 1`, with
+  `code = c + 4b + 16a`, where c, b, a are the quarter-turn exponents of layers 1, 2, 3
+  on that axis (layer 0, which holds the anchor corner, never turns).
+
+## What a certificate line proves
+
+The relation `ev(y) = ev(y')` in the anchored labeled group, together with
+`y' ≺ y`. So `y` is a reducible word in the sense of CLAUDE_PROOF_001, and every
+`≺`-least word avoids it as a factor.
+
+* The file is **not** needed to be complete for soundness (PROOF_001 remark 2).
+* Completeness, i.e. that these are *all* the minimal reducible words up to that
+  weight, rests on the single C++ enumeration. The automaton check
+  `T_d = g_d` (CLAUDE_EXP_006) is consistent with it.
+
+## Independent verification
+
+```sh
+gunzip -k CLAUDE_CERT_001_OBTM_minred_w6.txt.gz CLAUDE_CERT_002_BTM_minred_w5.txt.gz
+python3 -I ../experiments/exp004_labeled_ball/verify_sticker.py certs OBTM CLAUDE_CERT_001_OBTM_minred_w6.txt
+python3 -I ../experiments/exp004_labeled_ball/verify_sticker.py certs BTM  CLAUDE_CERT_002_BTM_minred_w5.txt
+```
+
+The checker uses a separately written pure-Python 96-facelet model. For every
+line it checks:
+
+* the weights and lengths;
+* that both words are alternating;
+* `y' ≺ y`;
+* equality of the full labeled facelet states.
+
+Recorded result: all 167,477 OBTM lines (5.6 s) and all 500,540 BTM lines (14.8 s)
+pass (`results/CLAUDE_EXP_004_python_checks.txt`).
+
+The three BTM weight-2 lines are `72 9 → 9 72`, `135 9 → 9 135` and
+`135 72 → 72 135`. Syllables 9, 72 and 135 are the middle-block half turns
+`(c,b,a) = (2,2,0)` on axes x, y and z, so these lines are exactly the
+commutations of CLAUDE_CONJ_001.

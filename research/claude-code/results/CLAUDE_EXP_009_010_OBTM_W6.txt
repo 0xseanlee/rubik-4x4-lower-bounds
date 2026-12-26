@@ -1,0 +1,47 @@
+tables: group 2^28 slots (est 109942624), visible 2^28 slots
+metric OBTM  per-axis cost rows: s1=9 s2=27 s3=27
+w A_w cand_w g_w red_w minred_w vis_w | g_w/g_{w-1} A_w/A_{w-1} g_w/A_w
+1 27 27 27 0 0 27 | 27.000000 27.000000 1.000000   minred by length:
+2 567 567 567 0 0 567 | 21.000000 21.000000 1.000000   minred by length:
+3 11745 11745 11742 3 3 11742 | 20.708995 20.714286 0.999745   minred by length: L3:3
+4 243486 243432 243152 280 226 243152 | 20.707886 20.731034 0.998628   minred by length: L2:3 L3:12 L4:211
+5 5047596 5041422 5027471 13951 9305 5026667 | 20.676248 20.730539 0.996013   minred by length: L3:366 L4:3327 L5:5612
+6 104639202 104258754 103859254 399500 157943 103810159 | 20.658350 20.730503 0.992546   minred by length: L3:2328 L4:8667 L5:124446 L6:22502
+alternating growth lambda = 20.730510
+
+== EXP_010 centre-colour pairs (least words with equal corners and wings), max class size 19, 9 s
+w g_w classes y_with_partner pairs pairs_fl | solved: y_vis_redundant (g_w-vis_w) check | random colouring: sum_y min(1,sum_z P)/lam^w (all z) (z differing in first and last syllable)
+1 27 0 0 0 0 | 0 0 OK | 0.0000e+00 0.0000e+00
+2 567 513 0 0 0 | 0 0 OK | 0.0000e+00 0.0000e+00
+3 11742 2916 0 0 0 | 0 0 OK | 0.0000e+00 0.0000e+00
+4 243152 39981 1038 1194 1194 | 0 0 OK | 8.3945e-07 8.3945e-07
+5 5027471 265998 65136 86694 49110 | 804 804 OK | 4.3978e-06 3.1409e-06
+6 103859254 1433693 2461051 3680943 1021719 | 49095 49095 OK | 1.0348e-05 4.3359e-06
+cycle types of sigma over pairs differing in first and last syllable (count, solved-preserving count, P_mono exact = num/3246670537110000):
+  3^2            count 304617 solved 0 P_mono 578918340000/3246670537110000 = 1.7831e-04
+  3^4            count 227856 solved 0 P_mono 299376000/3246670537110000 = 9.2210e-08
+  2^4            count 215610 solved 29452 P_mono 1095404310000/3246670537110000 = 3.3739e-04
+  5 3            count 59520 solved 0 P_mono 0/3246670537110000 = 0.0000e+00
+  2^8            count 52026 solved 1302 P_mono 510678000/3246670537110000 = 1.5729e-07
+  5^2            count 31944 solved 0 P_mono 0/3246670537110000 = 0.0000e+00
+  3^8            count 31500 solved 0 P_mono 0/3246670537110000 = 0.0000e+00
+  3^4 2^4        count 26520 solved 0 P_mono 51840/3246670537110000 = 1.5967e-11
+  4^4            count 13734 solved 0 P_mono 25200/3246670537110000 = 7.7618e-12
+  7^2            count 10656 solved 0 P_mono 0/3246670537110000 = 0.0000e+00
+  2^2            count 10416 solved 288 P_mono 56830483710000/3246670537110000 = 1.7504e-02
+  3^2 2^4        count 9000 solved 0 P_mono 333396000/3246670537110000 = 1.0269e-07
+
+== EXP_009 phase A: weight 7, 1000000 samples, candidate space 2154080214, seed 20261224, 108 s
+g_7 = 2.145130e+09 +- 1.39e+05  (g_7/g_6 = 20.65420 +- 0.00133)
+minred_7 = 1.5337e+06 +- 5.75e+04  (density minred/lam^w = 9.3212e-04)
+vis_7 = 2.143327e+09 +- 1.52e+05 ; least but visibly redundant: 837 of 1000000 samples -> (g-vis)_7 = 1.8030e+06 +- 6.23e+04, (g-vis)/lam^w = 1.0958e-03
+
+== EXP_009 phase B: weight 8, 2000000 samples (visible test on the first 150000), candidate space 44675653356, 566 s
+g_8 = 4.429922e+10 +- 2.89e+06  (g_8/g_7 estimate from phase A is printed above)
+minred_8 = 1.5905e+07 +- 5.96e+05  (density minred/lam^w = 4.6627e-04 +- 1.75e-05); hits 712
+least but visibly redundant: 157 of 150000 samples -> (g-vis)_8 = 4.6761e+07 +- 3.73e+06, (g-vis)/lam^w = 1.3709e-03
+consistency checks performed: 109969682 (corner and wing sticker assignments are functions of the key)
+
+real	10m53.907s
+user	38m43.876s
+sys	0m4.847s

@@ -1,0 +1,64 @@
+quotient CEN1: 10626 states
+well-definedness checks: 800000 OK
+automaton WP=0: patterns 0, states 190, transitions 24003
+automaton WP=3: patterns 3, states 196, transitions 24378
+metric OBTM, quotient CEN1 (10626 states), patterns weight <= 3, automaton states 190 / 196
+d=1 A_d=2.700000000000e+01 T_d=2.700000000000e+01
+d=2 A_d=5.670000000000e+02 T_d=5.670000000000e+02
+d=3 A_d=1.174500000000e+04 T_d=1.174200000000e+04
+d=4 A_d=2.434860000000e+05 T_d=2.433780000000e+05
+d=5 A_d=5.047596000000e+06 T_d=5.044361000000e+06
+d=6 A_d=1.046392020000e+08 T_d=1.045515820000e+08
+d=7 A_d=2.169224064000e+09 T_d=2.166981489000e+09
+d=8 A_d=4.496912024400e+10 T_d=4.491379744800e+10
+d=9 A_d=9.322327807560e+11 T_d=9.309028344230e+11
+d=10 A_d=1.932566064624e+13 T_d=1.929429564863e+13
+d=11 A_d=4.006307942863e+14 T_d=3.999019348130e+14
+d=12 A_d=8.305280542212e+15 T_d=8.288540840103e+15
+d=13 A_d=1.721726983262e+17 T_d=1.717918901552e+17
+d=14 A_d=3.569227782042e+18 T_d=3.560633179280e+18
+d=15 A_d=7.399191093565e+19 T_d=7.379922664530e+19
+d=16 A_d=1.533890022782e+21 T_d=1.529594760038e+21
+d=17 A_d=3.179832190082e+22 T_d=3.170304400588e+22
+d=18 A_d=6.591954186355e+23 T_d=6.570910318847e+23
+d=19 A_d=1.366545697931e+25 T_d=1.361915354574e+25
+d=20 A_d=2.832918876166e+26 T_d=2.822764796688e+26
+d=21 A_d=5.872785206588e+27 T_d=5.850584671552e+27
+d=22 A_d=1.217458303268e+29 T_d=1.212617538633e+29
+d=23 A_d=2.523853108969e+30 T_d=2.513323671992e+30
+d=24 A_d=5.232076120024e+31 T_d=5.209223583651e+31
+d=25 A_d=1.084636044326e+33 T_d=1.079686259548e+33
+d=26 A_d=2.248505797057e+34 T_d=2.237804540998e+34
+d=27 A_d=4.661267109687e+35 T_d=4.638170690259e+35
+d=28 A_d=9.663044274241e+36 T_d=9.613273616105e+36
+d=29 A_d=2.003198324591e+38 T_d=1.992488758816e+38
+d=30 A_d=4.152732217465e+39 T_d=4.129718566792e+39
+d=31 A_d=8.608825525796e+40 T_d=8.559433705935e+40
+d=32 A_d=1.784653405339e+42 T_d=1.774065331120e+42
+d=33 A_d=3.699677461978e+43 T_d=3.677004702894e+43
+d=34 A_d=7.669619928283e+44 T_d=7.621119328545e+44
+d=35 A_d=1.589951298426e+46 T_d=1.579586226099e+46
+
+D=32: cumulative words, unpruned 1.875105e+42, pruned 1.863999e+42, global pruned/unpruned 0.994077
+  fiber with fewest unpruned words: unpruned/mean 0.904488, pruned/mean 0.899308, pruned/unpruned 0.994273 (= 1.0002 x global)
+  lowest 1% of fibers (106): pruned/unpruned 0.994279 (= 1.0002 x global); highest 1%: 0.992798 (= 0.9987 x global)
+  per-fiber pruned/unpruned range [0.991920, 0.994358]
+  counting-bound ratio min_c(count_c)*NQ/N (equal classes): unpruned 0.000229 (class 8678), pruned 0.000228 (class 8678); product of separate gains 0.000228; joint/product 1.000197
+
+D=33: cumulative words, unpruned 3.887188e+43, pruned 3.863405e+43, global pruned/unpruned 0.993882
+  fiber with fewest unpruned words: unpruned/mean 0.915228, pruned/mean 0.909792, pruned/unpruned 0.994060 (= 1.0002 x global)
+  lowest 1% of fibers (106): pruned/unpruned 0.994066 (= 1.0002 x global); highest 1%: 0.992684 (= 0.9988 x global)
+  per-fiber pruned/unpruned range [0.991902, 0.994136]
+  counting-bound ratio min_c(count_c)*NQ/N (equal classes): unpruned 0.004807 (class 8678), pruned 0.004778 (class 8678); product of separate gains 0.004777; joint/product 1.000180
+
+D=34: cumulative words, unpruned 8.058339e+44, pruned 8.007460e+44, global pruned/unpruned 0.993686
+  fiber with fewest unpruned words: unpruned/mean 0.924797, pruned/mean 0.919109, pruned/unpruned 0.993849 (= 1.0002 x global)
+  lowest 1% of fibers (106): pruned/unpruned 0.993855 (= 1.0002 x global); highest 1%: 0.992571 (= 0.9989 x global)
+  per-fiber pruned/unpruned range [0.991876, 0.993917]
+  counting-bound ratio min_c(count_c)*NQ/N (equal classes): unpruned 0.100691 (class 8678), pruned 0.100072 (class 8678); product of separate gains 0.100055; joint/product 1.000164
+
+D=35: cumulative words, unpruned 1.670535e+46, pruned 1.659661e+46, global pruned/unpruned 0.993491
+  fiber with fewest unpruned words: unpruned/mean 0.933316, pruned/mean 0.927380, pruned/unpruned 0.993639 (= 1.0001 x global)
+  lowest 1% of fibers (106): pruned/unpruned 0.993645 (= 1.0002 x global); highest 1%: 0.992458 (= 0.9990 x global)
+  per-fiber pruned/unpruned range [0.991842, 0.993700]
+  counting-bound ratio min_c(count_c)*NQ/N (equal classes): unpruned 2.106601 (class 8678), pruned 2.093202 (class 8678); product of separate gains 2.092889; joint/product 1.000149

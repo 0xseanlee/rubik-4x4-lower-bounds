@@ -1,0 +1,7 @@
+theta = N/|L| = 0.4430435899
+kept rows words 6231233 uniform 11555492 ; g>0: words 76211 uniform 178169
+mean_words(g) = 2.738064e-06  mean_uniform(g) = 6.600795e-06  ratio = 0.41481 +- 0.00244
+D = -1.8638e-07  se = 1.642e-08  z = -11.35
+per-chunk D: ['-1.69e-07', '-2.08e-07', '-1.98e-07', '-1.98e-07', '-1.58e-07']
+Bernstein bound on the H0 p-value: 4.92e-23 ; normal tail: 3.67e-30
+point estimate of the implied lower bound on the fraction of positions with N(x)=0: 9.496e-07 ( = 7.03e+39 positions)

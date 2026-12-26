@@ -1,0 +1,20 @@
+D=35 |L<=D|=1.6705346857e+46
+corner states 3674160
+corners: sigma-fixed states at d_cor=0: 1, ratio mean 1.050121902 min 1.050121902 max 1.050121902
+corners: sigma-fixed states at d_cor=4: 2, ratio mean 1.021079316 min 1.021079316 max 1.021079316
+corners: sigma-fixed states at d_cor=5: 2, ratio mean 1.017844914 min 1.017844914 max 1.017844914
+corners: sigma-fixed states at d_cor=7: 1, ratio mean 1.022541010 min 1.022541010 max 1.022541010
+corners: sigma-fixed states at d_cor=8: 18, ratio mean 1.002619827 min 1.001002300 max 1.004638770
+corners: sigma-fixed states at d_cor=9: 46, ratio mean 1.000513855 min 0.998733514 max 1.002505478
+corners: sigma-fixed states at d_cor=10: 82, ratio mean 0.999637820 min 0.998443697 max 1.002881289
+corners: sigma-fixed states at d_cor=11: 10, ratio mean 0.999596294 min 0.997583404 max 1.001079537
+centres{x+,y+,z+} home=fe8e80: total/|L|=1.000000000000; ratio over all 2704156 classes min 0.904078 max 3.143578; solved 3.143578; sigma-invariant classes 70: mean 1.139035 min 0.962721 max 3.143578
+wings orbits 0f home=03553f: total/|L|=1.000000000000; ratio over all 2704156 classes min 0.886917 max 1.193391; solved 1.137996; sigma-invariant classes 70: mean 0.988816 min 0.886917 max 1.137996
+wings orbits 17 home=05175f: total/|L|=1.000000000000; ratio over all 2704156 classes min 0.969070 max 1.035625; solved 1.018477; sigma-invariant classes 70: mean 1.001823 min 0.972862 max 1.035625
+wings orbits 1b home=065377: total/|L|=1.000000000000; ratio over all 2704156 classes min 0.974079 max 1.032065; solved 1.012173; sigma-invariant classes 70: mean 1.001917 min 0.977144 max 1.032065
+wings orbits 1d home=07476d: total/|L|=1.000000000000; ratio over all 2704156 classes min 0.972050 max 1.033273; solved 1.025696; sigma-invariant classes 70: mean 1.000812 min 0.975803 max 1.033273
+wings orbits 1e home=07567a: total/|L|=1.000000000000; ratio over all 2704156 classes min 0.973961 max 1.022225; solved 1.018075; sigma-invariant classes 70: mean 0.999568 min 0.973961 max 1.021271
+wings orbits 27 home=11359f: total/|L|=1.000000000000; ratio over all 2704156 classes min 0.974079 max 1.032065; solved 1.012173; sigma-invariant classes 70: mean 1.001917 min 0.977144 max 1.032065
+wings orbits 2b home=1271b7: total/|L|=1.000000000000; ratio over all 2704156 classes min 0.977406 max 1.023261; solved 1.007425; sigma-invariant classes 70: mean 1.001224 min 0.980389 max 1.023261
+wings orbits 2d home=1365ad: total/|L|=1.000000000000; ratio over all 2704156 classes min 0.968963 max 1.022194; solved 1.018489; sigma-invariant classes 70: mean 0.998875 min 0.968963 max 1.021234
+wings: mean over 8 orbit choices of the sigma-invariant mean ratio: 0.999369

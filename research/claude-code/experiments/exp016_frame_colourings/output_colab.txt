@@ -1,0 +1,12 @@
+# Colab High-RAM CPU runtime, OBTM d = 35, OMP_NUM_THREADS=2 each, four runs at once.
+# qdp.cpp SHA-256 12aa091e4f30cf693c808634add15f85be8c2720cabfde77dedfa98ae310d302 (no STATS block)
+# gen_OBTM.txt SHA-256 9da60d5fda76623b68350da61faef03d6f484683920c94c94c6310ffb9b3e9c0
+# wall times: 810 s, 811 s, 784 s, 785 s
+aaaaaaaawxxxxxxxxxxxxxxxxxxxxxxxaaaabbbbbbbbbbbbbbbbaaaa d=35 anchor 000 reached 17651304/17651304 words/N 2.257114 (sum check -6.206e-14) min/mean 0.781473  BOUND RATIO min*reach/N 1.763874
+aaaaaaaawxxxxxxxxxxxxxxxxxxxxxxxbbbbbbaaaabbbbaaaabbbbbb d=35 anchor 000 reached 17651304/17651304 words/N 2.257114 (sum check 4.619e-14) min/mean 0.794503  BOUND RATIO min*reach/N 1.793284
+aaaaaaaaxwxxxxxxxxxxxxxxxxxxxxxxaaaabbbbbbbbbbbbbbbbaaaa d=35 anchor 001 reached 16915833/17651304 words/N 2.257114 (sum check 5.196e-14) min/mean 0.802136  BOUND RATIO min*reach/N 1.810513
+aaaaaaaaxxwxxxxxxxxxxxxxxxxxxxxxaaaabbbbbbbbbbbbbbbbaaaa d=35 anchor 001 reached 16915833/17651304 words/N 2.257114 (sum check 1.510e-14) min/mean 0.805895  BOUND RATIO min*reach/N 1.818997
+# 51,482,970 classes (centres x-, x+ and the other 16 as three colours; corners and wings untracked), 4 threads each
+# corner frame: wall time 4397 s; wing frame: wall time 4206 s (Colab High-RAM CPU, 2026-12-25)
+aaaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxAAAACCCCCCCCCCCCCCCCBBBB d=35 anchor 000 reached 51482970/51482970 words/N 2.257114 (sum check 1.359e-13) min/mean 0.802810  BOUND RATIO min*reach/N 1.812033
+aaaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxAAAACCCCCCCCCCCCCCCCBBBB d=35 anchor 001 reached 51482970/51482970 words/N 2.257114 (sum check -2.816e-13) min/mean 0.776639  BOUND RATIO min*reach/N 1.752962

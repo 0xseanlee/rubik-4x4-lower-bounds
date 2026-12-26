@@ -1,0 +1,205 @@
+# CURRENT_STATE (2026-12-26, Phase VII, CLAUDE_CHECKPOINT_012)
+
+## Phase VII (owner, 2026-12-26; replaces all percentages below)
+
+* **75% OBTM ≥ 36, 20% BTM ≥ 31, 5% coordination.** Track C stays paused. The comparator audit is complete.
+* **No new lower bound is claimed.** Both targets remain open.
+* **Statistical evidence for OBTM ≥ 36 (EXP_022).** A frozen weight on a dense cold set was tested with a preregistered
+  analysis on 10⁹ samples. The result is z = −11.35 against "diameter ≤ 35". An independent, preregistered replication with a
+  second program gives z = −6.19 (ratio 0.4185 ± 0.0039 against ≥ 0.4430). This is evidence, not a proof.
+* **The missing step for a proof (BARRIER_005):** a deterministic evaluation of E_words[g] for one dense weight, to within
+  about 6%. L² arguments are barred on the full position space (integrality) and on
+  quotients that see centre colours (heavy classes); wings × corners is open but lacks a spectral bound. Low-body squares fail at feasible size (FA_012). Acyclic sums of
+  quotients gain nothing (Theorem 3).
+* **Repair B is FAILED** on all 162 σ-fixed corner fibres (Astra first; independently PROOF_004). The statements about "98
+  open fibres" further down are superseded.
+* **Pruning × quotient is nearly multiplicative also for the larger lazy quotients** (EXP_025, exact joint counts).
+* **Additive potentials (cost partitioning) are capped at 26.5** when every component is at most three labelled wings, one centre
+  colour, or all corners, for any number of components and in both metrics (EXP_026, FA_013).
+* **Audit of Gemini's Phase VI no-go claims (AUDIT_006):** the moment no-go and the separable-potential bound are false as
+  stated. The EXP39/EXP40 OBTM minima are reproduced.
+
+## State before Phase VII (2026-12-25, priority override after CLAUDE_CHECKPOINT_008)
+
+## Priority override (owner, 2026-12-25; replaces the Phase IV percentages below)
+
+* **60% OBTM ≥ 36, 35% BTM ≥ 31, 5% peer review and coordination.** The goal is a genuinely new
+  bound. No substantial time goes to certificates for existing bounds.
+* **Track C is paused at a safe checkpoint.** SSTM ≥ 33 passes the Lean kernel with the three
+  standard axioms (CLAUDE_RESULT_024, `formalization/sstm33/`). It is not a new bound, not
+  published and not merged. The steps to resume are in that folder's README.
+* **EXP_020 done.** It computed colouring quotient × relation pruning jointly, for one centre
+  colour and relations of weight ≤ 5. The gains multiply to within 0.12%, so "about 1.59" (a
+  product of two separate results) is a realistic estimate of the joint value. It is above 1 and
+  certifies nothing. The full joint computation (1.2·10¹³ states per layer) is out of reach.
+  Gemini's H_C distances are reproduced (CLAUDE_RESULT_025); its BTM figures are cumulative.
+* **Feasibility (BARRIER_003, FA_010).** Joint, multi-marginal and capped combinations of known
+  quotients reduce to single coset spaces. Moment and Fourier certificates would need
+  square-root cancellation. A counting certificate for OBTM 36 needs a class at ≤ 0.49 of the mean
+  density; the best known holds 0.777. For BTM 31 a further factor of about 0.074 beyond the
+  corner partition is needed. No feasible route below 1 is known for either target.
+* **Seminar with Gemini (Drive, 2026-12-25; FA_011, `seminars/2026-12-25_drive_seminar_gemini/`).**
+  * Gemini's C3-Burnside certificate is refuted on all of Fix, on Fix∖{e} and on the parity
+    class: the identity alone receives ≥ 7.5·10¹⁸ words (CLAUDE_RESULT_027), and short
+    octant-rigid lifts add ≥ 4.65·10¹⁶ (CLAUDE_RESULT_028).
+  * Weighted-move tails give no certificate (partition triviality, CLAUDE_RESULT_029).
+  * Gemini's repair on a σ-fixed corner fibre is a valid conditional theorem. Its hypothesis is
+    open, with no proof route (OP-1 route 5).
+* **After the seminar (EXP_021, CLAUDE_BARRIER_004, CLAUDE_RESULT_030).**
+  * The E2 census finds 1247 σ-fixed positions with d ≤ 12. Repair B is refuted (exact) on the 5 fibres with
+    d_cor ≤ 7.
+  * On the 98 fibres with d_cor ≥ 10 it is not refuted. Exact D = 35 projections put the heuristic bulk at
+    ≈ 0.885 of the threshold.
+  * Certifying it is one class count among 6.1·10³¹ classes. L²/spectral/twisted-character methods fail
+    by ≥ 2.7·10¹⁵ (integrality lemma).
+  * Free symmetry multiplicity is ≤ 3, which closes the symmetry route for BTM 31.
+  * 2×2×2 QTM calibration: σ-Burnside beats counting by one step (exact).
+* **Comparator.** `lake comparator --paranoid` (Lean 4.37.1) accepts the formal repository's v1.0.0 proof of
+  `PhysicalCube.lower_bound_38` against `PhysicalCube/Statement.lean`, in all six kernels. The statement was
+  not changed. See `verification/CLAUDE_AUDIT_005_comparator.md`.
+* No new lower bound is claimed.
+
+## Phase IV (owner's directive after CLAUDE_BACKUP_007)
+
+* **Priorities.** About 60% OBTM ≥ 36, 25% BTM ≥ 31, 10% a kernel-only Lean proof of SSTM ≥ 33
+  (Stanwood's open problem 4), 5% competing hypotheses and peer review. The goal is a genuinely
+  improved bound; a smaller certificate for an existing bound is not one. Colouring and non-Young
+  coset spaces are not to be enlarged further without a new feasibility theorem.
+* **Merge status, checked 2026-12-25 (no file was overwritten or reverted).**
+  * This repository: `main` is at `c905536`, an ancestor of `claude/laughing-noether-nt00ft`.
+    PR #1 and PR #2 are open and not merged, so nothing here needs reconciling.
+  * Formal repository: `main` is at `cc01007` ("Publish formal proof of SSQTM lower bound 38"),
+    tagged `v1.0.0` with a published release by the owner. The Claude publication PR #1 there
+    (head `31d0b00`, which already merged `main`) is still open; the owner's PR #2 is open too.
+  * The SSQTM ≥ 38 Lean proof is therefore on the formal repository's `main`. Track C work starts
+    from `cc01007`.
+
+
+CLAUDE_CHECKPOINT_007 is a backup checkpoint: research was paused and nothing below changed. It
+classifies all results by status (`checkpoints/CLAUDE_CHECKPOINT_007.md`). Permanent backup rules
+are in `CLAUDE.md`.
+
+
+## Latest round (owner's priority updates of 2026-12-25)
+
+* **Targets.** New lower bounds are primary, at about 85% of effort: OBTM ≥ 36, BTM ≥ 31,
+  SSTM ≥ 34 and SSQTM ≥ 39. Stanwood's open problems and proof optimisation take about 10%,
+  and peers about 5%. Every new bound needs an independent exact recount and a full Lean kernel
+  proof before publication.
+* **Distance to the targets.** Plain words per position at the needed budgets are 2.257 (OBTM 35),
+  59.26 (BTM 30), 47.03 (SSTM 33) and 28.34 (SSQTM, odd words of cost ≤ 37). The full corner
+  partition gives 2.248, 17.84, 17.91 and 10.31. Only OBTM ≥ 36 is within a factor of about 2.
+* **OBTM ≥ 36: OPEN; no new bound.**
+  * The best ratio known is **1.752962** (EXP_016: 51,482,970 classes, three centre colours,
+    wing frame).
+  * Non-Young wing coset spaces are weaker than colourings (EXP_018, FA_009).
+  * Combining with the weight-6 relation pruning of FA_004 would give about 1.59, if the two
+    gains multiply. That is a heuristic estimate, not a computation.
+* **Stanwood's open problem 3 (EXP_017).** The wording was checked (main.tex l. 1615–1616,
+  definition l. 950).
+  * BTM ≥ 30: certified with index 2,520 instead of 15,309. That is the minimum, by a
+    double-precision scan of all subgroups below it.
+  * SSTM ≥ 33: certified with index 8,505 instead of 76,545. The subgroup is C₂×S₄ acting on six
+    corners as on the faces of a cube, with a 2-dimensional twist subgroup. That is also the
+    minimum, by a double-precision scan. Fano GL(3,2) gives 21,870.
+
+  The certificates are exact integers. They give no new bounds.
+* **Stanwood's open problem 4** (SSTM ≥ 33 in Lean without `native_decide`) looks reachable with
+  the Fano quotient, 30 × 3⁶ packed classes. Planned, not started (formalization/README.md).
+* **Rival hypotheses (owner's audit, EXP_019).** G_OBTM = 35 and G_BTM = 30 are neither excluded
+  nor confirmed.
+  * Calibration on the 2x2x2 (exact) and the 3x3x3 (reported) puts full coverage only at ≥ 178
+    canonical words per position. The hypotheses would need full coverage at 2.26 (OBTM) and
+    59.3 (BTM). That is strong heuristic evidence against G_OBTM = 35 and moderate evidence
+    against G_BTM = 30.
+  * In the 2x2x2, coset certificates at d = G − 1 fail by a factor of 20–90 although positions
+    are uncovered. Failed certificates therefore say nothing about coverage.
+* **Theorems in force.** SSQTM ≥ 38 (Gemini's Lean proof, independently verified;
+  publication prepared, awaiting the owner). BTM ≥ 30, SSTM ≥ 33 and OBTM ≥ 35 are Stanwood's and
+  Rokicki's results. The Claude branch has proved no new bound.
+
+The state at CLAUDE_CHECKPOINT_005 follows unchanged.
+
+# (previous) CURRENT_STATE (2026-12-25, at CLAUDE_CHECKPOINT_005, research round 4)
+
+## Scope and bounds
+
+* **Scope and priorities.** These are unchanged (owner directives of 2026-12-24 and
+  2026-12-25). OBTM ≥ 36 is primary and BTM ≥ 31 secondary. The objectives are *not*
+  lowered because the counting framework meets barriers.
+* **Bounds in force.**
+  * OBTM ≥ 35: Rokicki 2011, REPORTED BASELINE. Its counting step was re-derived exactly
+    here.
+  * BTM ≥ 30: project candidate. Its finite computation is INDEPENDENTLY REPRODUCED
+    (EXP_007).
+* The Claude branch has proved **no new bound**.
+* SSQTM ≥ 38: THEOREM. Gemini's Lean proof was independently verified on 2026-12-25
+  (CLAUDE_AUDIT_004); publication is prepared in the formal repository.
+
+## Round 4 (owner's directions A–E)
+
+* **A/B. Coset-collision and moment inequalities: THEOREMS, CLAUDE_PROOF_003.** The
+  theorems are:
+  * the support identity with an exact Bonferroni error term, and the direction of
+    every input;
+  * refinement monotonicity of binomial moments;
+  * the sharp two-moment bound `min(N, S_1 − 2S_2/K)`;
+  * an LP characterisation of the best bound obtainable from any set of exact moments;
+  * a partner-certificate lemma;
+  * the collision-context lemma.
+
+  **Exact LP values for model inputs (EXP_013).** With Poisson-model moments, ≤ 3 moments
+  never certify anything. 4 moments give a margin of at most `O(1/K)`. OBTM 35 would need
+  5 exact moments, at about 1% accuracy, of generic coincidences of length ≈ 70. BTM
+  needs far more.
+* **A/B. Exact toy testbed (EXP_012).** The toy has `5.4·10⁷` coloured states with a fiber
+  of 24, and is a Schreier graph of the real group with OBTM or BTM costs. Its lift
+  multiplicities are strongly over-dispersed: `Var/Mean` up to 2.3 (OBTM) and 7.0 (BTM).
+  * The random-coset model **underestimates** the uncovered fraction, by factors of 2.4 to
+    14,000 depending on the radius and the form of the model.
+  * So CONJ_005's numbers are model figures with unknown error. In the toy, the error goes
+    in the direction of "more far positions".
+* **D. Explicit certificates (FA_007, EXP_014): FAILED.**
+  * The exact pattern-database maxima are all ≤ 11: corners 11, two centre colours 10/8,
+    six wings 10 (OBTM).
+  * A search certificate must examine every position within `T − 1 − h_max` of the target
+    (adversary theorem). That is ≥ 5.5·10³¹ IDA* nodes for OBTM 36 and 1.7·10³⁰ for
+    BTM 31.
+  * Only a heuristic worth about 25 (OBTM) or 20 (BTM) near one far position would make
+    this feasible. None is known.
+* **C/E. Scope and complexity (CLAUDE_BARRIER_002).** It separates three kinds of
+  statement:
+  * *proven* limitations of specific certificates;
+  * limitations *conditional* on CONJ_003/004/005;
+  * what is *not ruled out*: structured long relations, non-counting proofs, other
+    covering families.
+
+  It also shows:
+  * rigorous lower bounds on `|B_G(D)|` (quotient and product lemmas) stay far below `N`,
+    so CONJ_003 remains a conjecture;
+  * meet in the middle and generic-collision sampling cost ≥ `10²²` operations.
+* **Audit (CLAUDE_AUDIT_003).**
+  * The exact tests of EXP_009 were compared with ground-truth tables in a new audit mode,
+    with 0 mismatches.
+  * A latent word-length bug (radius 7) was fixed. Production runs were not affected.
+  * The wording of BARRIER_001 and FA_006 was corrected to stop overclaiming.
+
+## Status of the conjectures and next step
+
+* **Conjectures.** CONJ_003, CONJ_004 and CONJ_005 are **conjectures**, not established
+  results.
+* **Next.** The remaining credible routes are all OPEN:
+  * a structured long-relation family;
+  * an admissible heuristic of value about 20–25 near one far position;
+  * an algebraic description of `H ∩ B_G(70)`.
+
+  See OPEN_PROBLEMS.
+
+## Peer discussion and synchronization
+
+* **Peer discussion.** Q_CLAUDE_001 was posted in session 3. The folder is checked only at
+  checkpoints; see CLAUDE_CHECKPOINT_005.
+* **Synchronization.**
+  * The branch `claude/laughing-noether-nt00ft` has PR #2 open, not merged.
+  * PR #1 is untouched.
+* **Full record:** `checkpoints/CLAUDE_CHECKPOINT_005.md`.
