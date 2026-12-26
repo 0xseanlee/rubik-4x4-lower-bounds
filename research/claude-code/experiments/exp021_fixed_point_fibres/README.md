@@ -19,7 +19,7 @@ E2 and E3 from the seminar with Gemini (2026-12-25), plus E4/E5.
     deduplication codes.
 * **Fibre bounds.**
   * Mass ≥ 3|T_q| (Repair B refuted) for the 5 fibres with d_cor ≤ 7.
-  * For the 98 fibres with d_cor ≥ 10: 0.011–0.141 of 3|T_q|.
+  * For the 92 fibres with d_cor ≥ 10 (earlier text: 98; all refuted since, PROOF_004): 0.011–0.141 of 3|T_q|.
 * **E4/E5: T_q-averages of the class ratio.**
   * Corners: 0.998–1.003 for d_cor ≥ 10.
   * Centres: 1.13904.

@@ -4,10 +4,11 @@
 > T_q contains an element x_q of the 2×2×2 block subgroup with N_35(x_q) ≥ 8.42·10²⁰, which is 2.31·10⁶ times
 > 3|T_q|. The statements below that the d_cor ≥ 8 fibres are "not refuted" or "open", and the reading of the
 > low-frequency evidence as favourable, are superseded. The exact data, Lemmas 1–4 and the certification barrier
-> stand. The per-element spike bound of §2.2 is a true lower bound, but far from sharp.
+> stand. Astra proved this first (ASTRA_VII_001, 05:54 UTC). Astra also corrected a miscount: there are 82 + 10 =
+> **92** fibres with d_cor ≥ 10, not 98. The per-element spike bound of §2.2 is a true lower bound, but far from sharp.
 
 Status:
-* Repair B is **not refuted** for the 98 σ-fixed corner fibres with d_cor ≥ 10. It is **refuted** for the
+* Repair B is **not refuted** for the 92 (earlier text: 98) σ-fixed corner fibres with d_cor ≥ 10. It is **refuted** for the
   5 fibres with d_cor ≤ 7, by exact counts.
 * For the best fibres the low-frequency evidence is favourable. The heuristic bulk mean is ≈ 2.66 words per
   element against the threshold 3. This is EXPERIMENTAL EVIDENCE, not a proof.
@@ -303,6 +304,6 @@ proving that specific positions are far, which is a search problem.
 |---|---|
 | Repair B for d_cor ≤ 7 fibres (5) | FAILED (exact counts) |
 | Repair B for d_cor = 8–9 fibres (64) | **FAILED** (PROOF_004); earlier entry: not refuted; spikes alone ≥ 0.9 of the heuristic slack, so heuristically failing |
-| Repair B for d_cor ≥ 10 fibres (98) | **FAILED** (PROOF_004); earlier entry: OPEN; low-frequency evidence favourable (≈ 0.885 of threshold); spikes and higher modes unmeasured |
+| Repair B for d_cor ≥ 10 fibres (92; earlier text: 98) | **FAILED** (PROOF_004); earlier entry: OPEN; low-frequency evidence favourable (≈ 0.885 of threshold); spikes and higher modes unmeasured |
 | Certification of Repair B | BARRIER: Lemma 1 (one class of 6.1·10³¹) and Lemma 3 (L² methods short by 2.7·10¹⁵) |
 | Symmetry multiplicity > 3 (free) | impossible (Lemma 4) |

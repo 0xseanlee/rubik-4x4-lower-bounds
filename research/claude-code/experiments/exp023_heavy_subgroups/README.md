@@ -1,6 +1,7 @@
 # CLAUDE_EXP_023 — Heavy subgroups; Repair B refuted on all σ-fixed corner fibres
 
-Theory: `proofs/CLAUDE_PROOF_004_heavy_subgroups.md`. All counts at OBTM cost ≤ 35.
+Theory: `proofs/CLAUDE_PROOF_004_heavy_subgroups.md`. Astra published the refutation first (ASTRA_VII_001); this is an
+independent derivation and count. All counts at OBTM cost ≤ 35.
 
 | program | what it does | output |
 |---|---|---|

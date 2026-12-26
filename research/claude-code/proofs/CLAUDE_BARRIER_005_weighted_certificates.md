@@ -91,6 +91,28 @@ side is hard to isolate with a low-degree polynomial. Degree about 8–10 (32–
 longer low-body. **FAILED at feasible size.** Integer-aware polynomials such as (n−1)(n−2) in one adjacency count n
 do better per degree, but a single count reaches only 0.72–0.80.
 
+### Several overlapping quotients
+
+Can a weight that adds functions of *different* quotients beat the best single class?
+
+**Theorem 3 (acyclic families give nothing new).** Let A, B, C be independent coordinates of a uniform position (for
+example corners, wings and coloured centres of the anchored cube). Let every class density of the words on A×B and on
+B×C be at least θ (mean density 1, θ < 1). Then E_w[g] ≥ θ·E_u[g] for every g(a,b,c) = g₁(a,b) + g₂(b,c) ≥ 0.
+
+*Proof.* Write the two class densities as p_AB = θ + (1−θ)q_AB and p_BC = θ + (1−θ)q_BC. Then q_AB, q_BC ≥ 0. They have the
+same marginal q_B, because the words have only one marginal on B. Put q̂ = q_AB·q_BC/q_B, and q̂ = 0 where q_B = 0.
+Then p̂ = θ + (1−θ)q̂ ≥ θ has the same two marginals as the words. So E_w[g] = E_u[p̂·g] ≥ θ·E_u[g]. ∎
+
+* The proof works for every decomposable (junction-tree) family of coordinate sets. The case of a trivial B is the
+  max-flow lemma of BARRIER_003.
+* **Cyclic families can help.** On {±1}³ take the density 1 − (ab+bc+ca)/4. All pair classes have density ≥ 3/4, but
+  g = (a+b+c)² uses only pair classes and has ratio 1/2.
+* Both statements were checked in rational arithmetic (`experiments/exp024_nogo_audit/jtree.py`; 300 random cases
+  for the theorem).
+* **Consequence.** Adding certificates over {corners×wings, wings×centres} cannot beat the better of the two. Only
+  weights that close a cycle, such as {corners×wings, wings×centres, centres×corners} or cycles of single pieces, can. The
+  squares in the table above are of the second kind.
+
 ## 4. Exact class counts
 
 A class of a coset space certifies when its density is below θ. The two-body model predicts how the minimum falls with
@@ -147,6 +169,7 @@ See EXP_022 for the preregistered test. In short (EXPERIMENTAL EVIDENCE):
 |---|---|
 | Weighted principle (Theorems 1, 2) | THEOREM (elementary) |
 | L² arguments, any density | barred (exact form THEOREM; the density table is an ESTIMATE) |
+| Sums over an acyclic family of quotients (Theorem 3) | THEOREM: no gain over the best single class |
 | Low-body squares | FAILED at ≤ 28 bodies in the families tried |
 | Single class counts | infeasible (index ≳ 10¹⁸–10²⁰, ESTIMATE) |
 | Supersolutions, low-rank propagation | OPEN, no candidate |

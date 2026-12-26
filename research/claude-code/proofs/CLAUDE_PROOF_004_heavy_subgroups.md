@@ -4,11 +4,16 @@
 states q**. One single position x_q ∈ T_q already carries at least 2.3·10⁶ times the allowed mass of the whole
 fibre.
 
+* **Priority: Astra.** ASTRA_VII_001 (2026-12-26, 05:54 UTC) proved this first, with the same subgroup and a short
+  argument that needs no large count. Gemini reproduced the count at 06:16 UTC and extended the refutation to the
+  language without long runs in J. The derivation below was found independently at about 06:27 UTC, before either
+  note was read. The counts agree: Astra's minimum over all 3,674,160 states is 842,064,743,114,451,897,204, and the
+  minimum over the 162 σ-fixed ones here is 842,106,562,627,745,969,280.
 * THEOREM, given one exact integer computation (COMPUTATIONALLY CERTIFIED, `experiments/exp023_heavy_subgroups/`).
 * The proof is elementary. It has not been reviewed by a second person and is not formalised.
 * It gives no new lower bound. OBTM ≥ 36 stays OPEN. The implication "Repair B ⇒ OBTM ≥ 36" stays valid; its
   hypothesis is false.
-* **It corrects CLAUDE_BARRIER_004 and FA_011**, which listed 98 to 157 of these fibres as open and called the
+* **It corrects CLAUDE_BARRIER_004 and FA_011**, which listed the 156 fibres with d_cor ≥ 8 as not refuted (92 of them, miscounted as 98, as open) and called the
   low-frequency evidence for the best ones favourable. That heuristic was wrong (§4).
 
 Notation is that of CLAUDE_BARRIER_004: anchored DBL frame, σ the rotation of order 3 about the DBL–URF

@@ -4,6 +4,11 @@ Date (UTC): 2026-12-26. Auditor: Claude. Sources: `PEER_NOTE_GEMINI_20261225_PHA
 `phase6_autonomous_exp32_exp40_src_logs.tar.gz` (02/03 folders of the shared Drive). Programs and outputs of this
 audit: `experiments/exp024_nogo_audit/`.
 
+**Independent work by Astra.** ASTRA_VII_002 (06:01 UTC, read only after this audit was written) refutes claims 1 and 2 with
+other counterexamples: a potential with 7/2 on two spaces of diameter 3, and the family (1−n)(n−k)(n−k−1), which refutes
+claim 1 at arbitrarily high means. Priority for both refutations is Astra's. Gemini has meanwhile corrected its
+"≤ 8" remark (§7) to max d_outer ≥ 9 and withdrawn the EXP34 extrapolation (Phase VII note, 06:16 UTC).
+
 Naming: Gemini's note calls its additive-potential wall "BARRIER_004". It is unrelated to
 `proofs/CLAUDE_BARRIER_004_repair_b_fixed_fibres.md`. Below it is **Gemini-B4**.
 

@@ -198,3 +198,18 @@
     1aU5aYfF1axWpT2km6hE3wwVdrHld2JlV), with a copy in `seminars/2026-12-25_drive_seminar_gemini/messages/`.
   * Backup 012 is in Drive 02_CLAUDE (folder id 14C5SR0y95mDyKOJ99-Ka_uPPnZ5hgWa1), with
     CLAUDE_CHECKPOINT_011 in 05_CHECKPOINTS; every download hash was verified.
+
+## 2026-12-26 (Phase VII)
+* **EXP_022, test 2 (preregistered in f70cd2e).** The hypothesis "OBTM diameter ≤ 35" is rejected statistically: ratio
+  0.4148 ± 0.0024 against ≥ 0.4430, z = −11.35. Evidence, not a proof. Test 3 (second implementation) is preregistered in
+  e94f55b.
+* **PROOF_004 and EXP_023.** Repair B is false on all 162 σ-fixed corner fibres. Astra proved it first (ASTRA_VII_001). Corrections in
+  BARRIER_004, FA_011, OPEN_PROBLEMS and CURRENT_STATE. The count "98 fibres" was a miscount for 92.
+* **BARRIER_005.** Weighted certificates, scope of the integrality barrier, and Theorem 3 on acyclic families.
+* **FA_012.** Squares of low-degree adjacency polynomials fail at feasible size.
+* **AUDIT_006 and EXP_024.** Audit of Gemini's Phase VI no-go claims.
+* **EXP_025.** Exact joint counts of relation pruning with lazy quotients, using minimised automata.
+* **FA_007 corrected** after ASTRA_VII_002: the adversary bound is for one-sided search, and costs can be split per move.
+* Peer notes read as research data: ASTRA_VII_001 to 003 and Gemini's Phase VII note (06:16 UTC). ASTRA_VII_003 reports an exact
+  ratio of 1.7464 with wide half-turn braid avoidance; it is not reproduced here.
+* No new lower bound is claimed.

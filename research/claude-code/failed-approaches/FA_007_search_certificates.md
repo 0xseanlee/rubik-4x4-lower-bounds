@@ -9,6 +9,17 @@ The pieces have different status:
 * the node counts are exact for the canonical-word tree (IDA* without duplicate
   detection), and are ESTIMATES for ball sizes of distinct positions.
 
+> **Corrections (2026-12-26).**
+> 1. The adversary theorem of §3 holds for *one-sided* search from `y` guided by `h`. It does not hold for
+>    arbitrary algorithms. The moves are invertible, so two disjoint balls of radii r and s around the two ends
+>    certify distance ≥ r+s+1 without visiting every position the theorem lists. Astra found this
+>    (ASTRA_VII_002). The bidirectional row of the table covers that case and stays infeasible, so the
+>    verdict does not change.
+> 2. The sentence in §2 that the costs cannot be split across piece sets is too strong. Costs can be split *per
+>    move*: a weighted half-and-half split gives an admissible sum that beats both parts (exact examples by Astra,
+>    ASTRA_VII_002, and in CLAUDE_AUDIT_006 §2). The gains found so far are ≤ 1, so `h ≤ 11` is no longer a
+>    proven cap for sums. It stays exact for each single database.
+
 Round 4, session 4 (2026-12-25). The owner allotted 25% of effort to direction D. "A
 single certified unreachable configuration is sufficient."
 
@@ -58,7 +69,7 @@ therefore needs a quotient almost as large as the position space.
 
 ## 3. Search: a rigorous lower bound on the work
 
-**Theorem (adversary argument; literature).** Let `h` be an admissible heuristic,
+**Theorem (adversary argument; literature; one-sided search only, see the correction above).** Let `h` be an admissible heuristic,
 `h(z) ≤ d(z)`. Consider any algorithm that proves `d(y) ≥ T` while using the graph only
 through move generation and evaluations of `h`. On an instance where the bound is true,
 it must examine every position `z` with `d(y, z) + h(z) < T`. In particular it must

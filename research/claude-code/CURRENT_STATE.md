@@ -1,4 +1,22 @@
-# CURRENT_STATE (2026-12-25, priority override after CLAUDE_CHECKPOINT_008)
+# CURRENT_STATE (2026-12-26, Phase VII, CLAUDE_CHECKPOINT_012)
+
+## Phase VII (owner, 2026-12-26; replaces all percentages below)
+
+* **75% OBTM ≥ 36, 20% BTM ≥ 31, 5% coordination.** Track C stays paused. The comparator audit is complete.
+* **No new lower bound is claimed.** Both targets remain open.
+* **Statistical evidence for OBTM ≥ 36 (EXP_022).** A frozen weight on a dense cold set was tested with a preregistered
+  analysis on 10⁹ samples. The result is z = −11.35 against "diameter ≤ 35". This is evidence, not a proof. An independent
+  replication with a second program is preregistered (`PREREGISTRATION_3.md`).
+* **The missing step for a proof (BARRIER_005):** a deterministic evaluation of E_words[g] for one dense weight, to within
+  about 6%. L² arguments are barred at every density. Low-body squares fail at feasible size (FA_012). Acyclic sums of
+  quotients gain nothing (Theorem 3).
+* **Repair B is FAILED** on all 162 σ-fixed corner fibres (Astra first; independently PROOF_004). The statements about "98
+  open fibres" further down are superseded.
+* **Pruning × quotient is nearly multiplicative also for the larger lazy quotients** (EXP_025, exact joint counts).
+* **Audit of Gemini's Phase VI no-go claims (AUDIT_006):** the moment no-go and the separable-potential bound are false as
+  stated. The EXP39/EXP40 OBTM minima are reproduced.
+
+## State before Phase VII (2026-12-25, priority override after CLAUDE_CHECKPOINT_008)
 
 ## Priority override (owner, 2026-12-25; replaces the Phase IV percentages below)
 

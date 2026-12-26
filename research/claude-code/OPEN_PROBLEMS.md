@@ -67,7 +67,8 @@ Remaining routes:
    0.49 of the mean density; the best colouring holds 0.777. Joint, multi-marginal and capped
    variants of known quotients reduce to single coset spaces and give nothing new. Moment and
    Fourier certificates need square-root cancellation (BARRIER_003). OPEN, with no candidate.
-5. **Burnside on a σ-fixed corner fibre T_q\*** (Gemini's Repair B; FA_011 §7).
+5. **CLOSED (FAILED).** Burnside on a σ-fixed corner fibre T_q\* (Gemini's Repair B; FA_011 §7). Refuted on all 162
+   fibres: Astra (ASTRA_VII_001), independently CLAUDE_PROOF_004. The text below is history.
    * If the words of cost ≤ 35 are not enriched by 33% on T_q\* (|T_q\*| = 1.2·10¹⁴), then OBTM ≥ 36. The implication is valid, and the structured spikes checked so far are small.
    * The hypothesis is a rare-event statement at density 1.6·10⁻³².
      * No proof technique is known: a DP must refine a space of 3.8·10²⁹ cosets.
@@ -76,12 +77,22 @@ Remaining routes:
    * **Update (EXP_021, CLAUDE_BARRIER_004).**
      * The E2 census of σ-fixed positions with d ≤ 12 (1247 positions) and rigorous spike bounds refute
        Repair B for the 5 fibres with d_cor ≤ 7 (exact).
-     * For the 98 fibres with d_cor ≥ 10, the spikes are ≥ 0.011–0.14 of the threshold (lower bounds).
+     * For the 92 fibres (earlier text: 98) with d_cor ≥ 10, the spikes are ≥ 0.011–0.14 of the threshold (lower bounds).
      * Exact D = 35 projections (corners ≈ 0.998, centres 1.139, wings ≈ 1.00–1.009 per labelled orbit) give a
        heuristic bulk of ≈ 0.885 of the threshold, so the low-frequency evidence is favourable.
      * Certification is exactly one class count in K₀\G (6.1·10³¹ classes; Lemma 1). L²/spectral/
        twisted-character bounds fail by ≥ 2.7·10¹⁵ (integrality Lemma 3).
      * Status: OPEN, not refuted for d_cor ≥ 10, no feasible proof route.
+
+### OP-1b  Deterministic evaluation of one dense weight (new, 2026-12-26) — OPEN
+
+* **Statement.** Find an explicit g ≥ 0 and a deterministic, checkable proof that E_words[g] < 0.4430435·E_uniform[g] at D = 35.
+  This proves OBTM ≥ 36 (CLAUDE_BARRIER_005, Theorem 1).
+* **Evidence that such g exists.** EXP_022: a frozen g has ratio 0.4148 ± 0.0024 (z = −11.35).
+* **Known obstructions.** L² arguments (integrality), low-body squares (FA_012), acyclic sums of quotients (Theorem 3), and single
+  classes below index ≈ 10¹⁸ (estimate).
+* **Not excluded.** Cyclic combinations of large quotients, supersolutions with small loss per step, low-rank propagation with a
+  supremum-norm bound.
 
 ## OP-2  BTM G ≥ 31 (target; a factor of 17.8 beyond the full corner partition) — OPEN; every method tried FAILED
 
