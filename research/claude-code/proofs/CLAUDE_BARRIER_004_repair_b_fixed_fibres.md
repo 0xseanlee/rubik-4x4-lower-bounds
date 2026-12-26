@@ -1,5 +1,11 @@
 # CLAUDE_BARRIER_004 — Repair B (σ-fixed corner fibres): exact data, low-frequency test, certification barrier
 
+> **Correction (2026-12-26, CLAUDE_PROOF_004).** Repair B is **false for all 162 σ-fixed corner states**. Every
+> T_q contains an element x_q of the 2×2×2 block subgroup with N_35(x_q) ≥ 8.42·10²⁰, which is 2.31·10⁶ times
+> 3|T_q|. The statements below that the d_cor ≥ 8 fibres are "not refuted" or "open", and the reading of the
+> low-frequency evidence as favourable, are superseded. The exact data, Lemmas 1–4 and the certification barrier
+> stand. The per-element spike bound of §2.2 is a true lower bound, but far from sharp.
+
 Status:
 * Repair B is **not refuted** for the 98 σ-fixed corner fibres with d_cor ≥ 10. It is **refuted** for the
   5 fibres with d_cor ≤ 7, by exact counts.
@@ -281,7 +287,7 @@ Then |S| ≤ 3.
 * Then S → A₃ is injective. ∎
 
 *Consequence.* Larger groups (for example O_h on BTM) guarantee multiplicity only on the words with trivial
-stabiliser. Their fixed sets are tiny (16 BTM positions for O_h, FA_011 §6), so a fixed-point certificate there reduces to
+stabiliser. Their fixed sets are tiny (8 BTM positions for O_h; corrected from 16, FA_011 §6), so a fixed-point certificate there reduces to
 proving that specific positions are far, which is a search problem.
 
 **BTM.**
@@ -296,7 +302,7 @@ proving that specific positions are far, which is a search problem.
 | Item | Status |
 |---|---|
 | Repair B for d_cor ≤ 7 fibres (5) | FAILED (exact counts) |
-| Repair B for d_cor = 8–9 fibres (64) | not refuted; spikes alone ≥ 0.9 of the heuristic slack, so heuristically failing |
-| Repair B for d_cor ≥ 10 fibres (98) | OPEN; low-frequency evidence favourable (≈ 0.885 of threshold); spikes and higher modes unmeasured |
+| Repair B for d_cor = 8–9 fibres (64) | **FAILED** (PROOF_004); earlier entry: not refuted; spikes alone ≥ 0.9 of the heuristic slack, so heuristically failing |
+| Repair B for d_cor ≥ 10 fibres (98) | **FAILED** (PROOF_004); earlier entry: OPEN; low-frequency evidence favourable (≈ 0.885 of threshold); spikes and higher modes unmeasured |
 | Certification of Repair B | BARRIER: Lemma 1 (one class of 6.1·10³¹) and Lemma 3 (L² methods short by 2.7·10¹⁵) |
 | Symmetry multiplicity > 3 (free) | impossible (Lemma 4) |

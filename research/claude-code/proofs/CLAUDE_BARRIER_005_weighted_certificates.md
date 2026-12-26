@@ -1,0 +1,153 @@
+# CLAUDE_BARRIER_005 — Weighted certificates: scope of the integrality barrier, and what a rigorous alternative costs
+
+Session of 2026-12-26 (Phase VII, task 3: is there a rigorous alternative to the L²/integrality barrier?).
+
+**Answer in short.**
+* Yes in principle: any nonnegative weight g with too little word mass is a complete proof (§1).
+* Such weights exist on *dense* sets, according to strong statistical evidence (§5, EXP_022).
+* No route examined here evaluates one of them exactly at feasible cost (§§2–4, §6).
+* So OBTM ≥ 36 is reduced to one *deterministic approximate-counting* problem with a tolerance of several
+  percent. That reduction is rigorous. The count is OPEN.
+
+Labels as in BARRIER_003. THEOREMs have elementary proofs written here, not reviewed by a second person. Data:
+`experiments/exp022_cold_set_statistics/`.
+
+**Notation.**
+* N(x) is the number of canonical OBTM words of cost ≤ 35 reaching the position x.
+* E_u is the uniform mean over the N positions, and E_w the uniform mean over the |L| words.
+* ρ = |L|/N = 2.2571142498, θ = 1/ρ = 0.4430435….
+* R(x) = N(x)/ρ is the density of the word measure, so E_w[g] = E_u[Rg].
+
+## 1. The weighted principle (THEOREM)
+
+**Theorem 1.** OBTM ≤ 35 holds if and only if E_w[g] ≥ θ·E_u[g] for every function g ≥ 0 on positions.
+
+*Proof.* ≤ 35 means N(x) ≥ 1 for all x, that is R ≥ θ. Then E_u[(R−θ)g] ≥ 0 for g ≥ 0. Conversely take g = 1_x. ∎
+
+**Theorem 2 (size of the uncovered set).** Let 0 ≤ g ≤ M, and let U be the set of positions at distance ≥ 36.
+Then |U|/N ≥ (E_u[g] − ρE_w[g])/M.
+
+*Proof.* Σ_x N(x)g(x) ≥ Σ_{x∉U} g(x) ≥ Σ_x g(x) − M|U|. Divide by N. ∎
+
+So a single g with E_w[g]/E_u[g] < θ proves OBTM ≥ 36, and it also bounds the number of far positions from below.
+
+* Class certificates are the case g = 1_class.
+* BARRIER_003 (Corollary 3) shows that marginals of *independent* quotients give nothing if no class certifies. It
+  concerns sets, that is, sums of nonnegative functions of single quotients.
+* A nonnegative g whose separate terms change sign is not covered by that result. `exp024_nogo_audit/sos_demo.py`
+  has an exact toy case: every pair class has ratio ≥ 3/4, and a square with the same pair marginals has 1/2.
+
+## 2. Scope of Lemma 3 of BARRIER_004
+
+Lemma 3 says that the variance of N is bounded below because N is an integer. An L² estimate must beat it.
+
+**Precise form.** Split R = R_low + R_high, where the mean of R_low·g is known exactly. An L² argument bounds the rest
+by ‖R_high‖₂·‖g‖₂. For g = 1_A with density p and exact low part ratio r, it certifies only if
+‖R_high‖₂·√p ≤ (θ−r)·p, that is
+
+  p ≥ V/(θ−r)², V = ‖R_high‖₂².
+
+* **Thin sets are hopeless**, as BARRIER_004 found: p = 1.6·10⁻³².
+* **Dense sets fail too (ESTIMATE).** If the smooth part ρR_low is spread modulo 1, integrality gives
+  V ≥ 1/(12ρ²) = 0.0164. A Poisson law gives V = 1/ρ = 0.443.
+
+  | ratio r of the low part on A | 0 | 0.1 | 0.2 | 0.3 | 0.4 |
+  |---|---|---|---|---|---|
+  | least density p, V = 0.0164 | 0.08 | 0.14 | 0.28 | 0.80 | 8.8 (impossible) |
+  | least density p, V = 0.443 | 2.3 | 3.8 | 7.5 | 22 | 239 (all impossible) |
+
+  The measured cold sets have r ≈ 0.4 at density about 10⁻³–10⁻⁴. They miss even the first row by a wide margin.
+* **Conclusion.** The barrier blocks every argument that treats R_high only through its L² norm, at any density. It
+  does **not** block an argument in which g itself has no high part (§3), or an exact count (§4).
+
+## 3. Low-body weights
+
+A function is *k-body* if it is a sum of functions of the places of at most k pieces. E_w of a k-body function is an
+exact finite computation: a word recursion on k-tuples of places.
+
+**Cost (ESTIMATE).** For functions of k pieces of one type, symmetric in k/2 pairs and under the 48 cube symmetries,
+the state count is about 24!/((24−k)!·48·(k/2)!·2^{k/2}):
+
+| k | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 20 | 24 |
+|---|---|---|---|---|---|---|---|---|---|
+| states | 660 | 4.2·10⁴ | 1.6·10⁶ | 3.9·10⁷ | 5.9·10⁸ | 5.5·10⁹ | 3.1·10¹⁰ | 1.5·10¹¹ | 6.6·10⁹ |
+
+Mixed piece types multiply these numbers, because fewer symmetries are shared.
+
+**What low degree reaches (EXPERIMENTAL EVIDENCE, Monte Carlo).** The exact two-body marginals at D = 35 show that the
+word density differs from uniform mainly in a few collective "preserved adjacency" modes (EXP_022). Squares of
+polynomials in them give:
+
+| weight g = q² | bodies needed | best ratio found |
+|---|---|---|
+| q linear in 10 features | 4 | 0.776 |
+| q quadratic in 10 features | 8 | 0.667 (held out) |
+| q cubic in 4 features | 12 | 0.627 |
+| q of degree 7 in one feature | 28 | 0.50 |
+| needed | | **0.443** |
+
+**Reading.** The modes have short lower tails: a position cannot preserve fewer than zero adjacencies. So the cold
+side is hard to isolate with a low-degree polynomial. Degree about 8–10 (32–40 bodies) would be needed, which is no
+longer low-body. **FAILED at feasible size.** Integer-aware polynomials such as (n−1)(n−2) in one adjacency count n
+do better per degree, but a single count reaches only 0.72–0.80.
+
+## 4. Exact class counts
+
+A class of a coset space certifies when its density is below θ. The two-body model predicts how the minimum falls with
+the index. It is **too optimistic**: on the two spaces where the exact minimum is known, the true logarithm is
+smaller.
+
+| space | index | model minimum | exact minimum |
+|---|---|---|---|
+| centres {x-axis \| rest} | 735,471 | 0.771 | 0.853839 |
+| wings {\|y\| = 1 \| rest} | 735,471 | – | 0.865891 |
+| centres by axis | 9.5·10⁹ | 0.595 | – |
+| centres by axis × wings by chirality | 2.6·10¹⁶ | 0.525 | – |
+| centres by axis × wings by axis | 9·10¹⁹ | 0.418 | – |
+| centres by colour × wings by chirality | 8.8·10²¹ | 0.384 | – |
+
+* Even with the optimistic model the index must be about 10¹⁹ or more. With the observed shrinkage (a factor of
+  about 0.6 in the logarithm) it is larger still.
+* Direct search for one position costs about |L≤17.5| ≈ 10²³ words per side (BARRIER_002).
+* Relation pruning lowers ρ to 2.0509 (weight ≤ 6) and raises the threshold to 0.4876. The exact joint runs of
+  EXP_025 confirm that pruning is almost uniform over classes, so the two gains nearly multiply. The minimum still
+  needs an index of about 10¹⁸ or more.
+
+**Infeasible here.** This is a resource estimate, not an impossibility theorem.
+
+## 5. What the statistics say
+
+See EXP_022 for the preregistered test. In short (EXPERIMENTAL EVIDENCE):
+
+* A weight g was trained and then frozen. On 5·10⁸ words and 5·10⁸ uniform positions, E_w[g]/E_u[g] = 0.4148 ± 0.0024,
+  against θ = 0.4430. That is z = −11.35.
+* The weight lives on a dense set: g > 0 for a fraction 3.6·10⁻⁴ of all positions.
+* So a certificate in the sense of Theorem 1 almost certainly exists, and it is explicit. What is missing is a
+  deterministic evaluation of E_w[g] to within about 6% (E_u[g] is needed to the same accuracy).
+
+## 6. Other architectures considered
+
+* **Supersolutions.** One looks for functions φ_j with φ_{j+1} ≥ Aφ_j pointwise, in a closed class such as products or
+  exponentials of pair energies. The bound is rigorous without any L² norm. But each of the 35 steps loses a
+  supremum over all positions. The total loss must stay below ln(0.443/0.35) ≈ 0.24, about 0.007 per step.
+  No class with so small a loss is known. OPEN, no candidate.
+* **Coarsening by the maximum over a fibre.** One evolves exactly for j₀ steps on a fine space and then takes maxima on
+  a coarse one. The loss is small only when the fine distribution has equidistributed inside the fibres. That needs
+  about 20.7^{j₀} ≥ the fine index, so the fine space must be handled in full. No saving over §4.
+* **Low-rank factorisation across centres | wings.** Exact propagation multiplies the rank by up to 189 per syllable.
+  Compression needs a supremum-norm error bound over the product space. Single-class targets have full-rank noise in
+  the middle steps. OPEN, no evidence that it works.
+* **Derandomisation.** §5 evaluates E_w[g] and E_u[g] by sampling. A proof needs a deterministic estimate with a few
+  percent of relative error. General tools for this (explicit samplers, small-bias sets for block-permutation
+  products) need spectral input on the same Cayley graph, which leads back to §2.
+
+## 7. Classification
+
+| item | status |
+|---|---|
+| Weighted principle (Theorems 1, 2) | THEOREM (elementary) |
+| L² arguments, any density | barred (exact form THEOREM; the density table is an ESTIMATE) |
+| Low-body squares | FAILED at ≤ 28 bodies in the families tried |
+| Single class counts | infeasible (index ≳ 10¹⁸–10²⁰, ESTIMATE) |
+| Supersolutions, low-rank propagation | OPEN, no candidate |
+| Deterministic evaluation of a known dense weight | OPEN; this would finish the proof |

@@ -2,7 +2,7 @@
 
 Status:
 * **FAILED** for all of Fix, for Fix∖{e}, for the parity-shifted set T_(1,1), and for every larger symmetry group.
-* **OPEN, with no proof route**, for Gemini's Repair B (a σ-fixed corner fibre T_q\*).
+* **FAILED** for Gemini's Repair B on all 162 σ-fixed corner fibres (CLAUDE_PROOF_004, 2026-12-26). Earlier entry: open, with no proof route.
 
 Each statement below is labelled. The THEOREMs have elementary proofs written out here; they are not formalised and not independently reviewed, except where noted.
 
@@ -101,7 +101,7 @@ The position-level counterparts are d_qt, d_wide and d_L0. Each is a minimum ove
 | Symmetry | Why it fails |
 |---|---|
 | S₃ / C3v (order 6) | Free on canonical words of ≥ 2 syllables, but \|Fix\| ≈ 3.5·10⁵ and the spikes swamp it |
-| O_h on BTM | \|Fix\| = 16; the multiplicity bound needs \|Fix\|(48 − 44.77) > spike, which is hopeless |
+| O_h on BTM | \|Fix\| = 8 (corrected 2026-12-26 from 16; Gemini's EXP35 value, reproduced by `exp023/ohfix.py`); the multiplicity bound needs \|Fix\|(48 − 44.77) > spike, which is hopeless |
 | Inversion w ↦ w⁻¹ | Multiplicity 2 < ρ; the words p·h·p⁻¹ are fixed; not defined on positions with identical centres |
 
 ## 7. What remains open: Repair B (Gemini)
@@ -130,3 +130,8 @@ A full census of σ-fixed elements of T_q\* with d ≤ 22 is missing (ML-2).
 * A fixed-point certificate compares a rare set's word mass with a multiplicity.
 * Every language with a short relation gives each short element a spike of order |L|^{1/2}·λ^{−ℓ/2}. This is a square-root law; λ ≈ 20.73 is the OBTM growth rate and ℓ the relation length.
 * So the rare set must avoid all short elements *and* still be certified at its own density. The first is achievable (T_q\*); the second is not, by any known method.
+
+**Update (2026-12-26, CLAUDE_PROOF_004). Repair B is refuted on all 162 fibres.**
+* Every T_q contains an element of the 2×2×2 block subgroup J with N_35 ≥ 8.42·10²⁰, against 3|T_q| = 3.64·10¹⁴.
+* The spike estimates of this section used only insertions next to a geodesic. They were too small by many orders
+  of magnitude and are withdrawn, and so is the estimate "~1% of the slack" for the outer 3×3×3 subgroup.

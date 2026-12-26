@@ -1,0 +1,6 @@
+|L<=35| = 16705346856578305514404373714537038078964105920
+axis-preserving words {(0, 1, 2): '2.96637e+41', (0, 2, 1): '2.96637e+41', (2, 1, 0): '2.96637e+41', (1, 0, 2): '2.96637e+41', (1, 2, 0): '2.96637e+41', (2, 0, 1): '2.96637e+41'}
+classes of the axis colouring C(24;8,8,8) = 9465511770  N/cls exact? True  positions per class 7.8191e+35
+fraction of all words: 1.0654e-04 ; mean N over the class "every centre on its own axis" from these words alone: 3.7937e+05
+contribution to the class-projected mean of N over T_q: 173.4676 (threshold 3)
+T_q elements in these three classes: 55553299200 of 121495065350400

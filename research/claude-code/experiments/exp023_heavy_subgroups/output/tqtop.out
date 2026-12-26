@@ -1,0 +1,18 @@
+start mask kept centres histogram and mean R in T_q classes:
+  0 of 8 in place: 256 classes, mean R 6.8463, share of mean 0.2671
+  1 of 8 in place: 1024 classes, mean R 1.0793, share of mean 0.1684
+  2 of 8 in place: 1792 classes, mean R 1.0079, share of mean 0.2753
+  3 of 8 in place: 1792 classes, mean R 0.9633, share of mean 0.2631
+  4 of 8 in place: 1120 classes, mean R 1.1106, share of mean 0.1896
+  5 of 8 in place: 448 classes, mean R 1.0734, share of mean 0.0733
+  6 of 8 in place: 112 classes, mean R 1.3956, share of mean 0.0238
+  7 of 8 in place: 16 classes, mean R 4.4345, share of mean 0.0108
+  8 of 8 in place: 1 classes, mean R 662.9108, share of mean 0.1010
+top classes [(np.float64(662.91), 8), (np.float64(662.91), 0), (np.float64(662.91), 0), (np.float64(4.49), 7), (np.float64(4.49), 7), (np.float64(4.49), 7), (np.float64(4.49), 7), (np.float64(4.49), 1), (np.float64(4.49), 1), (np.float64(4.49), 0), (np.float64(4.49), 0), (np.float64(4.49), 1), (np.float64(4.49), 1), (np.float64(4.49), 0), (np.float64(4.49), 0), (np.float64(4.42), 7)]
+without top 0: mean R 1.37253
+without top 1: mean R 1.27169
+without top 4: mean R 1.06938
+without top 16: mean R 1.06312
+without top 64: mean R 1.04011
+without top 256: mean R 1.01101
+uniform: top classes [662.91 662.91 662.91  76.73  76.73  76.73  76.73  76.73]  share of total mass in classes with R>2: 0.0129, fraction of classes 0.00275

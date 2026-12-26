@@ -1,0 +1,8 @@
+corner cubies k: (states, BTM diam) {1: (21, 2), 2: (378, 5), 3: (5670, 7)}
+1 wing                       states     24  diam(outer1,inner1)=2  diam(outer1,inner2)=2
+2 wings (dedge)              states    552  diam(outer1,inner1)=4  diam(outer1,inner2)=5
+2 wings (far)                states    552  diam(outer1,inner1)=5  diam(outer1,inner2)=5
+2 centres labelled           states    552  diam(outer1,inner1)=4  diam(outer1,inner2)=4
+4 centres of one face (set)  states  10626  diam(outer1,inner1)=5  diam(outer1,inner2)=6
+3 wings                      states  12144  diam(outer1,inner1)=6  diam(outer1,inner2)=6
+COUNTEREXAMPLE: phi = (d_K + d_2)/2 with K = 2 corner cubies (diam 5), pi_2 = 4 centres of one face (set) (BTM diam 5): max phi = 5.5 > max diam = 5
