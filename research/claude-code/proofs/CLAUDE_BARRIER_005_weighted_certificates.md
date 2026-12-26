@@ -174,7 +174,7 @@ smaller.
 See EXP_022 for the preregistered test. In short (EXPERIMENTAL EVIDENCE):
 
 * A weight g was trained and then frozen. On 5·10⁸ words and 5·10⁸ uniform positions, E_w[g]/E_u[g] = 0.4148 ± 0.0024,
-  against θ = 0.4430. That is z = −11.35.
+  against θ = 0.4430. That is z = −11.35. An independent program with new samples gives 0.4185 ± 0.0039, z = −6.19.
 * The weight lives on a dense set: g > 0 for a fraction 3.6·10⁻⁴ of all positions.
 * So a certificate in the sense of Theorem 1 almost certainly exists, and it is explicit. What is missing is a
   deterministic evaluation of E_w[g] to within about 6% (E_u[g] is needed to the same accuracy).

@@ -1,0 +1,7 @@
+OBTM ('w2', 'w3') cap 26.479 t = (8, 9)
+OBTM ('w2', 'w3', 'c4') cap 26.479 t = (8, 9, 5)
+OBTM ('K', 'w2', 'w3', 'c4') cap 26.479 t = (8, 8, 9, 5)
+BTM ('w2', 'w3') cap 33.763 t = (7, 9)
+BTM ('w2', 'w3', 'c4') cap 33.763 t = (7, 9, 3)
+BTM ('K', 'w2', 'w3', 'c4') cap 37.534 t = (8, 7, 9, 3)
+BTM potentials: the 27 OBTM block moves are BTM moves of cost 1, so the OBTM caps are also valid caps for BTM.

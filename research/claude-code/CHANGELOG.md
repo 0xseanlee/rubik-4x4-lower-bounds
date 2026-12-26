@@ -210,6 +210,10 @@
 * **AUDIT_006 and EXP_024.** Audit of Gemini's Phase VI no-go claims.
 * **EXP_025.** Exact joint counts of relation pruning with lazy quotients, using minimised automata.
 * **FA_007 corrected** after ASTRA_VII_002: the adversary bound is for one-sided search, and costs can be split per move.
+* **EXP_022, test 3 (preregistered replication).** Second program, 4·10⁸ new samples: ratio 0.4185 ± 0.0039, z = −6.19.
+* **EXP_026 and FA_013.** Additive potentials from small components are capped at 26.5 in both metrics.
+* **BARRIER_005 §2 corrected.** Integrality does not bar L² arguments on intermediate quotients. Heavy classes do, when the
+  quotient sees centre colours (exact counts).
 * Peer notes read as research data: ASTRA_VII_001 to 003 and Gemini's Phase VII note (06:16 UTC). ASTRA_VII_003 reports an exact
   ratio of 1.7464 with wide half-turn braid avoidance; it is not reproduced here.
 * No new lower bound is claimed.

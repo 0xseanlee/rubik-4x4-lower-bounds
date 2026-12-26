@@ -5,8 +5,8 @@
 * **75% OBTM ≥ 36, 20% BTM ≥ 31, 5% coordination.** Track C stays paused. The comparator audit is complete.
 * **No new lower bound is claimed.** Both targets remain open.
 * **Statistical evidence for OBTM ≥ 36 (EXP_022).** A frozen weight on a dense cold set was tested with a preregistered
-  analysis on 10⁹ samples. The result is z = −11.35 against "diameter ≤ 35". This is evidence, not a proof. An independent
-  replication with a second program is preregistered (`PREREGISTRATION_3.md`).
+  analysis on 10⁹ samples. The result is z = −11.35 against "diameter ≤ 35". An independent, preregistered replication with a
+  second program gives z = −6.19 (ratio 0.4185 ± 0.0039 against ≥ 0.4430). This is evidence, not a proof.
 * **The missing step for a proof (BARRIER_005):** a deterministic evaluation of E_words[g] for one dense weight, to within
   about 6%. L² arguments are barred on the full position space (integrality) and on
   quotients that see centre colours (heavy classes); wings × corners is open but lacks a spectral bound. Low-body squares fail at feasible size (FA_012). Acyclic sums of
@@ -14,6 +14,8 @@
 * **Repair B is FAILED** on all 162 σ-fixed corner fibres (Astra first; independently PROOF_004). The statements about "98
   open fibres" further down are superseded.
 * **Pruning × quotient is nearly multiplicative also for the larger lazy quotients** (EXP_025, exact joint counts).
+* **Additive potentials (cost partitioning) are capped at 26.5** when every component is at most three labelled wings, one centre
+  colour, or all corners, for any number of components and in both metrics (EXP_026, FA_013).
 * **Audit of Gemini's Phase VI no-go claims (AUDIT_006):** the moment no-go and the separable-potential bound are false as
   stated. The EXP39/EXP40 OBTM minima are reproduced.
 

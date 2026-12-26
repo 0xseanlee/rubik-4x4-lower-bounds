@@ -70,7 +70,17 @@ says that at least about 9.5·10⁻⁷ of all positions, about 7·10³⁹, lie a
 **This is not a proof.** It relies on pseudo-random sampling and on the correctness of the programs. A theorem needs an
 exact or rigorously bounded evaluation of E_words[g], and Lean verification after that.
 
-**Test 3 (independent replication, `PREREGISTRATION_3.md`).** RESULT3_PLACEHOLDER
+**Test 3 (independent replication, `PREREGISTRATION_3.md`).** One run, analysed once (`ana_t3.py`, `output/ana_t3.txt`).
+
+| quantity | test 3 | test 2 |
+|---|---|---|
+| samples (words + uniform) | 2·10⁸ + 2·10⁸ | 5·10⁸ + 5·10⁸ |
+| E_words[g] / E_uniform[g] | **0.4185 ± 0.0039** | 0.4148 ± 0.0024 |
+| z against "diameter ≤ 35" | **−6.19** (predicted −7.2) | −11.35 |
+| Bernstein bound on the p-value | 1.6·10⁻⁷ | 5·10⁻²³ |
+
+The two tests agree within 0.8 standard errors. Pooled: ratio 0.4159, z = −12.9. The replication shares with test 2 only the
+tables that define g. So a coding error in the sampler of test 2 is no longer a plausible explanation.
 
 **Checks.**
 * The sampler reproduces |L≤35|, the exact mode coefficients, uniform means 0 and variances 1, and the corner twist rule.
