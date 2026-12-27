@@ -121,7 +121,7 @@ exact integers). ∎
   state. All 55 products of ≤ 3 contacts agree with the partial sums of the same D = 35 runs (220 comparisons, 0 mismatches).
 * **Second method at D = 35.** All 15 products of two contacts were recomputed without symmetry reduction, with 63 explicit syllables per axis,
   modulo two other primes: 15 of 15 agree.
-* **Uniform side.** E_u agrees with 6.4·10⁹ sampled uniform positions, E_w with 6.4·10⁹ sampled words (`sample_contacts.cpp`).
+* **Sampling.** E_u agrees with 6.4·10⁹ sampled uniform positions, E_w with 6.4·10⁹ sampled words (`sample_contacts.cpp`).
 * **Witnesses.** All 54 witness positions were checked for legality and counts by a separate program.
 * **Small puzzle.** On the 2×2×2 (half-turn metric, diameter 11) the same recursion reproduces the full table, and (★) holds at the true
   diameter for every weight tried (`toy222.py`).

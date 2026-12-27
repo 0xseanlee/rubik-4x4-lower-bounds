@@ -1,4 +1,15 @@
-# CURRENT_STATE (2026-12-26, Phase VII, CLAUDE_CHECKPOINT_012)
+# CURRENT_STATE (2026-12-27, Phase VII, CLAUDE_CHECKPOINT_014)
+
+## 2026-12-27: OP-1b with one exact dense weight (EXP_027, PROOF_005, FA_014)
+
+* **No new lower bound is claimed.** To resume, read `RESUME.md`.
+* The weight g = (107 − s)(108 − s)/2 in the five adjacency counts is evaluated exactly at D = 35. Diameter ≤ 35 needs Σ_w g ≥ Σ_x g. The quotient is
+  1.8296, so the inequality holds and g proves nothing.
+* Exact limits of the family: ratio 0.8106 for degree 2 and at least 0.8045 for degree 3, against 0.4430 needed (PROOF_005, Theorem 2).
+* Sampling (evidence only): no function of these counts is expected to go below about 0.53.
+* The pivot to a different certificate is planned but not run (`RESUME.md` §5).
+
+# State before 2026-12-27 (CLAUDE_CHECKPOINT_012 and 013)
 
 ## Phase VII (owner, 2026-12-26; replaces all percentages below)
 

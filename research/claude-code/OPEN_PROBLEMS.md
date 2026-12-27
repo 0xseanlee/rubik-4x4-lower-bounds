@@ -26,6 +26,7 @@ CLAUDE_RESULT_008).
 | non-Young (non-colouring) coset spaces of the wing labels | worse than Young at equal size (e.g. 2.0637 vs 2.0286 at 2·10⁶ classes) | EXP_018 (double precision) | FAILED (FA_009) |
 | best colouring quotient × relation pruning (weight ≤ 6), jointly | ≈ 1.59–1.60 (gains multiply to within 0.12% where measured; full program 1.2·10¹³ states per layer) | EXP_020 (double precision), BARRIER_003 | FAILED (FA_010) |
 | C3-Burnside on all σ-fixed positions, or on Fix∖{e}, or on the parity class T_(1,1) (Gemini) | needs < 3 words per fixed position; the identity alone has ≥ 7.5·10¹⁸ (169× the threshold), four short lifts ≥ 4.65·10¹⁶ | CLAUDE_RESULT_027/028 (THEOREM, exact) | FAILED (FA_011) |
+| dense weights in the adjacency counts, degree ≤ 3 (OP-1b) | 1.8296 (degree 2, optimal), ≥ 1.8160 (degree 3) | PROOF_005, EXP_027 (exact) | FAILED (FA_014) |
 | weighted-move tails, bivariate splits (quarter turns, wide turns) | no gain without position-level confinement | CLAUDE_RESULT_029 | FAILED (FA_011 §5) |
 
 **Barrier (CLAUDE_BARRIER_001).**

@@ -217,3 +217,9 @@
 * Peer notes read as research data: ASTRA_VII_001 to 003 and Gemini's Phase VII note (06:16 UTC). ASTRA_VII_003 reports an exact
   ratio of 1.7464 with wide half-turn braid avoidance; it is not reproduced here.
 * No new lower bound is claimed.
+
+## 2026-12-27 (OP-1b, CLAUDE_CHECKPOINT_014)
+* **EXP_027, PROOF_005.** First exact evaluation of a dense weight for "OBTM diameter ≤ 35", with the optimum of its family up to degree 3. It does not certify.
+* **FA_014.** Weights in the adjacency counts fail; sampling puts the limit of the family near 0.53.
+* A first version of the evaluator was wrong for two or more contacts. The brute-force check found it, and all values were recomputed.
+* `RESUME.md` added. No new lower bound is claimed.
