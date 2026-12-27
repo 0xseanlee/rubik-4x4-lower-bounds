@@ -1,0 +1,14 @@
+samples 6.4e+09; threshold 0.4430
+weights (14, 12, 4, 5) [(0, 'density 1.60e-06 ratio 0.5440'), (4, 'density 7.28e-06 ratio 0.5337'), (8, 'density 3.14e-05 ratio 0.5419'), (12, 'density 1.58e-04 ratio 0.5509'), (16, 'density 6.70e-04 ratio 0.5640'), (20, 'density 2.25e-03 ratio 0.5770'), (25, 'density 6.27e-03 ratio 0.5914'), (30, 'density 1.49e-02 ratio 0.6072'), (35, 'density 3.10e-02 ratio 0.6245'), (40, 'density 5.79e-02 ratio 0.6436'), (50, 'density 1.53e-01 ratio 0.6860'), (60, 'density 3.05e-01 ratio 0.7331')]
+weights (14, 13, 4, 4) [(0, 'density 1.60e-06 ratio 0.5440'), (4, 'density 2.17e-05 ratio 0.5431'), (8, 'density 1.46e-04 ratio 0.5509'), (12, 'density 6.57e-04 ratio 0.5637'), (16, 'density 2.21e-03 ratio 0.5763'), (20, 'density 5.99e-03 ratio 0.5896'), (25, 'density 1.39e-02 ratio 0.6040'), (30, 'density 2.93e-02 ratio 0.6222'), (35, 'density 5.35e-02 ratio 0.6398'), (40, 'density 1.16e-01 ratio 0.6673'), (50, 'density 2.60e-01 ratio 0.7180'), (60, 'density 4.40e-01 ratio 0.7678')]
+coldest cells (n_cw,n_dd,n_cc,n_wc): [((0, 0, 1, 0), np.float64(0.5308), '+-0.0047', 36375), ((0, 0, 2, 0), np.float64(0.5392), '+-0.0037', 62133), ((0, 0, 0, 0), np.float64(0.544), '+-0.0091', 10216), ((0, 0, 1, 1), np.float64(0.5477), '+-0.0016', 326957), ((0, 0, 0, 1), np.float64(0.5479), '+-0.0030', 92166), ((0, 0, 3, 0), np.float64(0.5485), '+-0.0035', 67818), ((0, 0, 2, 1), np.float64(0.5547), '+-0.0012', 559488), ((0, 0, 0, 2), np.float64(0.5579), '+-0.0015', 409150), ((0, 0, 1, 2), np.float64(0.5616), '+-0.0008', 1449686), ((0, 0, 3, 1), np.float64(0.5638), '+-0.0012', 613810), ((0, 0, 4, 0), np.float64(0.5661), '+-0.0041', 53518), ((0, 0, 2, 2), np.float64(0.5703), '+-0.0006', 2481664)]
+mass outside the LP box: words 1.0e-05 uniform 1.2e-08
+K=2 monomials 15 best ratio 0.8106  rho*ratio 1.8295
+K=3 monomials 35 best ratio 0.7999  rho*ratio 1.8055
+K=4 monomials 70 best ratio 0.7241  rho*ratio 1.6343
+K=5 monomials 126 best ratio 0.7163  rho*ratio 1.6168
+K=6 monomials 210 best ratio 0.6733  rho*ratio 1.5198
+
+real	0m55.257s
+user	1m0.087s
+sys	0m1.391s

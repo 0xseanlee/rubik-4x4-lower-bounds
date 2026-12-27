@@ -1,0 +1,5 @@
+D=3: 12340 words, 55 products compared, mismatches so far 0
+D=4: 255826 words, 55 products compared, mismatches so far 0
+D=5: 5303422 words, 55 products compared, mismatches so far 0
+D=6: 109942624 words, 55 products compared, mismatches so far 0
+54 witnesses checked, 0 bad

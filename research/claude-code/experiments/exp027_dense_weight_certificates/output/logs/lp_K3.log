@@ -1,0 +1,7 @@
+K 3 channels ['cw', 'dd', 'cc', 'wc'] basis 40 box points 2640625 build 4.0s
+status 3 The problem is unbounded. (HiGHS Status 10: model_status is Unbounded; primal_status is None)
+float optimum 0.80497566 after 12 rounds, 10.7s
+support size 39 unknowns 40
+exact optimum c = 0.8049756603   rho*c = 1.81692203
+integer H: max |coefficient| has 38 digits; min over the box = 0; zeros 139
+EXACT CERTIFICATE OK  17.3s
