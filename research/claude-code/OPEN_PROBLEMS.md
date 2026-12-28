@@ -121,6 +121,7 @@ INDEPENDENTLY REPRODUCED in exact arithmetic (CLAUDE_RESULT_003b).
 | + centre-colour relations ≤ 5 (prefix and interior) | prefix ≈ 1–2%; interior density ≤ 4·10⁻⁴ | EXP_009/010 | FAILED (FA_006) |
 | + joint quotient × pruning (any combination of these) | > 13.5; needs a further structural deficit ≈ 0.074 | FA_010, BARRIER_003 §4 | FAILED (FA_010) |
 | + one wing jointly with the corner state (88,179,840 classes, all 24 wings) | 16.8535 | EXP_030 §3 (float DP, cross-checked) | FAILED (FA_015) |
+| path classes at a fixed wing endpoint, one colouring each (Astra 010's open union) | at least 3.98657793 over every corner state | EXP_031, BARRIER_006 (exact) | FAILED |
 | + two wings / one centre colour / all pieces by pair-model weights, in the coldest corner class | factors ≈ 0.90 / ≈ 0.97–1 / ≈ 0.40 at KL 15 nats (need 0.056) | EXP_030 §4–5 (Monte Carlo) | FAILED (FA_015) |
 | Burnside (any cube symmetry), min_qt / layer-0 tails, corners × anchored-face wings (Gemini EXP26B–31) | multiplicity ≤ 48 with \|Fix(O_h)\| = 16; tails give nothing without confinement; best joint quotient ≈ 11.7 F | FA_011, Gemini seminar 2026-12-25 | FAILED (FA_011) |
 

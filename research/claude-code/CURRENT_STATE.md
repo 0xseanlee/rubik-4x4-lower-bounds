@@ -1,4 +1,20 @@
-# CURRENT_STATE (2026-12-28, BTM ≥ 31 only, CLAUDE_CHECKPOINT_018)
+# CURRENT_STATE (2026-12-28, BTM ≥ 31 only, CLAUDE_CHECKPOINT_019)
+
+## 2026-12-28, after ASTRA Checkpoint 010: the union at one wing endpoint (EXP_031, BARRIER_006)
+
+* Owner's directive (verbatim): "優先證明固定翼塊終態下所有 ≤30 步合法路徑的中心配色聯集存在缺口，或建立更強的嚴格字詞約簡。不要重算 FA_015；先估可行性，備份至 Drive，
+  不合併、不發布。" Astra's earlier results were taken as confirmed and not rerun.
+* **No gap is proved. BTM ≥ 31 is OPEN.**
+* **Exact result (BARRIER_006, Theorem 1).** Over every one of the 3,674,160 corner states, an average wing endpoint is reached by at least **3.98657793 path classes per
+  centre colouring** (minimum 8030528872073289255845321304672777442666 classes; three primes and CRT; the total agrees with an independent recursion).
+  * So no bound on the number of colourings of a single path class can prove a gap. A proof must show that different path classes coincide; at such an endpoint at least 74.9% of
+    the classes would have to be redundant.
+* **Special endpoints (Monte Carlo).** The endpoints over the coldest corner state are nearly uniform (no effect beyond pairs up to 6 wings). The coldest endpoints are
+  extrapolated to about 6 words and 1.4 path classes per colouring.
+* **Word reductions (BARRIER_006, Lemma 2).** A sound reduction must be almost a normal form for positions to show a gap. Group relations of all lengths leave a factor of about
+  0.65 (extrapolated), that is about 11.6 words per position over the coldest corner state and about 4 at the coldest endpoint.
+* The only known alternative, checking one explicit position, needs about 10²² nodes (estimate).
+
 
 ## 2026-12-28, later: owner's redirect to BTM ≥ 31 (EXP_030, FA_015)
 

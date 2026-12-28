@@ -114,7 +114,7 @@ than the Poisson value e^{−17.84} ≈ 1.8·10⁻⁸ of the coldest class. This
 
 `frac`: at budget 29, 1,650,984 of the 3,674,160 corner states have fewer words than positions. A class with ratio r < 1 has at
 least (1 − r)·F uncovered positions, so at least 7.84% of all positions need 30 or more block turns. At budget 28 the same sum
-gives 96.07%. These follow from the corner counts alone and are not new in kind.
+gives at least 96.06% (96.06525%; an earlier version printed the rounded 96.07%, corrected after the audit in ASTRA Checkpoint 010). These follow from the corner counts alone and are not new in kind.
 
 ## 8. Files
 

@@ -268,3 +268,10 @@
   backup numbers in the Discord seminar record corrected. `formalization/supercube_btm35/SHA256SUMS` updated for its README.
 * The fresh second build of RESULT_034 was stopped at the owner's redirect before it finished.
 * No new lower bound is claimed.
+
+## 2026-12-28 (after ASTRA Checkpoint 010): union of path classes at one wing endpoint, checkpoint 019
+* Read ASTRA Checkpoint 010 (Coset010, `capacity.py`, `radial.py`, audit of our checkpoint 018) and GEMINI Checkpoint 019. Archive hash and inner SHA256SUMS verified. Their programs were not rerun.
+* **BARRIER_006 / EXP_031**: criterion for a gap at a wing endpoint; exact count of path classes over all corner states (minimum 3.98657793 per colouring); near-uniformity over wing
+  endpoints; what a word reduction would have to achieve. No gap proved; the counting route at fixed wing endpoints is closed.
+* EXP_030 README: the rounded "96.07%" at budget 28 replaced by "at least 96.06%" (Astra's audit).
+* No new lower bound is claimed.

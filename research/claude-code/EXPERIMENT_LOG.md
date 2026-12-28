@@ -463,3 +463,8 @@ inflated.
   conditional pair tables (`ctab`, `ctab2`), replica exchange (`pt`, `pt2`).
 * Corner × one wing: minimum 16.8535 words per position at budget 30 (all wings). Two wings ≈ 0.90 and centre colours ≈ 1 inside the
   coldest corner class; smooth joint weights ≈ 0.40 at KL 15 nats. FAILED as a route to 31 (FA_015).
+
+## CLAUDE_EXP_031 — BTM ≥ 31: union of all path classes at one wing endpoint
+* Files: `experiments/exp031_fixed_wing_endpoint_union/`. Exact number of path classes per corner state (CRT, brute-force check at budgets ≤ 4), class sizes by sampling, collision and agreement tests
+  over wing endpoints.
+* At least 3.98657793 path classes per colouring over every corner state. Counting cannot show a gap (BARRIER_006).
