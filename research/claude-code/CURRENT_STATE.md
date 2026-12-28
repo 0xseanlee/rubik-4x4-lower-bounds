@@ -13,6 +13,13 @@
     * The smallest certifying corner coset space has **2,520 classes** (scan in increasing index, double precision).
     * Its exact ratio is 0.99601033. It is the same subgroup type as EXP_017's BTM ≥ 30 certificate.
     * A Lean proof would need a supercube statement and its fibre count (labelled centres).
+* **New: supercube BTM ≥ 35 is checked by the Lean kernel (RESULT_034, `formalization/supercube_btm35`).**
+  * `Rubik4x4.lower_bound_supercube_BTM_35 : ∃ s : LState, ReachableL s ∧ ¬ SolvableInL Metric.BTM 34 s`.
+  * Axioms: propext, Classical.choice, Quot.sound. No sorry, admit or native_decide. Whole-closure audit passed.
+  * The clean build takes 3.5 min and peaks at 11.7 GB.
+  * It reuses the Fano quotient of the SSTM-33 proof (ratio 0.82952) and a new labelled master theorem.
+  * Still open: a person's review of the three statement definitions, the literature check, and the owner's decision
+    about the formal repository (patch of 7 new files against cc01007).
 * **SSQTM 39 (EXP_029).** GPT's 5103-class obstruction is independently reproduced. Extended to all 3,674,160 corner classes:
   * deleting every occurrence of every minimal unsafe factor of cost ≤ 6 still leaves ≥ **9.3175** × population in every class;
   * so corner-only certificates with short-factor exclusions miss 39 by a factor above 9.

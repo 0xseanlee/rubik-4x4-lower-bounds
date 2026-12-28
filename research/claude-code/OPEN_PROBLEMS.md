@@ -205,7 +205,7 @@ A route to 39 must gain a factor above 9 from centre or wing information, much l
 | Candidate | Status | Missing for publication |
 |---|---|---|
 | 5×5×5 SSQTM (middle layer included) ≥ 55 (RESULT_031) | exact, two programs | literature check (Rokicki's 2011 table), Lean model of the 5×5×5, quotient with margin (the full corner partition has only 7%) |
-| 4×4×4 supercube BTM ≥ 35 (RESULT_032) | exact, three programs; 2,520-class certificate exact (ratio 0.99601) | literature check; Lean: supercube statement, labelled-centre fibre count, a quotient implementation for P50 (the Q5103 and Fano quotients of the formal library do not certify) |
+| 4×4×4 supercube BTM ≥ 35 (RESULT_032, RESULT_034) | **Lean kernel proof** (Fano quotient, 21,870 classes, ratio 0.82952; `formalization/supercube_btm35`); exact in three programs; a 2,520-class certificate also exists (0.99601) | literature check; review of the statement definitions by a person; build on a second machine; the owner decides about the formal repository |
 
 Surveyed without success (EXP_028): the other n ≤ 12 cases with plain ratio < 4, the supercube in SSTM, OBTM, SSQTM, BQTM, OBQTM and ATM,
 and the 5×5×5 without middle-layer turns.

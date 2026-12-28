@@ -236,3 +236,12 @@
   7.9·10⁻⁴ (test 3). The scripts `eb.py` and `eb_t3.py` were added, and SHA256SUMS regenerated.
 * OPEN_PROBLEMS: OP-9 (SSQTM 39) and OP-10 (other puzzles and metrics) added.
 * No new lower bound is claimed for the 4×4×4 targets.
+* **RESULT_034 (later on 2026-12-28).** The supercube BTM ≥ 35 bound is checked by the Lean 4.37.1 kernel
+  (`formalization/supercube_btm35`).
+  * The labelled master theorem `lower_bound_anchored_L` is new.
+  * The Fano quotient, the packed operations (184-bit slots) and the BTM recurrence over 34 steps are generated.
+  * The whole-closure axiom audit passes, and so does a clean build.
+  * The owner patch adds 7 files to cc01007.
+  * Novelty and a person's review of the statement are still open.
+* CLAUDE_CERT_001 scope note: GPT's OBTM cap9 dictionary misses at least 5,578 minimal words of cost 6 in his own
+  order. This is confirmed from his audit8 counts against our EXP_004 shells. His stated margin tolerates 4,620.

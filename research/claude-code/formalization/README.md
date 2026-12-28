@@ -41,3 +41,12 @@ bounds.
 The plan above was carried out. `sstm33/` holds the Lean proof of SSTM ≥ 33, its generators, build
 logs and a patch for the owner. The statements "has still written no Lean proof" and "not started"
 above describe the state at checkpoint 006. The work is paused by the owner's order.
+
+## Update 2026-12-28 (supercube BTM ≥ 35)
+
+`supercube_btm35/`: kernel-checked proof of `∃ s : LState, ReachableL s ∧ ¬ SolvableInL Metric.BTM 34 s`.
+This is the 4×4×4 supercube (all stickers labelled) in the block-turn metric. It is new in Lean.
+* **Status:** THEOREM in one environment. The statement definitions still need a person's review, and the novelty of
+  the bound is not established. See its README.
+* **Method:** it reuses the Fano quotient and packed operations of `sstm33/`, with 184-bit slots and BTM counts, and
+  adds a labelled master theorem `lower_bound_anchored_L` in `SuperCube.lean`.
