@@ -1,4 +1,4 @@
-e3c42d6a95139b9df46818ff8fe059f2216b695d998127a4600d7f9b99e33b43  ./README.md
+abc33091c4753f7ce226f0d2d312fa324ff922e1beb412fbddb6ef2b95a42b7a  ./README.md
 576ec60fccb3d154e8d07e60f82f4475e3d2f6ae9fbd24faed533ea1c7349fc1  ./brute_words.py
 58429da14cb3723359f5ef3f91ecc3be72cb54aea6e0aab2936e6a5bd9a03622  ./check_brute.py
 c957cbc204dfc03218f35fe9e35ca99ff645d3d57cf59aac3d680d1fe1da6d02  ./check_enum.py
@@ -39,6 +39,7 @@ af1f949263932f562695453d5e1ae94ceaf2cc6db2cbe245d9ce093a36ccb6df  ./output/lp_K2
 aecff400789f32d2544bdc6742a71194b277140e72ab47f54d2cb3f5fce87c55  ./output/lp_K3_all.json
 302e471a2226feb185649bb27702f9370b27dd813cca932f3a2b466b844cc0f4  ./output/lp_K3_phys.json
 036d5f4ed9c9bb9df529bcdb25972156df9c74b77184b092592aef74a1ac95bd  ./output/mc_limit.txt
+0b19fb843e3175903c06cafe764a14fe5fe90a4081f9ee4731b2870705c4e304  ./output/mc_limit_all.txt
 765e191f4d776db11a249df15005c17810ff7a75a70ad2e232da9f86b7710f8c  ./output/moments_D35/D35_cc.txt
 3d53a30a3ba2cd5325e2450023cb73e09bd90b5fd0f47e310ad97e21ea06e8bc  ./output/moments_D35/D35_cc_cc.txt
 f0d305c90caf659285609b30a300eb45bd3cee6cff4dd9eb784a08161878eabd  ./output/moments_D35/D35_cc_cc_cc.txt
@@ -95,6 +96,7 @@ f3ea66be23fba3db5f89d219f25ba0e364f4de278fea524d74034ac90a56aabd  ./output/momen
 c2259f1b9959764553dd5e635bdac876f6d16bd63d48aa28ce5ebd2628c81a78  ./output/moments_D35/D35_wc2_wc2.txt
 35c1eae7e9f87cf03b3732bd042f2bc9ab961afa1065a8f569afc23c11fc441f  ./output/moments_D35/D35_wc2_wc2_wc2.txt
 5b0162ea31c151daa6810d2716b310962ba845ccbf874f2ce4f32888a02b1751  ./output/sampling/contact_histograms.npz
+2379184f9e5667555435d6699e34ba6d7bc93fdc18625638a3e2b2f6e7dbfcea  ./output/sampling/contact_histograms_all.npz
 944cf46172b62955d46a006753e2efff01097da75cf3b209bc8c4705a53a6b2d  ./output/toy222.txt
 42588d89b07f1a3c159729075edb4f5ad69a2b1e973633f5d1c9607316717d33  ./output/witness_K2.txt
 c8be8a9e7a81adc344e38b7b0072ab70938c0e2b69c4b7f16d2cbc813403f026  ./output/witness_K3.txt

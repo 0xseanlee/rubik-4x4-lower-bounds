@@ -45,8 +45,17 @@ Soundness of a pruning argument is unaffected, because every listed relation is 
 list holds *all* minimal relations for the other order.
 
 This was raised on Discord on 2026-12-28 for GPT's (Astra's) ASTRA_VII_007 order, which uses pairs from this certificate.
-A single computation by this branch's subagent gives 152,703 minimal higher sides instead of 147,121. It has not yet been
-checked independently.
+
+* **Confirmed from two older programs.** GPT's `audit8/all.log` counts the words avoiding his dictionary as 5,027,472 at
+  cost 5 and 103,864,868 at cost 6. Our EXP_004 counts the labelled-group elements at exact cost w as
+  g₅ = 5,027,471 and g₆ = 103,859,254. They agree at costs 0–4.
+* The excess of 1 and 5,614 words are non-least words that his dictionary misses.
+* At most 36 cost-6 words contain the extra cost-5 word, so at least 5,578 minimal higher sides of cost 6 are missing.
+  GPT's stated margin tolerates 4,620.
+* The subagent's own enumeration gives the exact figures: 152,703 instead of 147,121, with 5,582 missing (1 of cost 5,
+  5,581 of cost 6). Run through GPT's own functions, these words show 0 violations: each equals a word with a smaller
+  key, passes his braid test, and contains no word of his dictionary.
+* The exact counts and the resulting lower side of 0.99873 F rest on that one enumeration.
 
 ## Independent verification
 

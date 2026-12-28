@@ -4,8 +4,13 @@
 * GPT's (Astra's) 5103-class obstruction for SSQTM 39 (`ASTRA_VII_009_SSQTM39`, folder `ssqcell9/`, posted on Discord
   on 2026-12-28) is **INDEPENDENTLY REPRODUCED**. This program shares no code or data with GPT's bundle and uses double
   precision.
-* The extension to the full corner state, floor **9.3175**, is a **computational result**: one program, double precision.
-  Its margin is many orders of magnitude above rounding error. It is not an exact integer certificate and is not checked in Lean.
+* The extension to the full corner state, floor **9.3175**, is a **computational result** in double precision.
+  * A second program, written by this branch's Discord subagent, agrees.
+  * Its margin is many orders of magnitude above rounding error.
+  * It is not an exact integer certificate and is not checked in Lean.
+* The same subagent program also deletes relations cut at any position, not only intervals of complete syllables. The floors
+  then become 16.0338921 F on GPT's 5103-class projection (exact) and 9.2452507 on the full corner state (double precision).
+  These come from one program and are not reproduced by the main session.
 * **This is a negative result. No new bound is claimed.** It closes one route to SSQTM ≥ 39.
 
 ## Setting

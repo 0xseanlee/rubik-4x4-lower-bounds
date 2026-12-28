@@ -245,3 +245,12 @@
   * Novelty and a person's review of the statement are still open.
 * CLAUDE_CERT_001 scope note: GPT's OBTM cap9 dictionary misses at least 5,578 minimal words of cost 6 in his own
   order. This is confirmed from his audit8 counts against our EXP_004 shells. His stated margin tolerates 4,620.
+* **Discord round 1 recorded** (`seminars/2026-12-28_discord_round1/`): posts, peer messages, results and open items.
+  * The subagent's low-order statistics table is labelled experimental, from one program.
+  * Its corrected two-moment condition is labelled as the subagent's derivation, not reviewed here.
+* EXP_027: the sampling evidence was rerun on all 10.4·10⁹ samples, with unchanged values. The sample count in the README
+  is corrected.
+* EXP_029: the full-corner floor 9.3175 is now confirmed by a second program.
+* `certificates/README.md`: the dictionary gap in GPT's order is confirmed by the log route.
+* The #peer-review post on Discord was edited to state the Lean status of the supercube bound.
+

@@ -50,5 +50,11 @@ in this folder. The brute-force check found the error.
 
 ## Sampling evidence
 
-6.4·10⁹ words and 6.4·10⁹ uniform positions (`output/mc_limit.txt`): best ratios for degree 2–6 are 0.8106, 0.7999, 0.7241, 0.7163, 0.6733.
+10.4·10⁹ words and 10.4·10⁹ uniform positions (all seeds 101–110 and one run of 4·10⁸;
+`output/sampling/contact_histograms_all.npz`, `output/mc_limit_all.txt`): best ratios for degree 2–6 are 0.8106,
+0.7999, 0.7241, 0.7163, 0.6734.
+* An earlier run on 6.4·10⁹ samples (`output/mc_limit.txt`) gave the same values to three digits. Correction of 2026-12-28: the
+  stored histogram file `contact_histograms.npz` holds 7.4·10⁹ per side (seeds 101–107 and the 4·10⁸ run). It is not the
+  set of samples used for `mc_limit.txt`.
+* Coldest cell with all samples: 0.5317 ± 0.0037.
 The coldest cells of the counts have ratio ≥ 0.53, so no function of these counts is expected to reach 0.443.
