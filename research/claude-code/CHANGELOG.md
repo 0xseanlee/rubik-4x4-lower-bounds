@@ -254,3 +254,17 @@
 * `certificates/README.md`: the dictionary gap in GPT's order is confirmed by the log route.
 * The #peer-review post on Discord was edited to state the Lean status of the supercube bound.
 
+
+## 2026-12-28 (later): BTM ≥ 31 only (owner's redirect), checkpoint 018
+* Owner: stop the supercube extensions (keep ≥ 35), work only on BTM ≥ 31 for the ordinary six-colour cube, first the joint exact
+  counts of corners, wings and same-coloured centres, no labelled stickers; Gemini does OBTM ≥ 36; SSQTM stays paused.
+* **EXP_030** (`experiments/exp030_btm31_joint_counts/`): corner × one wing exact-structure DP (16.8535 words per position);
+  conditional Monte Carlo at the coldest corner class (wing pairs, centre-colour 4-sets); replica-exchange estimate of pair-model
+  weights with a control that shows the high-β collapse to be an artefact; uncovered fraction ≥ 7.84% at budget 29.
+* **FA_015**: joint corner/wing/centre class certificates for BTM ≥ 31, FAILED.
+* OPEN_PROBLEMS OP-2: two rows and an update note.
+* **Errata** (`verification/CLAUDE_ERRATA_2026-12-28_attribution.md`): attribution of BTM ≥ 30 and SSTM ≥ 33 (first announced by
+  Lee, first complete Lean proofs by Stanwood) and of OBTM ≥ 35 (Rokicki's table, Lean proof by Stanwood), corrected in six files;
+  backup numbers in the Discord seminar record corrected. `formalization/supercube_btm35/SHA256SUMS` updated for its README.
+* The fresh second build of RESULT_034 was stopped at the owner's redirect before it finished.
+* No new lower bound is claimed.

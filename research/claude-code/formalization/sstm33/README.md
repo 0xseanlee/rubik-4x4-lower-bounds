@@ -9,7 +9,8 @@ theorem Rubik4x4.lower_bound_SSTM_33 :
 only on `propext`, `Classical.choice` and `Quot.sound`. There is no `sorry`, `admit` or
 `native_decide`. It is not published, not merged and not yet built on a second machine.
 
-**This is not a new bound.** SSTM ≥ 33 is E. Stanwood's result. Open problem 4 of his paper reads
+**This is not a new bound.** SSTM ≥ 33 was first announced by Lee (this repository, 17 December 2026); E. Stanwood gave
+the first complete formal proof (attribution corrected 2026-12-28). Open problem 4 of his paper reads
 "Prove D_SSTM ≥ 33 in Lean without `native_decide`" (main.tex l. 1617; the metric is defined at
 l. 128). The theorem above is a candidate answer. Whether it settles the problem is for a human
 reviewer to say.

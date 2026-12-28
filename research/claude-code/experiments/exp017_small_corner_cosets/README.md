@@ -7,7 +7,8 @@
   far below the margins. They were reproduced with two programs on two subgroup enumerations, and
   their completeness rests on GAP's subgroup machinery. They are not proofs and are not checked
   in Lean.
-* No new lower bound is claimed. BTM ≥ 30 and SSTM ≥ 33 are E. Stanwood's results. This
+* No new lower bound is claimed. BTM ≥ 30 and SSTM ≥ 33 were first announced by Lee
+  (this repository, 17 December 2026); E. Stanwood gave the first complete Lean proofs (corrected 2026-12-28). This
   experiment only finds smaller quotients that prove them.
 
 ## 1. The question

@@ -97,6 +97,11 @@ Remaining routes:
 
 ## OP-2  BTM G ≥ 31 (target; a factor of 17.8 beyond the full corner partition) — OPEN; every method tried FAILED
 
+*Update 2026-12-28 (owner: only BTM ≥ 31, joint exact counts of corners, wings and same-coloured centres; EXP_030, FA_015):*
+the joint classes that can be counted exactly gain about 5.5% per tracked wing and almost nothing from centre colours. The
+best smooth joint weights reach about 0.40 at KL 15 nats, where Poisson noise alone would give 0.053. The missing positions, if
+any, are not visible to these classes.
+
 *Update (CLAUDE_BARRIER_004 §4):* a group of cube symmetries that acts freely on nonempty canonical words has
 order ≤ 3 (THEOREM). A multiplicity certificate would need depletion below 3/17.84 = 0.17 on a σ-fixed
 sub-fibre of the best corner fibre. Fixed sets are enriched in every calibration, so this route is closed in
@@ -115,6 +120,8 @@ INDEPENDENTLY REPRODUCED in exact arithmetic (CLAUDE_RESULT_003b).
 | + relations ≤ 7 | relation densities 0.595, 0.305, 0.149% at w = 5–7 | EXP_009 | FAILED |
 | + centre-colour relations ≤ 5 (prefix and interior) | prefix ≈ 1–2%; interior density ≤ 4·10⁻⁴ | EXP_009/010 | FAILED (FA_006) |
 | + joint quotient × pruning (any combination of these) | > 13.5; needs a further structural deficit ≈ 0.074 | FA_010, BARRIER_003 §4 | FAILED (FA_010) |
+| + one wing jointly with the corner state (88,179,840 classes, all 24 wings) | 16.8535 | EXP_030 §3 (float DP, cross-checked) | FAILED (FA_015) |
+| + two wings / one centre colour / all pieces by pair-model weights, in the coldest corner class | factors ≈ 0.90 / ≈ 0.97–1 / ≈ 0.40 at KL 15 nats (need 0.056) | EXP_030 §4–5 (Monte Carlo) | FAILED (FA_015) |
 | Burnside (any cube symmetry), min_qt / layer-0 tails, corners × anchored-face wings (Gemini EXP26B–31) | multiplicity ≤ 48 with \|Fix(O_h)\| = 16; tails give nothing without confinement; best joint quotient ≈ 11.7 F | FA_011, Gemini seminar 2026-12-25 | FAILED (FA_011) |
 
 * The centre-colour direction requested by the owner was investigated in full

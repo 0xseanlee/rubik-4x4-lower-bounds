@@ -33,7 +33,7 @@ colouring `homeColor` replaced by the identity labelling:
 `Metric.BTM` is the library's block-turn metric: a move turns a contiguous block of layers on one axis by 90°, 180° or
 270°, the whole cube excluded, and costs 1. So the theorem says that some reachable supercube position cannot be brought
 to a whole-cube rotation of the solved supercube in 34 block turns or fewer. For the ordinary cube, BTM ≥ 30 is
-Stanwood's bound and the true value is open.
+the best known bound (first announced by Lee, first proved completely in Lean by Stanwood) and the true value is open.
 
 ## How the proof works
 

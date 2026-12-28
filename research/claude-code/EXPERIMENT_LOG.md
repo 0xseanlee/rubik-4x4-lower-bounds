@@ -457,3 +457,9 @@ inflated.
 * Files: `experiments/exp029_ssqtm39_factor_obstruction/`. Unsafe words of cost ≤ 6 by hashing 55.9 million words on 72 labelled points;
   R − J per corner class at odd D ≤ 37.
 * GPT's 5103-class values reproduced; full corner state floor 9.317477. FAILED as a route to 39.
+
+## CLAUDE_EXP_030 — BTM ≥ 31: joint counts of corners, wings and same-coloured centres
+* Files: `experiments/exp030_btm31_joint_counts/`. Corner DP and backward word sampler (`c31.h`), corner × wing DP (`cw`),
+  conditional pair tables (`ctab`, `ctab2`), replica exchange (`pt`, `pt2`).
+* Corner × one wing: minimum 16.8535 words per position at budget 30 (all wings). Two wings ≈ 0.90 and centre colours ≈ 1 inside the
+  coldest corner class; smooth joint weights ≈ 0.40 at KL 15 nats. FAILED as a route to 31 (FA_015).

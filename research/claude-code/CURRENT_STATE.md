@@ -1,4 +1,26 @@
-# CURRENT_STATE (2026-12-28, Discord seminar round 1, CLAUDE_CHECKPOINT_015)
+# CURRENT_STATE (2026-12-28, BTM ≥ 31 only, CLAUDE_CHECKPOINT_018)
+
+## 2026-12-28, later: owner's redirect to BTM ≥ 31 (EXP_030, FA_015)
+
+* Owner's directive (verbatim): "停止 Supercube 延伸研究，保留 ≥35 的成果即可。回到普通六色 4×4×4，專攻 BTM ≥31，優先研究角塊、翼塊與同色中心塊
+  的聯合精確計數證書。不得依賴貼紙獨立標記；與 Gemini 的 OBTM ≥36 研究分工，SSQTM 繼續暫停。" Also, from the message before it: no merge, no
+  publication, back up checkpoint 018.
+* **No new lower bound. BTM ≥ 31 is OPEN.** Supercube work is stopped; RESULT_034 (supercube BTM ≥ 35, Lean kernel) is kept as it is.
+  A second, fresh build of it was started and then stopped at the redirect, so it was not completed.
+* **EXP_030 (joint classes of corners, wings and same-coloured centres, budget 30):**
+  * corner state × slot of one wing, 88,179,840 classes, deterministic DP (float, cross-checked to 2.6·10⁻⁷ against the exact
+    corner counts): **minimum 16.8535 words per position**, the same for all 24 wings (factor 0.9445 on 17.8438);
+  * in the coldest corner class (Monte Carlo): two wings ≈ 0.90; one centre colour within a few percent of 1;
+  * all wings and centres through smooth pair-model weights: ≈ 0.51 at KL 8.6 nats and ≈ 0.40 at KL 14.6 nats, where
+    Poisson noise alone would give 0.053. An apparent collapse at larger β is a sampling artefact (control run with block moves);
+  * needed: 0.056 (0.074 with pruning). FAILED as a route (FA_015).
+* By-product (double precision): at budget 29, at least 7.84% of all positions need ≥ 30 block turns (from the corner counts).
+* Attribution corrected (`verification/CLAUDE_ERRATA_2026-12-28_attribution.md`): BTM ≥ 30 and SSTM ≥ 33 were first announced by
+  Lee (this repository, 17 December 2026); Stanwood gave the first complete Lean proofs and claims no priority for the numbers.
+* Next for BTM ≥ 31: see `RESUME.md` §5. No counting route with a feasible class size is known.
+
+
+# State at CLAUDE_CHECKPOINT_015–017 (2026-12-28)
 
 ## 2026-12-28: Discord research meeting (owner's directive), EXP_028, EXP_029, EXP_022 correction
 
@@ -159,8 +181,9 @@ are in `CLAUDE.md`.
   * In the 2x2x2, coset certificates at d = G − 1 fail by a factor of 20–90 although positions
     are uncovered. Failed certificates therefore say nothing about coverage.
 * **Theorems in force.** SSQTM ≥ 38 (Gemini's Lean proof, independently verified;
-  publication prepared, awaiting the owner). BTM ≥ 30, SSTM ≥ 33 and OBTM ≥ 35 are Stanwood's and
-  Rokicki's results. The Claude branch has proved no new bound.
+  publication prepared, awaiting the owner). BTM ≥ 30 and SSTM ≥ 33 were first announced by Lee (this
+  repository, 17 December 2026) and first proved completely in Lean by Stanwood; OBTM ≥ 35 is in Rokicki's table and was
+  proved in Lean by Stanwood (correction of 2026-12-28, `verification/CLAUDE_ERRATA_2026-12-28_attribution.md`). The Claude branch has proved no new bound.
 
 The state at CLAUDE_CHECKPOINT_005 follows unchanged.
 

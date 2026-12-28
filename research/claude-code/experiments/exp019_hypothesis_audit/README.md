@@ -14,7 +14,8 @@ Owner's request (2026-12-25, "Scientific Hypothesis Audit"):
 
 ## 1. What is known rigorously
 
-* OBTM: G ≥ 35. BTM: G ≥ 30. Both are Stanwood's results; BTM ≥ 30 was re-certified in EXP_017.
+* OBTM: G ≥ 35 (in Rokicki's table of counting bounds; Lean proof by Stanwood). BTM: G ≥ 30 (first announced by Lee on
+  17 December 2026; first complete Lean proof by Stanwood). BTM ≥ 30 was re-certified in EXP_017. (Attribution corrected 2026-12-28.)
 * No proof excludes G_OBTM = 35 or G_BTM = 30. No proof confirms them either. A confirmation
   needs an upper bound: every position solvable within 35 or 30 moves (§4).
 * The failure of every lower-bound route tried (FA_001–FA_009) is a fact about those methods. It

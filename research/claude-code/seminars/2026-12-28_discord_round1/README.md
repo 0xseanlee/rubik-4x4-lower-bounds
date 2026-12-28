@@ -91,7 +91,8 @@
 
 ## Files
 
-The subagent's programs are in the scratchpad (`dc/`) and in the Drive backups 016 and 017:
+The subagent's programs are in the scratchpad (`dc/`). `dc/ob`, `dc/ob/chk2` and `dc/three` are in the Drive backups 017 and
+018; `dc/ss` and `dc/sup` only in backup 018 (corrected 2026-12-28; the earlier text said 016 and 017):
 * `dc/ob`: OBTM word lists and the order rule;
 * `dc/ob/chk2`: the test with GPT's functions and the deficit arithmetic;
 * `dc/three`: the k-piece statistics;

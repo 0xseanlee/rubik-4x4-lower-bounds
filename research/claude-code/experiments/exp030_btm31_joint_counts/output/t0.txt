@@ -1,0 +1,13 @@
+tables 2.4s  ncr: 9 3 3 3 6 12 13 12 0 1 0 1 
+dp 7.8s
+min words 3.594442334197e+40 = 17.84381166 per position (expected 17.84381166), multiplicity 48; mean 59.25537994
+rank 0: 17.8438
+rank 10: 17.8438
+rank 100: 18.9475
+rank 1000: 20.6669
+rank 10000: 23.5091
+rank 100000: 27.0966
+rank 1000000: 35.1460
+best state 310237 HTM distance 11
+20000 samples 0.19s, bad 0, mean #syllables with r=0: 11.648; lengths: 23:3 24:37 25:251 26:998 27:2907 28:5700 29:6604 30:3500
+unconditional: r=0 13.611 of 28.390 syllables

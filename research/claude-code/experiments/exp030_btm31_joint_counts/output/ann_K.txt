@@ -1,0 +1,14 @@
+random: mean logR -0.04843 sd 0.30719 mean R 1.00005
+rep 0 min logR -0.93786 (check -0.93786) R=0.3915
+rep 1 min logR -1.14982 (check -1.14982) R=0.3167
+rep 2 min logR -1.17467 (check -1.17467) R=0.3089
+rep 3 min logR -0.98908 (check -0.98908) R=0.3719
+rep 4 min logR -1.15425 (check -1.15425) R=0.3153
+rep 5 min logR -0.99592 (check -0.99592) R=0.3694
+rep 6 min logR -1.17467 (check -1.17467) R=0.3089
+rep 7 min logR -1.15425 (check -1.15425) R=0.3153
+rep 8 min logR -1.00440 (check -1.00440) R=0.3663
+rep 9 min logR -0.95146 (check -0.95146) R=0.3862
+rep 10 min logR -1.17467 (check -1.17467) R=0.3089
+rep 11 min logR -1.14982 (check -1.14982) R=0.3167
+BEST log -1.17467  R 0.30892
