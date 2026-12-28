@@ -1,0 +1,10 @@
+SSQTM5 14.0s
+BTM7 29.6s
+ATM7 4.4s
+OBTM6 28.9s
+BTM8 55.5s
+SSQTM5    D=54: words/positions r=1.96010; best corner class f=0.47444 -> r*f=0.92995 | length parity: r=3.76399 f=0.47524 -> 1.78881 | corner parity: even 0.97916 odd 0.92995
+BTM7      D=75: words/positions r=3.46601; best corner class f=0.56941 -> r*f=1.97356 | length parity: r=6.88245 f=0.56951 -> 3.91961 | corner parity: even 1.97356 odd 2.01066
+ATM7      D=41: words/positions r=2.14160; best corner class f=0.98400 -> r*f=2.10734 | length parity: r=4.28267 f=0.98400 -> 4.21416 | corner parity: even 2.10930 odd 2.10734
+OBTM6     D=75: words/positions r=1.60440; best corner class f=1.00000 -> r*f=1.60440 | length parity: r=3.12092 f=1.00000 -> 3.12092 | corner parity: even 1.60440 odd 1.60440
+BTM8      D=96: words/positions r=3.42236; best corner class f=0.66857 -> r*f=2.28810 | length parity: r=6.80819 f=0.66863 -> 4.55215 | corner parity: even 2.28810 odd 2.31173

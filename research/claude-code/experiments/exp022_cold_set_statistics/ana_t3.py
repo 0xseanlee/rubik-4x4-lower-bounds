@@ -10,6 +10,7 @@ mw,mu=aw/n,au/n; vw,vu=bw/n-mw**2,bu/n-mu**2; D=mw-th*mu; se=math.sqrt((vw+th**2
 print('kept words %d uniform %d ; g>0 words %d uniform %d'%(kw,ku,pw,pu))
 print('mean_words(g) = %.6e mean_uniform(g) = %.6e ratio = %.5f +- %.5f (needed for diameter <= 35: >= %.7f)'%(mw,mu,mw/mu,mw/mu*math.sqrt(vw/n/mw**2+vu/n/mu**2),th))
 print('D = %.4e se = %.3e z = %.2f'%(D,se,z)); V=se**2*1.05; B=.443/n; t=-D
+# NOTE (2026-12-28): plug-in variance, not a valid bound; the rigorous value is in eb_t3.py / output/eb_t3.txt.
 print('Bernstein bound on the H0 p-value: %.2e'%(math.exp(-t*t/2/(V+B*t/3)) if t>0 else 1))
 # consistency with test 2
 m2w,m2u,D2,se2=2.738064e-06,6.600795e-06,-1.8638e-07,1.642e-08

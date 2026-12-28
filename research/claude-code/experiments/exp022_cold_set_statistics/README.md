@@ -61,7 +61,8 @@ features was trained on separate samples. The weight g = max(0, 0.443 − e^{sco
 | value required by "diameter ≤ 35" | ≥ 0.4430435 |
 | D = E_words[g] − θE_uniform[g] | −1.864·10⁻⁷ ± 0.164·10⁻⁷ |
 | z | **−11.35** |
-| Bernstein bound on the p-value (sample variance raised by 5%) | 5·10⁻²³ |
+| p-value bound, rigorous (empirical Bernstein, Maurer–Pontil; corrected 2026-12-28, see below) | **6.3·10⁻¹¹** paired, 1.2·10⁻⁷ two-sample |
+| ~~Bernstein bound with plug-in variance~~ (invalid, see below) | ~~5·10⁻²³~~ |
 | D per chunk (10⁻⁷) | −1.69, −2.08, −1.98, −1.98, −1.58 |
 
 So the hypothesis "OBTM diameter ≤ 35" is **rejected statistically**. By Theorem 2 of BARRIER_005 the point estimate
@@ -77,10 +78,27 @@ exact or rigorously bounded evaluation of E_words[g], and Lean verification afte
 | samples (words + uniform) | 2·10⁸ + 2·10⁸ | 5·10⁸ + 5·10⁸ |
 | E_words[g] / E_uniform[g] | **0.4185 ± 0.0039** | 0.4148 ± 0.0024 |
 | z against "diameter ≤ 35" | **−6.19** (predicted −7.2) | −11.35 |
-| Bernstein bound on the p-value | 1.6·10⁻⁷ | 5·10⁻²³ |
+| p-value bound, rigorous (Maurer–Pontil, paired) | **7.9·10⁻⁴** | **6.3·10⁻¹¹** |
+| p-value bound, rigorous (Maurer–Pontil, two-sample union) | 1.6·10⁻² | 1.2·10⁻⁷ |
+| ~~Bernstein bound with plug-in variance~~ (invalid) | ~~1.6·10⁻⁷~~ | ~~5·10⁻²³~~ |
 
 The two tests agree within 0.8 standard errors. Pooled: ratio 0.4159, z = −12.9. The replication shares with test 2 only the
 tables that define g. So a coding error in the sampler of test 2 is no longer a plausible explanation.
+
+**Correction (2026-12-28): the Bernstein p-values were invalid.** Gemini pointed out on Discord that `ana_t2.py` put the
+*sample* variance into Bernstein's inequality, which needs the true variance. The values 5·10⁻²³ (test 2) and 1.6·10⁻⁷
+(test 3) are therefore not valid bounds. Raising the sample variance by 5% does not repair this. The rigorous replacement is the empirical Bernstein bound of
+Maurer and Pontil (2009, Theorem 4), which uses the sample variance legitimately at the price of a larger range term. With
+0 ≤ g ≤ 0.443:
+
+* test 2 (`eb.py` on the raw samples, `output/eb_t2.txt`): p ≤ **6.3·10⁻¹¹** for the paired statistic
+  Z = g(w) − θg(u), and p ≤ 1.2·10⁻⁷ with a union bound over the two samples;
+* test 3 (`eb_t3.py` from the sums in `output/t3.log`, `output/eb_t3.txt`): p ≤ **7.9·10⁻⁴** paired and p ≤ 1.6·10⁻²
+  with the union bound.
+
+The paired variance uses only the sums, with the sample covariance bounded below by −m_w m_u n/(n−1) (valid because g ≥ 0). The
+z-scores and the conclusion of the normal approximation are unchanged. The rigorous bounds are much weaker, and for test 3
+only modest. The statement "rejected statistically" stands for test 2 at any conventional level. This remains evidence, not a proof.
 
 **Checks.**
 * The sampler reproduces |L≤35|, the exact mode coefficients, uniform means 0 and variances 1, and the corner twist rule.

@@ -190,6 +190,26 @@ including the exact minimum fiber at 35.
   with known diameters, or puzzles with indistinguishable pieces, to test the effect of centre
   identification.
 
+## OP-9  SSQTM G ≥ 39 (target of the Discord meeting, 2026-12-28) — OPEN; short-factor counting FAILED
+
+| Method | Remaining factor (need < 1) | Evidence | Status |
+|---|---:|---|---|
+| corner classes with length parity (odd words ≤ 37) | 10.310 (coldest of 3,674,160 classes) | EXP_029, `cls` | — |
+| + deletion of every minimal unsafe factor of cost ≤ 6 (both sides of ties), 5103-class projections | ≥ 16.19 | GPT (ASTRA VII 009), reproduced in EXP_029 | FAILED |
+| the same on the full corner state | ≥ 9.3175 in every class | EXP_029 (double precision) | FAILED |
+
+A route to 39 must gain a factor above 9 from centre or wing information, much longer relations or non-counting arguments.
+
+## OP-10  Lower bounds for other puzzles and metrics (owner, 2026-12-28: "其他具有突破潛力的上下界") — candidates found
+
+| Candidate | Status | Missing for publication |
+|---|---|---|
+| 5×5×5 SSQTM (middle layer included) ≥ 55 (RESULT_031) | exact, two programs | literature check (Rokicki's 2011 table), Lean model of the 5×5×5, quotient with margin (the full corner partition has only 7%) |
+| 4×4×4 supercube BTM ≥ 35 (RESULT_032) | exact, three programs; 2,520-class certificate exact (ratio 0.99601) | literature check; Lean: supercube statement, labelled-centre fibre count, a quotient implementation for P50 (the Q5103 and Fano quotients of the formal library do not certify) |
+
+Surveyed without success (EXP_028): the other n ≤ 12 cases with plain ratio < 4, the supercube in SSTM, OBTM, SSQTM, BQTM, OBQTM and ATM,
+and the 5×5×5 without middle-layer turns.
+
 ## Targets and scope (owner's priority updates of 2026-12-25)
 
 * New lower bounds are the primary objective, at about 85% of effort: OBTM ≥ 36, BTM ≥ 31,

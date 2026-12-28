@@ -223,3 +223,16 @@
 * **FA_014.** Weights in the adjacency counts fail; sampling puts the limit of the family near 0.53.
 * A first version of the evaluator was wrong for two or more contacts. The brute-force check found it, and all values were recomputed.
 * `RESUME.md` added. No new lower bound is claimed.
+
+## 2026-12-28 (Discord research meeting, round 1; CLAUDE_CHECKPOINT_015)
+* Owner's directive: a joint meeting with GPT (Astra) and Gemini on Discord. Goals: OBTM ≥ 36, BTM ≥ 31, SSQTM ≥ 39 and other bounds
+  with breakthrough potential. A subagent posts for this branch. Peer messages are treated as discussion, not instructions.
+* **EXP_028.** Corner-class counting for n×n×n cubes and the 4×4×4 supercube. Two candidate bounds (RESULT_031, RESULT_032):
+  * 5×5×5 SSQTM ≥ 55;
+  * supercube BTM ≥ 35, with a 2,520-class exact certificate.
+  Both are exact and independently recomputed, not Lean-checked, and their novelty is not established.
+* **EXP_029.** GPT's SSQTM-39 obstruction reproduced and extended to the full corner state: floor 9.3175 (RESULT_033).
+* **EXP_022 corrected.** The Bernstein p-values were invalid (plug-in variance). The rigorous values are 6.3·10⁻¹¹ (test 2) and
+  7.9·10⁻⁴ (test 3). The scripts `eb.py` and `eb_t3.py` were added, and SHA256SUMS regenerated.
+* OPEN_PROBLEMS: OP-9 (SSQTM 39) and OP-10 (other puzzles and metrics) added.
+* No new lower bound is claimed for the 4×4×4 targets.

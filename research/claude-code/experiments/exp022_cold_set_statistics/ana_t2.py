@@ -18,6 +18,7 @@ D=mw-th*mu; vw=qw-mw**2; vu=qu-mu**2; se=math.sqrt((vw+th**2*vu)/n); z=D/se
 print('theta = N/|L| = %.10f'%th); print('kept rows words %d uniform %d ; g>0: words %d uniform %d'%(kw,ku,pw,pu))
 print('mean_words(g) = %.6e  mean_uniform(g) = %.6e  ratio = %.5f +- %.5f'%(mw,mu,mw/mu,mw/mu*math.sqrt(vw/n/mw**2+vu/n/mu**2)))
 print('D = %.4e  se = %.3e  z = %.2f'%(D,se,z)); print('per-chunk D:',['%.2e'%(a-th*c) for a,c in zip(cw,cu)])
+# NOTE (2026-12-28): this plug-in use of the sample variance is NOT a valid Bernstein bound; see README (Correction) and eb.py.
 # Bernstein: sum of 2n independent centred variables, |.| <= B=0.443/n (words) and th*0.443/n (uniform); P(D-ED <= -t) <= exp(-t^2/2/(V+Bt/3)).
 # H0: ED>=0. The variance used is the sample variance inflated by 5% (its own error is about 0.3%); normal tail is given for comparison.
 V=se**2*1.05; B=.443/n; t=-D; print('Bernstein bound on the H0 p-value: %.2e ; normal tail: %.2e'%(math.exp(-t*t/2/(V+B*t/3)) if t>0 else 1, .5*math.erfc(-z/math.sqrt(2))))

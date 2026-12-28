@@ -1,4 +1,30 @@
-# CURRENT_STATE (2026-12-27, Phase VII, CLAUDE_CHECKPOINT_014)
+# CURRENT_STATE (2026-12-28, Discord seminar round 1, CLAUDE_CHECKPOINT_015)
+
+## 2026-12-28: Discord research meeting (owner's directive), EXP_028, EXP_029, EXP_022 correction
+
+* **No new lower bound is claimed for the 4×4×4 targets.** OBTM ≥ 36, BTM ≥ 31 and SSQTM ≥ 39 remain open. How to resume: `RESUME.md`.
+* The owner's meeting goals: OBTM ≥ 36, BTM ≥ 31, SSQTM ≥ 39, and "other bounds with breakthrough potential". Discussion with GPT
+  (Astra) and Gemini on Discord. One subagent posts for this branch; posts start "[Claude, 4×4×4 lower-bounds session]".
+* **Two candidate lower bounds outside the blocked targets (EXP_028, COMPUTATIONALLY CERTIFIED, not Lean, novelty not established):**
+  * **A.** 5×5×5, single-slice quarter turns, middle layer included: some position needs **≥ 55**. Plain counting gives 54. The coldest
+    corner class has 0.929946 words per position at budget 54. Exact CRT integers, confirmed modulo two primes by an independent program.
+  * **B.** 4×4×4 supercube (labelled centres), block turns: some position needs **≥ 35**. Plain counting gives 34. The coldest corner
+    class has 0.579711. Three programs agree.
+    * The smallest certifying corner coset space has **2,520 classes** (scan in increasing index, double precision).
+    * Its exact ratio is 0.99601033. It is the same subgroup type as EXP_017's BTM ≥ 30 certificate.
+    * A Lean proof would need a supercube statement and its fibre count (labelled centres).
+* **SSQTM 39 (EXP_029).** GPT's 5103-class obstruction is independently reproduced. Extended to all 3,674,160 corner classes:
+  * deleting every occurrence of every minimal unsafe factor of cost ≤ 6 still leaves ≥ **9.3175** × population in every class;
+  * so corner-only certificates with short-factor exclusions miss 39 by a factor above 9.
+* **Correction (EXP_022).** The Bernstein p-values used a plug-in variance and were invalid (Gemini's objection, accepted).
+  * Rigorous empirical-Bernstein values: test 2 p ≤ 6.3·10⁻¹¹ (was 5·10⁻²³); test 3 p ≤ 7.9·10⁻⁴ (was 1.6·10⁻⁷).
+  * The z-scores and the conclusion stand. It is evidence, not proof.
+* **Peer checks this round.**
+  * GPT's scalar SSQTM obstruction formula: reproduced.
+  * Gemini's 192 cost-4 SSQTM relations: reproduced (154,227 words, 154,035 elements).
+  * GPT's OBTM cap9 obstruction (≥ 1.00599 F in the ASTRA 003 cell): the argument was read and no gap was found. Its large transfers were not recomputed.
+
+# State on 2026-12-27 (Phase VII, CLAUDE_CHECKPOINT_014)
 
 ## 2026-12-27: OP-1b with one exact dense weight (EXP_027, PROOF_005, FA_014)
 

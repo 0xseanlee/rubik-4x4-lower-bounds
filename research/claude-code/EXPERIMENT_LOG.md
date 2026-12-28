@@ -445,3 +445,15 @@ inflated.
 * Random-context visible collisions (cross-check of EXP_010): about 5·10⁻⁶ per unit of weight
   (OBTM), which is negligible.
 
+## CLAUDE_EXP_021 – CLAUDE_EXP_027
+* Documented in their folders under `experiments/` and in CURRENT_STATE (not repeated here).
+
+## CLAUDE_EXP_028 — corner classes for n×n×n cubes and the 4×4×4 supercube
+* Files: `experiments/exp028_nxn_corner_class_bounds/`. Exact CRT program, independent modular program, sticker BFS, EXP_017 scan
+  and exact verifier with the supercube population.
+* Candidates: 5×5×5 SSQTM ≥ 55 (coldest class 0.929946 at D = 54); supercube BTM ≥ 35 (0.579711; 2,520-class certificate 0.99601033).
+
+## CLAUDE_EXP_029 — SSQTM 39 with short-factor exclusions
+* Files: `experiments/exp029_ssqtm39_factor_obstruction/`. Unsafe words of cost ≤ 6 by hashing 55.9 million words on 72 labelled points;
+  R − J per corner class at odd D ≤ 37.
+* GPT's 5103-class values reproduced; full corner state floor 9.317477. FAILED as a route to 39.
