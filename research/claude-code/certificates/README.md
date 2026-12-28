@@ -29,6 +29,25 @@ The relation `ev(y) = ev(y')` in the anchored labeled group, together with
   weight, rests on the single C++ enumeration. The automaton check
   `T_d = g_d` (CLAUDE_EXP_006) is consistent with it.
 
+## Scope: the word order ≺ (added 2026-12-28)
+
+"Least" and "minimal reducible" refer to the order ≺ of CLAUDE_PROOF_001, as implemented in `ball.cpp`.
+Reorienting these pairs by **another** order does not, in general, give that order's complete list of minimal
+non-least words.
+
+Here is why. Let y be ≺-least but not least in the other order, because some third word z of the same element is smaller there.
+* y is listed only as the right-hand side of pairs whose left-hand side is minimal reducible for ≺.
+* If every such left-hand side is smaller than y in the other order, y never becomes a forbidden word.
+* The pair (z, y) is not listed when z contains a ≺-reducible proper factor.
+
+A dictionary for another order must therefore be rebuilt from the full enumeration (`ball.cpp`), not from this file.
+Soundness of a pruning argument is unaffected, because every listed relation is valid. What fails is the claim that the
+list holds *all* minimal relations for the other order.
+
+This was raised on Discord on 2026-12-28 for GPT's (Astra's) ASTRA_VII_007 order, which uses pairs from this certificate.
+A single computation by this branch's subagent gives 152,703 minimal higher sides instead of 147,121. It has not yet been
+checked independently.
+
 ## Independent verification
 
 ```sh

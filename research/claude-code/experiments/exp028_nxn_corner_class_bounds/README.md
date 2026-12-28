@@ -51,7 +51,7 @@ The first budget at which words ≥ positions, with r = words/positions there:
 | 7 | 95 (29.53) | 99 (28.15) | 75 (3.466) | 105 (4.59) | 111 (397.6) | 82 (35.21) | 41 (2.142) |
 | 8 | 124 (8.938) | 128 (2.368) | 96 (3.422) | 138 (227.9) | 143 (81.27) | 104 (4.772) | 49 |
 
-The log covers n = 2…12. For n = 4 the six values SSTM … BQTM are Rokicki's published counting bounds. Plain counting gives "≥ value", the
+The log covers n = 2…12. For n = 4 the values agree with those quoted from Rokicki's 2011 table (BTM 29, SSTM 32, OBTM 35, SSQTM 37) and with Hoey's OBQTM 41. Plain counting gives "≥ value", the
 budget at which the words first reach N.
 
 ## 3. Corner classes
@@ -96,7 +96,10 @@ breadth-first search, its own corner encoding, and a push recursion modulo a 31-
   * 6×6×6 OBTM: 1.604, f = 1.000;
   * 7×7×7 BTM: 1.974; 7×7×7 ATM: 2.107;
   * 8×8×8 BTM: 2.288;
-  * the remaining cases with r < 4 for n ≤ 12 were still running at this commit (`logs/corner_classes_survey2.log`, later commit).
+  * the remaining cases with r < 4 for n ≤ 12 (`logs/corner_classes_survey2.log`) all stay above 1:
+    * OBTM 8, 10, 12 (f = 1);
+    * SSTM 9: 2.478; SSQTM 9: 2.975;
+    * BQTM 10: 1.523, the closest; BQTM 11: 3.130; BQTM 12: 2.691.
   OBTM corner factors are close to 1 throughout, as for the 4×4×4 (2.2482 against 2.257).
 * Without middle-layer turns (odd n, centres fixed) the 5×5×5 SSQTM count is 51.7 at its counting budget 59, and 41.9
   with corner classes.
@@ -127,7 +130,15 @@ breadth-first search, its own corner encoding, and a push recursion modulo a 31-
   * The minimality below 2,520 has the same status as in EXP_017. It is double precision and relies on the completeness of
     GAP's subgroup enumeration. The margin of the 2,520 hit is only 0.4%, so a proof must use exact arithmetic.
   * Quotients that the formal library already supports fail. The 5103-class quotient (S₆, as for SSQTM ≥ 38) gives 1.037 at best.
-    The Fano quotient (21,870 classes) was still being scanned at this commit; its result follows in a later commit.
+  * **The Fano quotient of the formal SSTM ≥ 33 proof also certifies B.** It has 21,870 classes, H = GL(3,2) with no
+    twists, and start x = 0152436:0010212 as in EXP_017 and `formalization/sstm33` (`h21870_fano.txt`,
+    `logs/exact_verify_super_fano21870.log`, exact):
+    * minimum class count 26823674900014164399100605000254188194288288581696;
+    * population 168 · 24!²/2 = 32336322413919827262937908180849237845606400000000;
+    * ratio **0.82952151**, with 382 classes below population.
+  * So a Lean proof can reuse `FanoCore` and the packed twist operations of the SSTM ≥ 33 patch. It needs only the BTM block
+    counts, the budget 34, the new target class, and a supercube version of `lower_bound_anchored` without the colour-fibre
+    step (task L1).
   * A Lean proof would also need:
     * a supercube statement, with labelled centres;
     * its fibre count 24!²/2 per corner state, which needs the reachability (parity) theorem for labelled centres and wings;
@@ -141,6 +152,15 @@ breadth-first search, its own corner encoding, and a push recursion modulo a 31-
 * The Speedsolving wiki (God's Number): no supercube or 5×5×5 SSQTM entries.
 * Hoey's Cube-Lovers lower bounds for the 4×4×4: supercube quarter-turn twist metric 48.
 * Not readable: Rokicki's forum table (HTTP 503) and the Speedsolving thread 98502 (HTTP 403).
+* E. Stanwood, *Lower bounds for God's number of the 4×4×4 cube* (December 2026; local clone of
+  `jamf999/rubik-4x4-gods-number-lower-bounds`, `main.tex` l. 181–188 and `refs.bib`).
+  * It cites T. Rokicki, "Lower bounds for n x n x n Rubik's Cubes (through n=20) in six metrics", Domain of the Cube
+    Forum, 18 July 2011, as the source of the plain counting bounds. The six metrics include the single-slice quarter turns
+    ("q-s").
+  * It treats only the 4×4×4. Our plain values for n = 4 agree with the ones it quotes from Rokicki's table: 29, 32, 35, 37.
+  * So Rokicki's 5×5×5 q-s entry is most likely the plain value 54, which candidate A would improve by one. We could not
+    check this, nor whether his odd-n convention counts middle-layer turns.
+  * Neither source mentions the supercube.
 
 ## Reproduce
 
