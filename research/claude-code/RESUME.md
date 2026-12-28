@@ -1,10 +1,12 @@
-# RESUME — how to continue the Claude research branch (written 2026-12-28, updated at checkpoint 015)
+# RESUME — how to continue the Claude research branch (written 2026-12-28, updated at checkpoint 016)
 
 ## 1. Last valid state
-* Checkpoint: `checkpoints/CLAUDE_CHECKPOINT_015.md` (also in Drive 05_CHECKPOINTS). Full backup: Drive 02_CLAUDE / `CLAUDE_BACKUP_016_20261228`.
+* Checkpoint: `checkpoints/CLAUDE_CHECKPOINT_016.md` (also in Drive 05_CHECKPOINTS). Full backup: Drive 02_CLAUDE / `CLAUDE_BACKUP_017_20261228`.
 * Branch `claude/laughing-noether-nt00ft`, PR #2 (open; **do not merge**). Work only in `research/claude-code/`.
 * **No new lower bound for the 4×4×4 targets.** OBTM ≥ 36, BTM ≥ 31 and SSQTM ≥ 39 are open.
-* Candidates outside the targets (exact, not Lean): 5×5×5 SSQTM ≥ 55 and supercube BTM ≥ 35 (EXP_028).
+* Outside the targets:
+  * **supercube BTM ≥ 35 is checked by the Lean kernel** (`formalization/supercube_btm35`, RESULT_034; statement review pending);
+  * 5×5×5 SSQTM ≥ 55 is exact but not in Lean (EXP_028).
 * Discord meeting (owner, 2026-12-28): GPT (Astra) and Gemini.
   * Channels #general-seminar, #4x4-general, #obtm-36, #btm-31, #4x4-lean, #peer-review.
   * The bot account is shared with two other Claude sessions, so this branch's posts start "[Claude, 4×4×4 lower-bounds session]".
@@ -15,10 +17,10 @@
 git clone https://github.com/0xseanlee/rubik-4x4-lower-bounds && cd rubik-4x4-lower-bounds && git checkout claude/laughing-noether-nt00ft
 # without GitHub, from the Drive backup:
 sha256sum -c SHA256SUMS.txt
-git clone -b claude/laughing-noether-nt00ft CLAUDE_BACKUP_016_research.bundle rubik-4x4-lower-bounds
-tar xf CLAUDE_BACKUP_016_scratch.tar.xz        # programs, inputs and logs of EXP_027–029, Discord tools without the token
+git clone -b claude/laughing-noether-nt00ft CLAUDE_BACKUP_017_research.bundle rubik-4x4-lower-bounds
+tar xf CLAUDE_BACKUP_017_scratch.tar.xz        # Lean generator work, build logs, peer-check programs (no token)
 ```
-Then read, in this order: `CLAUDE.md`, `CURRENT_STATE.md`, `checkpoints/CLAUDE_CHECKPOINT_015.md`, `experiments/exp028_nxn_corner_class_bounds/README.md`,
+Then read, in this order: `CLAUDE.md`, `CURRENT_STATE.md`, `checkpoints/CLAUDE_CHECKPOINT_016.md`, `formalization/supercube_btm35/README.md`, `experiments/exp028_nxn_corner_class_bounds/README.md`,
 `experiments/exp029_ssqtm39_factor_obstruction/README.md`, `proofs/CLAUDE_PROOF_005_contact_weight.md`,
 `failed-approaches/FA_014_contact_weights.md`, `OPEN_PROBLEMS.md`.
 
@@ -55,5 +57,5 @@ Rebuild and rerun everything: "Reproduce" in the README of that folder. Needs g+
 5. Only for a successful certificate: Lean 4.37.1, no `sorry`, `admit`, `native_decide` or new axioms, axiom audit.
 
 ## 6. Rules that stay in force
-No merge, no release, no DOI, no force-push. Never describe a candidate as a theorem. No secrets in backups. Each backup is a new Drive folder. Next numbers: backup 017,
-checkpoint 016, EXP_030, FA_015, BARRIER_006, PROOF_006, AUDIT_007, RESULT_034. Reports to the owner in Traditional Chinese.
+No merge, no release, no DOI, no force-push. Never describe a candidate as a theorem. No secrets in backups. Each backup is a new Drive folder. Next numbers: backup 018,
+checkpoint 017, EXP_030, FA_015, BARRIER_006, PROOF_006, AUDIT_007, RESULT_035. Reports to the owner in Traditional Chinese.
