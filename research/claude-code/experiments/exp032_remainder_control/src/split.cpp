@@ -1,5 +1,6 @@
 // Exact-in-double test of split bounds for the >k-piece remainder of E_w[h] on a cluster of m <= 5 labelled pieces (OBTM, all canonical words of cost <= D).
 // Words are cut at the first syllable boundary with cost >= n0; strata = (last axis b, cost n in {n0,n0+1,n0+2}); no straddle term.
+// Column "max over x": sum p_i max_x (part of g_i[h] beyond k pieces)(x); it needs no information about the first half (no collision number).
 // usage (start in p7/): split D n0 k  w:<piece> ... k:<free corner 0..6> ...
 #include <bits/stdc++.h>
 #include <omp.h>
@@ -61,12 +62,12 @@ int main(int c,char**a){ FILE*f=fopen("perms.bin","rb"); if(!fread(pm,sizeof pm,
  vector<V> Fl(9),Fk4(9); for(int i=0;i<9;i++)Fl[i]=proj(kk,F[i]);
  // weights
  struct W{string n;V h;}; vector<W> ws; { V h(N,0); h[q]=Qs; ws.push_back({"point (coldest state)",h}); vector<D> v;for(size_t i=0;i<N;i++)if(adm[i])v.push_back(r35[i]);sort(v.begin(),v.end()); for(D de:{1e-4,1e-3,1e-2,1e-1}){D t=v[(size_t)(de*Qs)];D cn=0;for(size_t i=0;i<N;i++){h[i]=adm[i]&&r35[i]<=t;cn+=h[i];}for(D&x:h)x*=Qs/cn;char b[64];snprintf(b,64,"coldest set, density %.0e",de);ws.push_back({b,h});} for(D be:{8.,16.}){D Z=0;for(size_t i=0;i<N;i++){h[i]=adm[i]?pow(r35[i],-be):0;Z+=h[i];}for(D&x:h)x*=Qs/Z;char b[64];snprintf(b,64,"tilt r^-%g",be);ws.push_back({b,h});} }
- printf("remainder = part of E_w[h] beyond functions of %d pieces; cut at cost >= %d\n",kk,n0); printf("%-32s %9s %9s %11s | %10s %10s %10s %10s | %8s %8s %8s\n","weight","E_w[h]","main","remainder","L1","CS model","CS L2","|h|*norms","|h|_2","|f>|","|g>|");
+ printf("remainder = part of E_w[h] beyond functions of %d pieces; cut at cost >= %d\n",kk,n0); printf("%-32s %9s %9s %11s | %10s %10s %10s %10s | %8s %8s %8s\n","weight","E_w[h]","main","remainder","L1","CS model","CS L2","max over x","|h|_2","|f>|","|g>|");
  for(auto&w:ws){ vector<V> G(9,V(N,0)); recur(w.h,DD-n0,&G,ms,nullptr,0,nullptr); // G[b*3+j]: words with first axis != b and cost <= DD-n0-j
    V one(N,0); vector<D> cg(9); D z0=0; { V sone(N,0); for(size_t i=0;i<N;i++)sone[i]=adm[i]; vector<V> G1(9,V(N,0)); static vector<D> cgs; if(cgs.empty()){recur(sone,DD-n0,&G1,ms,nullptr,0,nullptr);for(int i=0;i<9;i++)cgs.push_back(G1[i][i0]);} cg=cgs; }
    D Ew=0,R=0,B1=0,Bm=0,B2=0,Bop=0,fn=0,gn=0; for(size_t i=0;i<N;i++)z0+=r35[i]*w.h[i]; z0/=Qs; V hl=proj(kk,w.h); D hn=0,hh=0;for(size_t i=0;i<N;i++)if(adm[i]){hn+=pow(w.h[i]-hl[i],2);hh+=w.h[i]*w.h[i];} hn=sqrt(hn/Qs);hh=sqrt(hh/Qs);
-   for(int i=0;i<9;i++){ for(D&x:G[i])x/=cg[i]; D p=cf[i]*cg[i]/L; Ew+=p*dot(F[i],G[i])/Qs; V gl=proj(kk,G[i]); D s=0,s1=0,a2=0,b2=0,am=0,bm=0;
-     #pragma omp parallel for reduction(+:s,s1,a2,b2,am,bm)
-     for(size_t j=0;j<N;j++)if(adm[j]){D x=F[i][j]-Fl[i][j],y=G[i][j]-gl[j];s+=x*y;s1+=fabs(x*y);a2+=x*x;b2+=y*y;am+=x*x/F[i][j];bm+=y*y*F[i][j];}
-     R+=p*s/Qs;B1+=p*s1/Qs;B2+=p*sqrt(a2*b2)/Qs;Bm+=p*sqrt(am*bm)/Qs;fn+=p*a2/Qs;gn+=p*b2/Qs; }
-   printf("%-32s %9.6f %9.6f %+.4e | %10.3e %10.3e %10.3e %10s | %8.3g %8.3g %8.3g  (split sum - direct: %.1e, |h>|=%.3g)\n",w.n.c_str(),z0,Ew-R,R,B1,Bm,B2,"",hh,sqrt(fn),sqrt(gn),Ew-z0,hn); fflush(stdout); } }
+   for(int i=0;i<9;i++){ for(D&x:G[i])x/=cg[i]; D p=cf[i]*cg[i]/L; Ew+=p*dot(F[i],G[i])/Qs; V gl=proj(kk,G[i]); D s=0,s1=0,a2=0,b2=0,am=0,bm=0,mx=-1e300;
+     #pragma omp parallel for reduction(+:s,s1,a2,b2,am,bm) reduction(max:mx)
+     for(size_t j=0;j<N;j++)if(adm[j]){D x=F[i][j]-Fl[i][j],y=G[i][j]-gl[j];s+=x*y;s1+=fabs(x*y);a2+=x*x;b2+=y*y;am+=x*x/F[i][j];bm+=y*y*F[i][j];mx=max(mx,y);}
+     R+=p*s/Qs;B1+=p*s1/Qs;B2+=p*sqrt(a2*b2)/Qs;Bm+=p*sqrt(am*bm)/Qs;Bop+=p*mx;fn+=p*a2/Qs;gn+=p*b2/Qs; }
+   printf("%-32s %9.6f %9.6f %+.4e | %10.3e %10.3e %10.3e %10.3e | %8.3g %8.3g %8.3g  (split sum - direct: %.1e, |h>|=%.3g)\n",w.n.c_str(),z0,Ew-R,R,B1,Bm,B2,Bop,hh,sqrt(fn),sqrt(gn),Ew-z0,hn); fflush(stdout); } }

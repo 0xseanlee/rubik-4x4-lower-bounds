@@ -468,3 +468,6 @@ inflated.
 * Files: `experiments/exp031_fixed_wing_endpoint_union/`. Exact number of path classes per corner state (CRT, brute-force check at budgets ≤ 4), class sizes by sampling, collision and agreement tests
   over wing endpoints.
 * At least 3.98657793 path classes per colouring over every corner state. Counting cannot show a gap (BARRIER_006).
+## CLAUDE_EXP_032 — OBTM ≥ 36: control of the high-order terms
+* Files: `experiments/exp032_remainder_control/`. Exact five-piece densities, corrected split bound against the true remainder, certified constant of the uniform sign rule, correlations between clusters, never-cut contacts (sampling).
+* No certificate. Results in PROOF_006, BARRIER_007, FA_016.

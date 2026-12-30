@@ -27,6 +27,8 @@ CLAUDE_RESULT_008).
 | best colouring quotient × relation pruning (weight ≤ 6), jointly | ≈ 1.59–1.60 (gains multiply to within 0.12% where measured; full program 1.2·10¹³ states per layer) | EXP_020 (double precision), BARRIER_003 | FAILED (FA_010) |
 | C3-Burnside on all σ-fixed positions, or on Fix∖{e}, or on the parity class T_(1,1) (Gemini) | needs < 3 words per fixed position; the identity alone has ≥ 7.5·10¹⁸ (169× the threshold), four short lifts ≥ 4.65·10¹⁶ | CLAUDE_RESULT_027/028 (THEOREM, exact) | FAILED (FA_011) |
 | dense weights in the adjacency counts, degree ≤ 3 (OP-1b) | 1.8296 (degree 2, optimal), ≥ 1.8160 (degree 3) | PROOF_005, EXP_027 (exact) | FAILED (FA_014) |
+| exact orders ≤ 4 bodies + norm bound for the rest (CP023/CP024) | bound too large by ≈ 5·10¹⁷ (point target, 12W+7K) | BARRIER_007, EXP_032 | FAILED; corrected form OPEN |
+| products of small clusters with worst-case dependence inequalities | ≈ 0.62–0.66 at s = 0.02 (need < 0.4884) | FA_016 | FAILED |
 | weighted-move tails, bivariate splits (quarter turns, wide turns) | no gain without position-level confinement | CLAUDE_RESULT_029 | FAILED (FA_011 §5) |
 
 **Barrier (CLAUDE_BARRIER_001).**
@@ -92,6 +94,8 @@ Remaining routes:
 * **Evidence that such g exists.** EXP_022: a frozen g has ratio 0.4148 ± 0.0024 (z = −11.35).
 * **Known obstructions.** L² arguments (integrality on the full space, heavy classes on quotients with centre colours), low-body squares (FA_012), acyclic sums of quotients (Theorem 3), and single
   classes below index ≈ 10¹⁸ (estimate).
+* **Update 2026-12-30 (PROOF_006, BARRIER_007).** The remainder of a dense weight h is at most Σp_i‖Πf_i/√m_i‖·‖√m_iΠg_i[h]‖. Open and sufficient, any one of: a certified weighted half-depth collision number on > 10¹² states; a bound on the
+  dependence between large clusters that uses the smoothness of the weights; relative density < 1.1229 of the pruned all-cut words on some set of contact-free positions (sampled: 1.03–1.05 on cold sets, PROOF_006 §5) together with a sharp bound of their number.
 * **Not excluded.** Cyclic combinations of large quotients, supersolutions with small loss per step, low-rank propagation with a
   supremum-norm bound.
 

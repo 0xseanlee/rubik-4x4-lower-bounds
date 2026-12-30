@@ -1,4 +1,16 @@
-# CURRENT_STATE (2026-12-28, BTM ≥ 31 only, CLAUDE_CHECKPOINT_019)
+# CURRENT_STATE (2026-12-30, OBTM ≥ 36, CLAUDE_CHECKPOINT_020)
+
+## 2026-12-29/30: rigorous control of the high orders (owner's directive, PROOF_006, BARRIER_007, FA_016, EXP_032)
+
+* Owner's directive (verbatim): "【專案：4×4×4 普通六色｜身分：Claude｜OBTM≥36｜CP019→CP023】先讀取最新 GEMINI_CHECKPOINT_023。你提出的翼角商空間已獲獨立驗證，請勿重跑。直接攻克乘法累積量及高階餘項的嚴格上界，
+  修正 CP024 譜界漏洞，並與 Gemini 在 Discord 交流結果。" The verified quotients (3W, 3W+1K, 4W+1K) were not rerun.
+* **No new bound. OBTM ≥ 36 is OPEN.**
+* **CP024 repaired (BARRIER_007).** The bound for a point target needs the factor |Q|, so it needs a rate ≤ 0.2173 per unit of cost where the exact five-body rate is 0.695. The corrected inequality uses a dense weight and a positive
+  model of the half-depth law; it needs rates 0.55–0.68 and one certified closed-word count (OPEN). Tested exactly on 4–5 pieces.
+* **Uniform sign rule (PROOF_006, Theorem 1).** T₃₅ ≥ −2.4·10⁻¹⁵ in every unitary representation, all body orders at once. New; not reviewed, not in Lean. No gain in the small certificates tried so far.
+* **Cumulants (PROOF_006, Theorems 2–4).** Exact decoupling identity, averaged bound for all cluster-crossing cumulants, and the maximal correlation ρ as the right constant between two clusters (exact values 0.016–0.022).
+* **FAILED (FA_016).** Inequalities that hold for all weights (correlation, Hölder) lose more than five-piece clusters gain.
+* Session B (same account, records with suffix B) works on the same target; its audit of CP024 came first and is credited.
 
 ## 2026-12-28, after ASTRA Checkpoint 010: the union at one wing endpoint (EXP_031, BARRIER_006)
 

@@ -20,7 +20,7 @@ With ‖T₃₅|_V‖ = ρ³⁵ the requirement |R| ≤ 0.03 reads
 | 24W | 6.20·10²³ | 0.1891 |
 | 24W+7K | 2.28·10³⁰ | 0.1228 |
 
-The exact five-body norms have rates 0.6950 and 0.6795. Even an ideal walk has 1/√λ₀ = 0.2196. So the plan fails by about 18 orders of magnitude in the bound. That says nothing about the size of R(q) itself.
+The exact five-body norms have rates 0.6950 and 0.6795. Even an ideal walk has 1/√λ₀ = 0.2196. For 12W+7K the bound is |Q|·2.94·10⁻⁶ = 1.4·10¹⁶, too large by a factor of about 5·10¹⁷. That says nothing about the size of R(q) itself.
 
 ## 2. The corrected inequality
 
@@ -36,7 +36,7 @@ and for arbitrary positive functions m_i (weights):  |E_w[Πh]| ≤ Σ_i p_i ‖
 *Proof.* The factorisation is unique and the two parts are independent within a stratum, so E_w[Πh] = Σp_i⟨f_i,Πg_i[h]⟩ = Σp_i⟨Πf_i,Πg_i[h]⟩. Cauchy–Schwarz, with or without the weight. ∎
 
 What changes against CP024: there is no straddle term, and the target costs ‖h‖₂, not √|Q|. A target with density δ in Q has ‖h‖₂ = δ^{−1/2}; the weights that are cold enough in sampling have ‖h‖₂ ≈ 30–250.
-The noise floor ‖h‖₂·√(|Q|/(N₁₇N₁₈)) is then < 10⁻⁶ even for all 24 wings and 7 corners. A point target cannot profit (‖h‖₂ = √|Q|).
+The noise floor ‖h‖₂·√(|Q|/(N₁₇N₁₈)) (heuristic: random endpoints) is then only 3·10⁻⁷ to 3·10⁻⁶ even for all 24 wings and 7 corners. A point target cannot profit (‖h‖₂ = √|Q|).
 
 **Rates now needed** for a remainder ≤ 0.03 (arithmetic from Theorem 1; ‖Πf₁₇‖ is an assumption, it is the uncertified half-depth collision number):
 
@@ -68,6 +68,8 @@ L¹ = Σp_iE_u|Πf_i·Πg_i|; "model" = weighted bound with m_i = f_i; "plain" =
 
 * Dense weights beat the point target: the plain bound falls by a factor 3.6–4.7 at density 10⁻³ (k = 2, 3), while the remainder itself falls by less than 1.6.
 * The positive weight m removes the hot peak: a further factor 2.5–3.3 at density 10⁻³. The model bound is then 2.7 times the true remainder.
+* *Variant without a collision number (FAILED).* Since f_i is a probability density, E_w[Πh] ≤ Σp_i max_x Πg_i[h](x). For w0,w6,w7,k1 and the coldest 10⁻³ this gives 2.65 (k = 2) and 0.76 (k = 3), against 0.0457 and 0.0016 for the plain L² bound:
+  the maximum over the starting positions brings the hot peak back.
 * This is five pieces. For 19 pieces neither ‖Πf_i/√m_i‖ nor ‖√m_iΠg_i‖ is known; the exact computation is as large as the original problem.
 
 ## 4. The high orders are not uniformly small

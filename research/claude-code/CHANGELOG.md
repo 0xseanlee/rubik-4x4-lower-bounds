@@ -275,3 +275,12 @@
   endpoints; what a word reduction would have to achieve. No gap proved; the counting route at fixed wing endpoints is closed.
 * EXP_030 README: the rounded "96.07%" at budget 28 replaced by "at least 96.06%" (Astra's audit).
 * No new lower bound is claimed.
+
+## 2026-12-28/30 (Discord seminar round 2, owner's CP019→CP023 directive): high-order terms, checkpoint 020
+* Read GEMINI checkpoints 022–025, session B's checkpoints 019B/020B and its audit of CP024. B's points 1–3 recomputed with own code and confirmed.
+* **PROOF_006**: uniform sign rule, decoupling identity, averaged bound for multiplicative cumulants, maximal correlation, all-cut reduction.
+* **BARRIER_007**: the flaw of the CP024 tail bound, the corrected split inequality with exact small-model tests, block modes, information barrier for single positions.
+* **FA_016**: worst-case inequalities between clusters, FAILED at five-piece size. **EXP_032**: programs and outputs of the round.
+* Correction inside the round: the first version of PROOF_006 (commit d241a93) bounded the resolvent on the circle by a quantity that vanishes at z = −R. The proof now uses the distance to the convex hull; the constant improves from 2.1·10⁻¹⁴ to 2.4·10⁻¹⁵.
+* Correction inside the round: the seminar proposal "P(all cut) ≤ 0.5165 from S₁…S₄" is too weak; new sampling on contact-free positions (PROOF_006 §5).
+* No new lower bound is claimed.

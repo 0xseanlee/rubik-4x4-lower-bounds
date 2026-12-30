@@ -1,6 +1,6 @@
 # Smallest eigenvalue of T_D on small labelled spaces for small D, against the uniform bound -eps_D (sign_cert.py), plus the one-dimensional representation in which every cut turn acts as -1.
 src=open('signrule.py').read().split("for name,ty in")[0]; exec(src)
-eps={5:1.379,8:6.473e-2,10:8.06e-3,12:None,17:4.494e-6}
+eps={3:1.079,5:0.1452,8:6.320e-3,10:7.745e-4,17:4.651e-7}
 def coeff(D): # (1-z)^2/(3-2(1-z)^3), coefficient of z^D: partial sums of the alternating representation
     num=[1,-2,1]; den=[1,6,-6,2]; a=[]
     for n in range(D+1): a.append((num[n] if n<3 else 0)-sum(den[k]*a[n-k] for k in (1,2,3) if k<=n))

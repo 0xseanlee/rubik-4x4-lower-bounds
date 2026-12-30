@@ -1,10 +1,11 @@
 Step 1: F_j > 0 on the closed half disc |z| <= 7/50, tau = 39/500 + 27/50 x : PASS with 1051 exact rational boxes
-min over the circle of (functional - 2/3): 0.00023
-D= 3  |L| = 1.234000e+04  C_D = 428.049  eps_D = 1.264e+01
-D= 5  |L| = 5.303422e+06  C_D = 393.441  eps_D = 1.379e+00
-D= 8  |L| = 4.724829e+10  C_D = 451.349  eps_D = 6.473e-02
-D=10  |L| = 2.030514e+13  C_D = 473.395  eps_D = 8.060e-03
-D=17  |L| = 3.340995e+22  C_D = 457.843  eps_D = 4.494e-06
-D=18  |L| = 6.926054e+23  C_D = 449.443  eps_D = 1.520e-06
-D=35  |L| = 1.670535e+46  C_D = 446.179  eps_D = 2.052e-14
-D=36  |L| = 3.463104e+47  C_D = 455.620  eps_D = 7.220e-15
+Step 2: distance from 2/3 to the hull on the circle, phi >= 0.02: minimum 0.00060, at phi = pi: 0.00830; largest relative cell error 1.06e-03
+        margin of the functional for phi <= 0.02: 0.02258
+D= 3  |L| = 1.234000e+04  C_D <= 36.536  eps_D <= 1.079e+00
+D= 5  |L| = 5.303422e+06  C_D <= 41.416  eps_D <= 1.452e-01
+D= 8  |L| = 4.724829e+10  C_D <= 44.069  eps_D <= 6.320e-03
+D=10  |L| = 2.030514e+13  C_D <= 45.486  eps_D <= 7.745e-04
+D=17  |L| = 3.340995e+22  C_D <= 47.377  eps_D <= 4.651e-07
+D=18  |L| = 6.926054e+23  C_D <= 48.359  eps_D <= 1.636e-07
+D=35  |L| = 1.670535e+46  C_D <= 51.932  eps_D <= 2.388e-15
+D=36  |L| = 3.463104e+47  C_D <= 52.381  eps_D <= 8.300e-16

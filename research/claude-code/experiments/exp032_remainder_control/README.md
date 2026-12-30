@@ -8,7 +8,7 @@ holds them (`p7/` in the scratch archive of the Drive backup). Large binaries ar
 
 | program | what it does | result | label |
 |---|---|---|---|
-| `sign_cert.py` | exact rational box check and constant for the uniform sign rule | T₃₅ ≥ −2.1·10⁻¹⁴ in every unitary representation | THEOREM (computer-assisted) |
+| `sign_cert.py` | exact rational box check and constant for the uniform sign rule | T₃₅ ≥ −2.4·10⁻¹⁵ in every unitary representation | THEOREM (computer-assisted) |
 | `sign_smallD.py`, `signrule.py` | smallest eigenvalues on small spaces | all above −ε_D; ≈ −10⁻¹⁶ (rounding) at D = 35 | COMPUTATIONALLY CERTIFIED (double precision) |
 | `sign_lp.py`, `toy_sign.py` | value of the sign rule in certificates | no gain on six two-piece clusters; toy gas 0.4577 → 0.4370 at order 4 | EXPERIMENTAL EVIDENCE |
 | `ident.py` | decoupling identity, three one-piece clusters | identity error 1.8·10⁻¹⁵ | COMPUTATIONALLY CERTIFIED (double precision) |
@@ -27,6 +27,7 @@ holds them (`p7/` in the scratch archive of the Drive backup). Large binaries ar
 |---|---|---|---|
 | `prL.cpp` | 10⁷ random words: pruned share, all-cut share, by the length statistic L | pruned 0.90707; all 108 contacts cut 0.43061; all-cut share of the pruned words 0.43499 (`results/prL_10M.txt`) | EXPERIMENTAL EVIDENCE |
 | `nevercut2.cpp` | distribution of the number of never-cut contacts | P(0) = 0.43069 ± 0.00015; then 0.3052, 0.1522, 0.0643, 0.0265 (`results/nc20.txt`) | EXPERIMENTAL EVIDENCE |
+| `cfmitm.cpp`, `cfm.py` | density of the words on contact-free positions, meet in the middle | 1.214 ± 0.019 on all of them, 1.046 ± 0.032 for L ≤ −1.1 (`results/cfm.txt`); needed < 1.1229 | EXPERIMENTAL EVIDENCE |
 | `lp0.py`, `lp1.py` | linear-programming bounds for P(0) from S₁…S₅ | degree 2–5: 0.5925, 0.5874, 0.5165, 0.5083 | arithmetic on sampled S_i |
 | `alive.cpp` | exact DP over the set of contacts still uncut (36 contacts) | distinct sets modulo symmetry at cost 1…8: 2, 10, 87, 1147, 17756, 267598, 3548395, 30146507: infeasible | FAILED (size) |
 | `axis3.cpp`, `ac.cpp`, `bf5.cpp`, `nevercut.cpp` | earlier variants and brute-force checks | `results/axis3.txt` | — |
