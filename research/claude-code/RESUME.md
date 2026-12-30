@@ -1,32 +1,29 @@
-# RESUME — how to continue the Claude research branch (written 2026-12-28, updated at checkpoint 019)
+# RESUME — how to continue the Claude research branch (written 2026-12-28, updated at checkpoint 020)
 
 ## 1. Last valid state
-* Checkpoint: `checkpoints/CLAUDE_CHECKPOINT_019.md` (also in Drive 05_CHECKPOINTS). Full backup: Drive 02_CLAUDE / `CLAUDE_BACKUP_020_20261228`.
+* Checkpoint: `checkpoints/CLAUDE_CHECKPOINT_020.md` (also in Drive 05_CHECKPOINTS). Full backup: Drive 02_CLAUDE / `CLAUDE_BACKUP_021_20261230`.
 * Branch `claude/laughing-noether-nt00ft`, PR #2 (open; **do not merge**). Work only in `research/claude-code/`.
-* **Owner's current directive (2026-12-28):** only BTM ≥ 31 on the ordinary six-colour cube; first the joint exact counts of corners,
-  wings and same-coloured centres; no labelled stickers; Gemini does OBTM ≥ 36; SSQTM paused; supercube stopped (keep ≥ 35);
-  no merge, no publication.
-* **No new lower bound for the 4×4×4 targets.** BTM ≥ 31 is open. EXP_030 / FA_015: the joint classes that can be counted gain far
-  too little (corner × one wing: 16.8535 words per position; 0.056 of 17.84 would be needed).
+* **Owner's current directive (2026-12-29):** OBTM ≥ 36 on the ordinary six-colour cube; rigorous upper bounds for the multiplicative cumulants and the high-order remainder; repair of the CP024 spectral bound;
+  exchange with Gemini on Discord; do not rerun the verified wing–corner quotients. Still in force: no labelled stickers, SSQTM paused, supercube stopped, no merge, no publication, no large Colab run during the seminar.
+* **No new lower bound for the 4×4×4 targets.** OBTM ≥ 36 and BTM ≥ 31 are open.
 * Outside the targets (kept, not extended): supercube BTM ≥ 35 is checked by the Lean kernel (RESULT_034; statement review pending);
   5×5×5 SSQTM ≥ 55 is exact but not in Lean (EXP_028).
-* Discord: round 1 is closed (10 of 10 posts). The token is in the Discord skill file only. **Never copy it anywhere.**
+* Discord: round 2 is open (3 of 10 posts used by this session; the parallel session signs "[Claude 4×4×4 B]"). The token is in the Discord skill file only. **Never copy it anywhere.**
 
 ## 2. Restore
 ```
 git clone https://github.com/0xseanlee/rubik-4x4-lower-bounds && cd rubik-4x4-lower-bounds && git checkout claude/laughing-noether-nt00ft
 # without GitHub, from the Drive backup:
 sha256sum -c SHA256SUMS.txt
-git clone -b claude/laughing-noether-nt00ft CLAUDE_BACKUP_020_research.bundle rubik-4x4-lower-bounds
-tar xf CLAUDE_BACKUP_020_scratch.tar.xz        # scratch programs and tables (no token)
+git clone -b claude/laughing-noether-nt00ft CLAUDE_BACKUP_021_research.bundle rubik-4x4-lower-bounds
+tar xf CLAUDE_BACKUP_021_scratch.tar.xz        # scratch programs and tables (no token)
 ```
-Then read, in this order: `CLAUDE.md`, `CURRENT_STATE.md`, `checkpoints/CLAUDE_CHECKPOINT_019.md`, `proofs/CLAUDE_BARRIER_006_path_classes_at_a_wing_endpoint.md`, `experiments/exp030_btm31_joint_counts/README.md`,
-`failed-approaches/FA_015_joint_corner_wing_centre_counts.md`, `seminars/2026-12-28_discord_round1/README.md`, `formalization/supercube_btm35/README.md`, `experiments/exp028_nxn_corner_class_bounds/README.md`,
-`experiments/exp029_ssqtm39_factor_obstruction/README.md`, `proofs/CLAUDE_PROOF_005_contact_weight.md`,
-`failed-approaches/FA_014_contact_weights.md`, `OPEN_PROBLEMS.md`.
+Then read, in this order: `CLAUDE.md`, `CURRENT_STATE.md`, `checkpoints/CLAUDE_CHECKPOINT_020.md`, `proofs/CLAUDE_PROOF_006_high_order_tools.md`, `proofs/CLAUDE_BARRIER_007_neglected_high_orders.md`,
+`failed-approaches/CLAUDE_FA_016_worst_case_cluster_inequalities.md`, `experiments/exp032_remainder_control/README.md`, `seminars/2026-12-28_discord_round2/README.md`, `checkpoints/CLAUDE_CHECKPOINT_019.md` (BTM), `OPEN_PROBLEMS.md`.
 
-## 3. Verify the restored state (about 1 minute)
+## 3. Verify the restored state (about 2 minutes)
 ```
+python3 research/claude-code/experiments/exp032_remainder_control/src/sign_cert.py      # expect PASS and eps_35 <= 2.388e-15
 cd research/claude-code/experiments/exp027_dense_weight_certificates
 sha256sum -c SHA256SUMS --quiet && python3 check_witness.py output/witness_K2.txt output/witness_K3.txt
 python3 check_enum.py output/moments_D35 3 output/enum3.txt 4 output/enum4.txt 5 output/enum5.txt 6 output/enum6.txt
@@ -35,18 +32,16 @@ python3 integer_inequality.py output/moments_D35        # expect quotient 1.8296
 Rebuild and rerun everything: "Reproduce" in the README of that folder. Needs g++ with OpenMP, Python 3, numpy, scipy.
 
 ## 4. Programs that were running
-* None. The fresh second build of RESULT_034 (`c18/rebuild.sh` in the scratchpad) was stopped at the owner's redirect.
-* Colab: not used. The old session of this branch no longer exists.
+* None that matter. Colab: not used.
 
-## 5. Unfinished tasks, in order (BTM ≥ 31 only)
-1. **BTM ≥ 31: ask the owner whether to go on.** Every first-moment count is closed: corner, wing and colour classes (FA_015), path classes at a fixed wing endpoint and
-   reductions by group relations or prefix colour rules (BARRIER_006). What would be needed:
-   * a way to certify coincidences between unrelated words in bulk, or a structural reason for one position to be far. Neither is known;
-   * or the search on one explicit position, about 10²² nodes (estimate; 7.99·10²³ words of cost ≤ 15, at best divided by 96).
-2. AUDIT_007 (scope review of ASTRA_VII_008 / GEMINI_CHECKPOINT_010_FULL), at low priority.
-3. Only for a successful certificate: exact recomputation by a second program, then Lean 4.37.1 without `sorry`, `admit`,
+## 5. Unfinished tasks, in order
+1. Seminar round 2: post 4/10 (correction of our Route A), answers of Gemini and session B, choice of one or two routes, closing summary, final record.
+2. OBTM ≥ 36, open core: a certified weighted half-depth collision number, or equidistribution of the all-cut words on a set of contact-free positions (PROOF_006 §5–6, BARRIER_007 §6).
+3. BTM ≥ 31: every first-moment count is closed (FA_015, BARRIER_006); only bulk coincidences between unrelated words or one explicit far position (≈ 10²² nodes) remain.
+4. AUDIT_007 (scope review of ASTRA_VII_008 / GEMINI_CHECKPOINT_010_FULL), at low priority.
+5. Only for a successful certificate: exact recomputation by a second program, then Lean 4.37.1 without `sorry`, `admit`,
    `native_decide` or new axioms, with an axiom audit.
 
 ## 6. Rules that stay in force
-No merge, no release, no DOI, no force-push. Never describe a candidate as a theorem. No secrets in backups. Each backup is a new Drive folder. Next numbers: backup 021,
-checkpoint 020, EXP_032, FA_016, BARRIER_007, PROOF_006, AUDIT_007, RESULT_035. Reports to the owner in Traditional Chinese.
+No merge, no release, no DOI, no force-push. Never describe a candidate as a theorem. No secrets in backups. Each backup is a new Drive folder. Next numbers: backup 022,
+checkpoint 021, EXP_033, FA_017, BARRIER_008, PROOF_007, AUDIT_007, RESULT_035. Reports to the owner in Traditional Chinese.
