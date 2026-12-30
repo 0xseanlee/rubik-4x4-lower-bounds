@@ -1,0 +1,9 @@
+W=1.670534685658e+46  min 0.85383927 max 662.9108  (5s)
+minimum over joint patterns of the product of the three exact densities: 0.62795 ; cube of the single minimum 0.62248 (10s)
+threshold 0.99: one family mass 0.6415 ratio 0.9370 | two ratio 0.9026 (product 0.8781) | three mass 3.12e-01 ratio 0.8768 +- 0.0004 (product 0.8228)
+threshold 0.96: one family mass 0.4698 ratio 0.9233 | two ratio 0.8819 (product 0.8524) | three mass 1.48e-01 ratio 0.8556 +- 0.0005 (product 0.7870)
+threshold 0.94: one family mass 0.3307 ratio 0.9121 | two ratio 0.8646 (product 0.8320) | three mass 7.37e-02 ratio 0.8407 +- 0.0007 (product 0.7588)
+threshold 0.92: one family mass 0.2015 ratio 0.9007 | two ratio 0.8480 (product 0.8113) | three mass 2.63e-02 ratio 0.8253 +- 0.0012 (product 0.7307)
+threshold 0.90: one family mass 0.0848 ratio 0.8880 | two ratio 0.8328 (product 0.7886) | three mass 3.80e-03 ratio 0.8075 +- 0.0031 (product 0.7003)
+threshold 0.88: one family mass 0.0166 ratio 0.8727 | two ratio 0.8222 (product 0.7616) | three mass 1.23e-04 ratio 0.8192 +- 0.0174 (product 0.6646)
+22s
