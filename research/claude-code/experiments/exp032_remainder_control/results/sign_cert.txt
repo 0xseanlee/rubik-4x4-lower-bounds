@@ -1,0 +1,10 @@
+Step 1: F_j > 0 on the closed half disc |z| <= 7/50, tau = 39/500 + 27/50 x : PASS with 1051 exact rational boxes
+min over the circle of (functional - 2/3): 0.00023
+D= 3  |L| = 1.234000e+04  C_D = 428.049  eps_D = 1.264e+01
+D= 5  |L| = 5.303422e+06  C_D = 393.441  eps_D = 1.379e+00
+D= 8  |L| = 4.724829e+10  C_D = 451.349  eps_D = 6.473e-02
+D=10  |L| = 2.030514e+13  C_D = 473.395  eps_D = 8.060e-03
+D=17  |L| = 3.340995e+22  C_D = 457.843  eps_D = 4.494e-06
+D=18  |L| = 6.926054e+23  C_D = 449.443  eps_D = 1.520e-06
+D=35  |L| = 1.670535e+46  C_D = 446.179  eps_D = 2.052e-14
+D=36  |L| = 3.463104e+47  C_D = 455.620  eps_D = 7.220e-15

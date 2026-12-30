@@ -1,0 +1,4 @@
+D=35 words 1.670534685658e+46 placements 5355504 reached 6120576  min 0.713703 max 4.1853
+coldest target: 2 0 6 8 2
+Moebius terms by number of pieces:  [0] +1.00000 (sum 1.00000, largest 1.0000) [1] -0.24629 (sum 0.75371, largest 0.1253) [2] -0.05679 (sum 0.69692, largest 0.0213) [3] +0.01623 (sum 0.71316, largest 0.0094) [4] +0.00076 (sum 0.71392, largest 0.0011) [5] -0.00021 (sum 0.71370, largest 0.0002)
+pair-model value at this target 0.70735
