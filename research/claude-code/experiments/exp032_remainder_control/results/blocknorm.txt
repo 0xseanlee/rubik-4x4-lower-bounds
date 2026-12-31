@@ -1,0 +1,15 @@
+N = 7.401197e+45  |L35| = 1.6705346857e+46  orbit = 4.3252e+19  u(orbit) = 5.844e-27
+share of words with outer cuts only: 2.16451e-07 (rate 0.6450)
+  D=17: 5.9782e-04
+  D=18: 3.8494e-04
+  D=34: 3.3615e-07
+k = 0: dim V_<=k <= 1.000e+00 ; norm of T_35 on V_>0 is at least 2.1645e-07
+k = 1: dim V_<=k <= 1.266e+03 ; norm of T_35 on V_>1 is at least 2.1645e-07
+k = 2: dim V_<=k <= 7.868e+05 ; norm of T_35 on V_>2 is at least 2.1645e-07
+k = 3: dim V_<=k <= 3.200e+08 ; norm of T_35 on V_>3 is at least 2.1645e-07
+k = 4: dim V_<=k <= 9.576e+10 ; norm of T_35 on V_>4 is at least 2.1645e-07
+k = 5: dim V_<=k <= 2.249e+13 ; norm of T_35 on V_>5 is at least 2.1645e-07
+k = 6: dim V_<=k <= 4.314e+15 ; norm of T_35 on V_>6 is at least 2.1643e-07
+k = 7: dim V_<=k <= 6.952e+17 ; norm of T_35 on V_>7 is at least 2.1239e-07
+k = 8: dim V_<=k <= 9.604e+19 ; norm of T_35 on V_>8 is at least -3.4482e-07
+k = 9: dim V_<=k <= 1.155e+22 ; norm of T_35 on V_>9 is at least -6.7272e-05

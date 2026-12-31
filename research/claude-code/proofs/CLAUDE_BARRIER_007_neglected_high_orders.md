@@ -68,14 +68,17 @@ L¹ = Σp_iE_u|Πf_i·Πg_i|; "model" = weighted bound with m_i = f_i; "plain" =
 
 * Dense weights beat the point target: the plain bound falls by a factor 3.6–4.7 at density 10⁻³ (k = 2, 3), while the remainder itself falls by less than 1.6.
 * The positive weight m removes the hot peak: a further factor 2.5–3.3 at density 10⁻³. The model bound is then 2.7 times the true remainder.
-* *Variant without a collision number (FAILED).* Since f_i is a probability density, E_w[Πh] ≤ Σp_i max_x Πg_i[h](x). For w0,w6,w7,k1 and the coldest 10⁻³ this gives 2.65 (k = 2) and 0.76 (k = 3), against 0.0457 and 0.0016 for the plain L² bound:
-  the maximum over the starting positions brings the hot peak back.
+* *Variant without a collision number (FAILED).* Since f_i is a probability density, E_w[Πh] ≤ Σp_i max_x Πg_i[h](x). For w0,w6,w7,k1 and the coldest 10⁻³ this gives 2.65 (k = 2) and 0.76 (k = 3), against 0.0457 and 0.0016 for the plain L² bound;
+  for the five pieces w0,w6,w7,k1,k2 it gives 3.29 and 1.70, against 0.0718 and 0.0189. The maximum over the starting positions brings the hot peak back, and more pieces make it worse.
 * This is five pieces. For 19 pieces neither ‖Πf_i/√m_i‖ nor ‖√m_iΠg_i‖ is known; the exact computation is as large as the original problem.
 
 ## 4. The high orders are not uniformly small
 
 * **Block modes (THEOREM, session B; recomputed).** Take two cuts per axis. Functions invariant under these six cuts exist at arbitrarily high body order (for the outer cuts: functions of the pairing of the 24 wings).
   For words that use outer cuts only the remaining growth is 13.3485 per unit of cost against 20.7305. The norm of T₃₅ on them is 2.04·10⁻⁷, rate 0.6439 (asymptotically 0.5022).
+* *Elementary proof of the floor (THEOREM up to double-precision arithmetic; `blocknorm.py`).* Let v be the indicator of the orbit O of the solved cube under the six outer cuts (|O| = 4.3252·10¹⁹ positions, the 3×3×3 group).
+  All matrix elements are ≥ 0 and words of outer cuts only map O to O, so ⟨v,T₃₅v⟩/|v|² ≥ share of these words = 2.1645·10⁻⁷. The part of v in functions of ≤ k pieces has relative squared norm ≤ dim V_{≤k}·|O|/N, with dim V_{≤k} ≤ Σ_{j≤k} C(55,j)23ʲ
+  (reproducing kernel, transitive action), and ‖T₃₅‖ ≤ 1. So ‖T₃₅|_{V>k}‖ ≥ 2.16·10⁻⁷ for k ≤ 6 and ≥ 2.12·10⁻⁷ for k = 7 (for k ≥ 8 the dimension estimate is too coarse).
 * Hence ‖T₃₅|_{V≥k}‖ ≥ 2.0·10⁻⁷ for every k up to the largest order of these functions. Raising the exact order k never brings the rate below 0.64 (D = 35).
 * So V_{≥5} can be neglected only if ‖Πf₁₇‖ is certified, k ≥ 8 or so, and the block modes are put into the exact part. For the outer cuts that part is small: the functions bi-invariant under outer turns form the Hecke algebra of
   (S₂₄, Z₂≀S₁₂) with 77 double cosets.

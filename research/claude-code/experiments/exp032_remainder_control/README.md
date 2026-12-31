@@ -17,6 +17,7 @@ holds them (`p7/` in the scratch archive of the Drive backup). Large binaries ar
 | `lab5.cpp`, `lab5x.cpp`, `cross.py`, `var.py`, `grid.py` | exact five-piece densities, correlations between clusters, gains of tilts | ρ ≈ 0.016–0.022; FA_016 | same |
 | `fixpt.cpp` | mean return density over all starts, cost 34 | BARRIER_007 §6 | EXPERIMENTAL EVIDENCE |
 | `chkB.py` | recomputation of session B's audit of CP024 (its points 1–3) | agrees | INDEPENDENTLY REPRODUCED |
+| `blocknorm.py` | elementary lower limit of ‖T₃₅‖ on functions of more than k pieces (orbit of the solved cube under the outer cuts) | 2.16·10⁻⁷ (k ≤ 6), 2.12·10⁻⁷ (k = 7) | THEOREM (elementary, double precision) |
 
 `lab5x.cpp` adds labelled centre slots (`x:<slot>`). Its printed number of placements counts them like corners and is wrong; `cross.py` renormalises. Labelled centre slots are a diagnostic only. They never enter a certificate.
 `signrule2.py` (Lanczos on three-piece spaces) did not converge, because the spectrum crowds at 0; no value is reported from it.
