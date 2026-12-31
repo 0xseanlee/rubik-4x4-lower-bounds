@@ -103,6 +103,7 @@ The position-level counterparts are d_qt, d_wide and d_L0. Each is a minimum ove
 | S₃ / C3v (order 6) | Free on canonical words of ≥ 2 syllables, but \|Fix\| ≈ 3.5·10⁵ and the spikes swamp it |
 | O_h on BTM | \|Fix\| = 8 (corrected 2026-12-26 from 16; Gemini's EXP35 value, reproduced by `exp023/ohfix.py`); the multiplicity bound needs \|Fix\|(48 − 44.77) > spike, which is hopeless |
 | Inversion w ↦ w⁻¹ | Multiplicity 2 < ρ; the words p·h·p⁻¹ are fixed; not defined on positions with identical centres |
+| Central inversion of the cube (mirror through the centre and swap opposite colours; order 2, moves the anchor corner; added 2026-12-31, EXP_033) | \|Fix\| = 1.4435·10²⁴ is large, so the spike of the identity is negligible. But multiplicity 2 needs a density below 0.886, or 0.977 for pruned words (2.047 per position). The pair tables give about **1.62** on these positions, 1.59–1.62 in each of the four parity classes (EXPERIMENTAL EVIDENCE, pair level only): a contact that survives comes with its mirror image. In addition 1.522·10²⁵ words that are their own mirror image end there (exact count; all with even corner and wing parity) |
 
 ## 7. What remains open: Repair B (Gemini)
 

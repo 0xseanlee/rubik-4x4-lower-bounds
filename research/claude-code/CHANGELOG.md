@@ -294,3 +294,5 @@
 * Session B checked the uniform sign rule independently (no error found; not formal).
 * No new lower bound is claimed.
 * Seminar round 2 closed (post 1588134785740705944). Session B reproduced FA_017 exactly (density 0.841100) and confirmed the pruned dictionary and θ. We compiled its Lean version of the certificate principle (three standard axioms).
+* After checkpoint 021: positions invariant under the central inversion (order 2) as targets. The multiplicity 2 almost equals the 2.047 pruned words per position, so a density below 0.977 would suffice. **FAILED:** the pair tables give about 1.62 there
+  (EXPERIMENTAL EVIDENCE), and 1.522·10²⁵ words that are their own mirror image end there as well (exact count). FA_011 §6, EXP_033 (`inv_selfsym.py`, `inv_pairdens.py`, `inv_check.py`).

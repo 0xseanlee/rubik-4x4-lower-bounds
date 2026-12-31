@@ -1,0 +1,24 @@
+## inv_selfsym.py
+|T| = 1443527599655862927360000 = 1.4435e+24  N/|T| = 5.1272e+21
+words per position of T if uniform: all 2.2571, pruned 2.0474; pairs needed: 2
+structures reached by self-symmetric words: 4 [(-1, -1, -1), (1, 1, -1), (1, -1, 1), (-1, 1, 1)]
+self-symmetric words by cost 1..8: [3, 27, 117, 654, 3372, 17706, 92544, 484404]
+self-symmetric words of cost <= 35: 1.5220e+25  growth 5.2325
+generic words expected in T: 3.2582e+24  ratio self-symmetric/generic: 4.671
+
+## inv_pairdens.py energy_D35.bin 1 4000
+uniform positions    mean L -0.0752  sd 0.3916  mean exp L 1.0063 +- 0.0072
+T, target inv        mean L +0.3475  sd 0.6053  mean exp L 1.7442 +- 0.0242
+T, target mx         mean L +0.2775  sd 0.5916  mean exp L 1.6145 +- 0.0217
+T, target my         mean L +0.2563  sd 0.5864  mean exp L 1.5629 +- 0.0193
+T, target mz         mean L +0.2568  sd 0.5804  mean exp L 1.5600 +- 0.0192
+T, all four targets  mean L +0.2845  sd 0.5922  mean exp L 1.6204 +- 0.0106
+
+## inv_check.py energy_D35.bin
+chirality and fixed corner: ok on 300 random words
+words that end in T: (cost, corner parity, wing parity): number
+{(4, 0, 0): 678, (1, 0, 0): 3, (2, 0, 0): 27, (3, 0, 0): 117}
+parities (0, 0) n 3013 pair-level density 1.599 +- 0.023
+parities (0, 1) n 2975 pair-level density 1.587 +- 0.023
+parities (1, 0) n 2983 pair-level density 1.608 +- 0.025
+parities (1, 1) n 3029 pair-level density 1.620 +- 0.027
