@@ -284,3 +284,12 @@
 * Correction inside the round: the first version of PROOF_006 (commit d241a93) bounded the resolvent on the circle by a quantity that vanishes at z = −R. The proof now uses the distance to the convex hull; the constant improves from 2.1·10⁻¹⁴ to 2.4·10⁻¹⁵.
 * Correction inside the round: the seminar proposal "P(all cut) ≤ 0.5165 from S₁…S₄" is too weak; new sampling on contact-free positions (PROOF_006 §5).
 * No new lower bound is claimed.
+
+## 2026-12-31 (seminar round 2, second part): dependence beyond low orders, test of route R1, checkpoint 021
+* **PROOF_006 §4.1–4.2**: Theorem 7 (functions of few pieces exactly, operator norm only beyond them) with exact six-piece norms; its limit: the norm is not small between large groups of pieces.
+  **Correction:** the earlier remark that ρ(A,B) ≤ 0.05 for larger clusters is open was wrong. Between the two halves of the wings ρ is about 0.27 or more (sampled). Corrected in public in seminar post 6/10.
+* **FA_016**: the table with six copies of the best cluster was optimistic. Six real disjoint clusters allow a Hölder loss of only s ≤ 0.0055 (0.0075 with pruning).
+* **FA_017 / EXP_033**: the target set of session B's route R1 is refuted by explicit symmetric positions with ≥ 3.0·10¹⁴ words each. The conditional theorem itself stays valid.
+* **BARRIER_005 corrected** after a question of session B: the outer-layer words give a squared excess ≥ 0.0296 on wings × corners. The old value 1.0·10⁻⁴ used an upper bound of the orbit that is 288 times too large. `heavy_l2.py` and its output updated.
+* Session B checked the uniform sign rule independently (no error found; not formal).
+* No new lower bound is claimed.

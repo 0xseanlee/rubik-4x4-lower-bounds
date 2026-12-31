@@ -1,6 +1,6 @@
 # EXP_032 — control of the high-order terms for OBTM ≥ 36 (Discord seminar round 2)
 
-2026-12-28/30. **No new bound. OBTM ≥ 36 stays OPEN.** Statements and proofs: `proofs/CLAUDE_PROOF_006…`, `proofs/CLAUDE_BARRIER_007…`, `failed-approaches/CLAUDE_FA_016…`.
+2026-12-28/31. **No new bound. OBTM ≥ 36 stays OPEN.** Statements and proofs: `proofs/CLAUDE_PROOF_006…`, `proofs/CLAUDE_BARRIER_007…`, `failed-approaches/CLAUDE_FA_016…`.
 OBTM, canonical words of cost ≤ 35 unless noted, DBL corner fixed. All programs ran locally (4 cores); no Colab. Data files `perms.bin`, `energy_D35.bin` come from EXP_027/EXP_022; C++ programs start in the folder that
 holds them (`p7/` in the scratch archive of the Drive backup). Large binaries are not committed.
 
@@ -40,6 +40,22 @@ holds them (`p7/` in the scratch archive of the Drive backup). Large binaries ar
 Checks: `chk4.py`, `mitms.cpp` (meet-in-the-middle sampling) reproduce exact 4- and 5-piece values (0.8258 ± 0.0001, 0.7881 ± 0.0001); 9 pieces 0.677 ± 0.011 against the model 0.664; 11 pieces 0.61 ± 0.07 against 0.624.
 `tri.cpp` tabulates the three-piece terms (249 MB, not committed); `sector.cpp`, `subcold*.cpp` give the pair-model minima by piece type: W 0.6073, C 0.4293, WK 0.2532, WC 0.1446, WCK 0.0657 (C, WC, WCK with labelled centre slots: diagnostic only).
 
+## 4. Dependence beyond low orders (2026-12-31)
+
+Statements: PROOF_006 §4–§4.2 (Theorem 7 and its limit), FA_016 (updates of 2026-12-31). C++ programs start in `p7/`; the density tables come from `lab5.cpp`/`lab6.cpp`.
+
+| program | what it does | result | label |
+|---|---|---|---|
+| `lab6.cpp` | exact six-piece densities at D = 35 (24⁶ entries, 8.4 GB, about 50 s) | agrees with the five-piece program to 2.5·10⁻⁷ | COMPUTATIONALLY CERTIFIED (double precision) |
+| `corr66.py`, `rest.py`, `rest_ww.py` | norms of the dependence form 𝔇 between two groups of pieces, on all functions, beyond 1-piece and beyond 2-piece functions | 3W\|3W: 0.0139 → 0.0056 → 0.00075; 2W1K\|2W1K: 0.0137 → 0.0023 → 0.00012; 4W\|2K: 0.0196 → 0.00007 → 0.000003 (`corr66.txt`, `rest*.txt`) | same |
+| `cold66.py` | the same norm on functions supported on the coldest 90/50/10 % of the first group; tilts r^(−β) | 3W\|3W beyond 2 pieces: 0.00012 / 0.00009 / 0.00007 (`cold66.txt`) | same |
+| `grow.py` | the same norms between 2–4 wings and two corners (or two labelled centre slots, diagnostic only), when the wing group grows | 2, 3, 4 wings against 2 corners, beyond one-piece functions: 0.000045, 0.000054, 0.000068 (`grow.txt`) | same |
+| `halves.cpp`, `halves.py` | random words: probability that given edge pairs of wings stay paired; correlation of these events for two halves of the wings, 2\|2 to 12\|12 | 0.0091, 0.0043, 0.0041, 0.014, 0.074, **0.27** (0.20–0.31 over 462 splits) (`halves.txt`, 2.6·10⁸ words) | EXPERIMENTAL EVIDENCE |
+| `six.cpp`, `grid6.py` | six real disjoint five-piece clusters (30 of the 31 wings and corners): allowed Hölder loss; product weights tested on 4·10⁷ random words | s ≤ 0.0055 (all words), 0.0075 (pruned words); sampled ratio 0.8565, 0.7849, 0.7088, 0.656, 0.616 at β = 4, 8, 16, 24, 32 against the product 0.8542, 0.7816, 0.7087, 0.661, 0.617 (`six_40M.txt`, `grid6.txt`) | EXPERIMENTAL EVIDENCE (sampling); allowed loss: exact arithmetic on the tables |
+
+**Reading.** Small groups are almost independent once functions of one and two pieces are treated exactly. Large groups are not, in the sense of the L² norm: words of outer-layer turns only keep all edge pairs together, and this rare event (2.7·10⁻⁷) is shared by both halves. A usable bound must
+exclude such positions (weights that vanish there) or treat such words separately.
+
 ## Usage
 
-`g++ -O3 -march=native -fopenmp -o split src/split.cpp`; then from the data folder `split 35 17 2 w:0 w:6 w:7 k:1 k:2` (depth, cut, exact order, pieces). Five pieces: about 5 minutes. Every other check needs less than two minutes.
+`g++ -O3 -march=native -fopenmp -o split src/split.cpp`; then from the data folder `split 35 17 2 w:0 w:6 w:7 k:1 k:2` (depth, cut, exact order, pieces). Five pieces: about 5 minutes. `lab6 OUT 35 w:0 w:6 w:7 k:1 k:2 w:3` writes a 764 MB table; run one instance at a time (8.4 GB). Every other check needs less than two minutes.

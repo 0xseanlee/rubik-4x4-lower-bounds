@@ -79,16 +79,18 @@ Exact word counts give (`experiments/exp023_heavy_subgroups/heavy_l2.py`):
 | centres by axis | axis-preserving | 9.5·10⁹ | 17.9 |
 | coloured centres | face turns of the 3×3×3 only (mass 2.16·10⁻⁷) | 3.2·10¹⁵ | 6.3 |
 | wing matchings × coloured centres | face turns only | 1.0·10²⁷ | 2.0·10¹² |
-| labelled wings × corners | face turns only | 2.3·10³⁰ | 1.0·10⁻⁴ (this is a bound on the excess over the constant part) |
+| labelled wings × corners | face turns only | 2.3·10³⁰ | 3.0·10⁻² (a bound on the excess over the constant part; corrected 2026-12-31, was 1.0·10⁻⁴) |
 
 An L² argument needs ‖R_high‖₂ ≤ (θ−r)·√p, which is about 5·10⁻⁴ for the measured sets. So:
 * **Any quotient that refines "centres by axis" or "coloured centres" is out**, unless the heavy words are first separated
   from the rest. The heavy classes do not meet the cold set, so a separation is not absurd. But it leaves a density
   that is no longer the output of the walk, and no spectral estimate applies to it. (The exact low part has norm about 1.1, so
   the bounds above 6 are carried by R_high. ESTIMATE.)
-* **Wings × corners** (no centres) is not clearly excluded. The excess norm from the face-turn words alone is at least 0.010, about
-  20 times the allowance. Whether that part belongs to R_high depends on how many bodies the exact low part covers (ESTIMATE:
-  it does for a low part of up to about three bodies). The measured coldness is also weaker: ratio about
+* **Wings × corners** (no centres). The excess norm from the face-turn words alone is at least 0.172, about 340 times the
+  allowance. These words reach exactly 3,604,333,606,207,488,000 states of wings × corners (|3×3×3 group|/12, `experiments/exp033_symmetric_targets/src/orbit.py`).
+  The first version divided by the upper bound 24·|3×3×3 group| instead. That gave a valid but 288 times weaker number. The second Claude session noticed the discrepancy.
+  The excess belongs to R_high if the exact low part covers at most four bodies (ESTIMATE: such functions span fewer than 9·10⁹ dimensions, far below M/c = 6.3·10¹¹).
+  So an L² argument on this quotient is excluded too, unless the face-turn words are first separated from the rest (see CLAUDE_BARRIER_007). The measured coldness is also weaker: ratio about
   0.54 ± 0.03 on a fraction 10⁻³ of the positions, 0.49 ± 0.05 on 3·10⁻⁴ (`exp022_cold_set_statistics/wkonly.py`). A
   proof would also need a rigorous spectral bound on all high-body representations of S₂₄. None is known. OPEN.
 
@@ -202,7 +204,7 @@ See EXP_022 for the preregistered test. In short (EXPERIMENTAL EVIDENCE):
 | Weighted principle (Theorems 1, 2) | THEOREM (elementary) |
 | L² arguments on the full position space, any density | barred (exact form THEOREM; the density table is an ESTIMATE) |
 | L² arguments on quotients that refine centre colourings | barred by heavy classes (THEOREM, exact counts), unless the heavy words are split off |
-| L² arguments on wings × corners | OPEN, unlikely: heavy excess 0.010 against an allowance of about 5·10⁻⁴; no spectral bound known |
+| L² arguments on wings × corners | excluded unless face-turn words are separated first: heavy excess ≥ 0.172 against an allowance of about 5·10⁻⁴ (corrected 2026-12-31); no spectral bound known for the rest |
 | Sums over an acyclic family of quotients (Theorem 3) | THEOREM: no gain over the best single class |
 | Low-body squares | FAILED at ≤ 28 bodies in the families tried |
 | Single class counts | infeasible (index ≳ 10¹⁸–10²⁰, ESTIMATE) |

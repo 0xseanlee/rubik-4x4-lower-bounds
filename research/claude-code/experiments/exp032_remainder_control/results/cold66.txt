@@ -1,0 +1,18 @@
+wings 2,4,6 | wings 7,5,3
+   <= 1 pieces removed, coldest  100 % of each side (12144 x 12144): norm 0.005632, second 0.001583, HS 0.02456, largest entry x sqrt(sizes) 0.65
+   <= 1 pieces removed, coldest   90 % of each side (10929 x 10929): norm 0.001334, second 0.001333, HS 0.02022, largest entry x sqrt(sizes) 0.29
+   <= 1 pieces removed, coldest   50 % of each side (6072 x 6072): norm 0.001110, second 0.001078, HS 0.01109, largest entry x sqrt(sizes) 0.28
+   <= 1 pieces removed, coldest   10 % of each side (1215 x 1215): norm 0.000660, second 0.000641, HS 0.00287, largest entry x sqrt(sizes) 0.28
+   <= 2 pieces removed, coldest  100 % of each side (12144 x 12144): norm 0.000754, second 0.000751, HS 0.00474, largest entry x sqrt(sizes) 0.60
+   <= 2 pieces removed, coldest   90 % of each side (10929 x 10929): norm 0.000117, second 0.000116, HS 0.00355, largest entry x sqrt(sizes) 0.30
+   <= 2 pieces removed, coldest   50 % of each side (6072 x 6072): norm 0.000086, second 0.000084, HS 0.00225, largest entry x sqrt(sizes) 0.30
+   <= 2 pieces removed, coldest   10 % of each side (1215 x 1215): norm 0.000069, second 0.000068, HS 0.00073, largest entry x sqrt(sizes) 0.29
+wings 4,6 corner 1 | wings 7,5 corner 2
+   <= 1 pieces removed, coldest  100 % of each side (11592 x 11592): norm 0.002268, second 0.002268, HS 0.02213, largest entry x sqrt(sizes) 0.25
+   <= 1 pieces removed, coldest   90 % of each side (10432 x 10432): norm 0.002064, second 0.002064, HS 0.01985, largest entry x sqrt(sizes) 0.24
+   <= 1 pieces removed, coldest   50 % of each side (5796 x 5796): norm 0.001324, second 0.001300, HS 0.01098, largest entry x sqrt(sizes) 0.24
+   <= 1 pieces removed, coldest   10 % of each side (1160 x 1160): norm 0.000350, second 0.000345, HS 0.00207, largest entry x sqrt(sizes) 0.24
+   <= 2 pieces removed, coldest  100 % of each side (11592 x 11592): norm 0.000115, second 0.000115, HS 0.00419, largest entry x sqrt(sizes) 0.24
+   <= 2 pieces removed, coldest   90 % of each side (10432 x 10432): norm 0.000109, second 0.000109, HS 0.00377, largest entry x sqrt(sizes) 0.23
+   <= 2 pieces removed, coldest   50 % of each side (5796 x 5796): norm 0.000088, second 0.000087, HS 0.00215, largest entry x sqrt(sizes) 0.23
+   <= 2 pieces removed, coldest   10 % of each side (1160 x 1160): norm 0.000053, second 0.000053, HS 0.00062, largest entry x sqrt(sizes) 0.22

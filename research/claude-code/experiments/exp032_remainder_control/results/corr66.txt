@@ -1,0 +1,21 @@
+wings 2,4,6 | wings 7,5,3 | 12144 x 12144 placements, admissible pairs 96909120
+   all functions                    norm [0.013901 0.013888 0.01152 ] HS 0.05508
+   functions of <= 1 pieces removed norm [0.005632 0.001583 0.001582] HS 0.02456   (dimensions removed 70, 70)
+   functions of <= 2 pieces removed norm [0.000754 0.000751 0.00075 ] HS 0.00474   (dimensions removed 1585, 1585)
+   beta   8: norms 1.049 1.021, relative error +1.27e-04 | beyond 1: +2.05e-04, bound 2.29e-04 | beyond 2: +3.73e-10, bound 3.49e-08
+   beta  32: norms 1.486 1.094, relative error -8.47e-05 | beyond 1: +4.32e-04, bound 1.25e-03 | beyond 2: -5.28e-08, bound 4.63e-06
+   beta  64: norms 3.438 1.307, relative error -6.14e-04 | beyond 1: +5.42e-04, bound 8.88e-03 | beyond 2: -2.28e-06, bound 1.26e-04
+wings 4,6 corner 1 | wings 7,5 corner 2 | 11592 x 11592 placements, admissible pairs 96399072
+   all functions                    norm [0.013676 0.01367  0.011154] HS 0.05234
+   functions of <= 1 pieces removed norm [0.002268 0.002268 0.002268] HS 0.02213   (dimensions removed 67, 67)
+   functions of <= 2 pieces removed norm [0.000115 0.000115 0.000114] HS 0.00419   (dimensions removed 1492, 1492)
+   beta   8: norms 1.055 1.054, relative error +1.01e-04 | beyond 1: +9.49e-05, bound 2.50e-04 | beyond 2: +9.80e-09, bound 2.87e-07
+   beta  32: norms 1.624 1.621, relative error +6.60e-05 | beyond 1: +3.39e-04, bound 3.67e-03 | beyond 2: -6.60e-07, bound 3.66e-05
+   beta  64: norms 4.320 4.348, relative error +1.30e-04 | beyond 1: +9.28e-04, bound 4.02e-02 | beyond 2: -1.37e-05, bound 1.17e-03
+wings 0,1,2 | labelled centre slots 0,1,4 (diagnostic only) | 12144 x 12144 placements, admissible pairs 147476736
+   all functions                    norm [0.022793 0.022039 0.021106] HS 0.10166
+   functions of <= 1 pieces removed norm [0.0225   0.005931 0.005919] HS 0.03240   (dimensions removed 70, 70)
+   functions of <= 2 pieces removed norm [6.1e-05 4.6e-05 4.3e-05] HS 0.00038   (dimensions removed 1585, 1585)
+   beta   8: norms 1.074 1.032, relative error +8.19e-04 | beyond 1: +8.94e-04, bound 1.25e-03 | beyond 2: -1.68e-08, bound 7.65e-08
+   beta  32: norms 1.728 1.314, relative error +1.86e-03 | beyond 1: +2.03e-03, bound 1.61e-02 | beyond 2: -4.35e-07, bound 7.64e-06
+   beta  64: norms 5.281 2.801, relative error +2.84e-03 | beyond 1: +3.09e-03, bound 2.63e-01 | beyond 2: -2.44e-06, bound 2.78e-04

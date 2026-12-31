@@ -1,0 +1,11 @@
+contacts 108
+corner states 3674160
+sigma-fixed corner states 162
+ d=0:1 d=4:2 d=5:2 d=7:1 d=8:18 d=9:46 d=10:82 d=11:10
+cost 35: total equals 9*6^(c-1): yes
+min over the 162 fixed states of the J-words of cost <= 26: 83341979981148
+min over the 162 fixed states of the J-words of cost <= 27: 500475866160684
+min over the 162 fixed states of the J-words of cost <= 28: 3004608366539784
+position 41,2: first J-part x1 z2 y2 z1 x2 y1 z2 y2 x1 | second J-part x2 z2 y2 x2 | words of cost <= 35 of this shape: 6 * 50065114368231 = 300390686209386
+position 52,1: first J-part x2 y2 x3 y1 x2 z1 x3 y2 x2 | second J-part x2 y2 z2 x2 | words of cost <= 35 of this shape: 6 * 50065114368231 = 300390686209386
+contact-free: Y then J: 47 of 162 (words 5.093e+18) | J then Y: 11 (1.193e+18) | Y J Y: 29 (4.048e+14) | J Y J: 1398 of 26244 (6.295e+18)

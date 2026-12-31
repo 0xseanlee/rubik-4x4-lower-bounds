@@ -471,3 +471,8 @@ inflated.
 ## CLAUDE_EXP_032 — OBTM ≥ 36: control of the high-order terms
 * Files: `experiments/exp032_remainder_control/`. Exact five-piece densities, corrected split bound against the true remainder, certified constant of the uniform sign rule, correlations between clusters, never-cut contacts (sampling).
 * No certificate. Results in PROOF_006, BARRIER_007, FA_016.
+* 2026-12-31: exact six-piece densities, norms of the dependence beyond low orders, six real disjoint clusters, sampled correlation between large halves of the wings (README §4).
+
+## CLAUDE_EXP_033 — OBTM ≥ 36: symmetric, contact-free targets (test of session B's route R1)
+* Files: `experiments/exp033_symmetric_targets/`. Exact word counts of the 2×2×2 block group, products with the pons asinorum, centre-axis densities by meet in the middle, exact orbit of the outer cuts.
+* The proposed target is refuted by two explicit positions with at least 300,390,686,209,386 words each (FA_017). One row of BARRIER_005 corrected.

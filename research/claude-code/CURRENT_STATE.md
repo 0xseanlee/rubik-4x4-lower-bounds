@@ -1,4 +1,15 @@
-# CURRENT_STATE (2026-12-30, OBTM ≥ 36, CLAUDE_CHECKPOINT_020)
+# CURRENT_STATE (2026-12-31, OBTM ≥ 36, CLAUDE_CHECKPOINT_021)
+
+## 2026-12-31: dependence beyond low orders, route R1 refuted, seminar routes (PROOF_006 §4.1–4.2, FA_016, FA_017, EXP_032 §4, EXP_033)
+
+* **No new bound. OBTM ≥ 36 is OPEN.**
+* **Theorem 7 (elementary).** If functions of at most k pieces are treated exactly, only the rest needs a norm bound. Exact norms at D = 35: 3 | 3 wings 0.0139, 0.0056, 0.00075 for k = 0, 1, 2; 4 wings | 2 corners 0.0196, 0.00007, 0.000003.
+* **Its limit (own earlier remark corrected).** Between large groups the norm is not small: about 0.27 or more between the two halves of the wings, because words of outer-layer turns keep all twelve edge pairs together.
+* **Six real disjoint clusters** (30 of the 31 wings and corners): coldest product 0.2908; a proof may lose at most s ≤ 0.0055 (0.0075 pruned). On random words the product weights behave as if independent, within 0.5 % up to β = 16.
+* **R1 (session B) refuted for its target set (FA_017).** Symmetric positions a·Y·b (Y = checkerboard pattern, a, b in the 2×2×2 block group) look cold and carry ≥ 3.0·10¹⁴ words each.
+* **BARRIER_005 corrected:** L² arguments on wings × corners need the outer-layer words to be split off first (excess norm ≥ 0.172).
+* **Routes after the seminar.** A: density below 1.12 of the pruned all-cut words on one explicit cold contact-free set (sampled 1.03–1.05). B: list and count the structured words S·m·S′ (two groups of few cuts, a short middle), then bound only the rest
+  for weights that vanish on hot positions. Neither is a proof.
 
 ## 2026-12-29/30: rigorous control of the high orders (owner's directive, PROOF_006, BARRIER_007, FA_016, EXP_032)
 
@@ -7,8 +18,8 @@
 * **No new bound. OBTM ≥ 36 is OPEN.**
 * **CP024 repaired (BARRIER_007).** The bound for a point target needs the factor |Q|, so it needs a rate ≤ 0.2173 per unit of cost where the exact five-body rate is 0.695. The corrected inequality uses a dense weight and a positive
   model of the half-depth law; it needs rates 0.55–0.68 and one certified closed-word count (OPEN). Tested exactly on 4–5 pieces.
-* **Uniform sign rule (PROOF_006, Theorem 1).** T₃₅ ≥ −2.4·10⁻¹⁵ in every unitary representation, all body orders at once. New; not reviewed, not in Lean. No gain in the small certificates tried so far.
-* **Cumulants (PROOF_006, Theorems 2–4).** Exact decoupling identity, averaged bound for all cluster-crossing cumulants, and the maximal correlation ρ as the right constant between two clusters (exact values 0.016–0.022).
+* **Uniform sign rule (PROOF_006, Theorem 1).** T₃₅ ≥ −2.4·10⁻¹⁵ in every unitary representation, all body orders at once. New; session B's independent check of 2026-12-31 found no error; not in Lean. No gain in the small certificates tried so far.
+* **Cumulants (PROOF_006, Theorems 2–4).** Exact decoupling identity, averaged bound for all cluster-crossing cumulants, and the maximal correlation ρ as the right constant between two clusters (exact values 0.016–0.022 for clusters of up to five pieces; not for large ones, see above).
 * **FAILED (FA_016).** Inequalities that hold for all weights (correlation, Hölder) lose more than five-piece clusters gain.
 * Session B (same account, records with suffix B) works on the same target; its audit of CP024 came first and is credited.
 

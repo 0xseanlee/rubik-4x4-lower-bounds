@@ -1,0 +1,23 @@
+words 260000000, all twelve dedges paired: 70 = 2.69e-07 (words of outer cuts only: 2.16e-07)
+   1 given dedges paired: share min 5.205e-02 mean 5.208e-02 max 5.210e-02 | uniform law 4.348e-02
+   2 given dedges paired: share min 3.103e-03 mean 3.159e-03 max 3.247e-03 | uniform law 2.070e-03
+   3 given dedges paired: share min 2.172e-04 mean 2.352e-04 max 2.588e-04 | uniform law 1.090e-04
+   4 given dedges paired: share min 2.126e-05 mean 2.362e-05 max 3.005e-05 | uniform law 6.410e-06
+   5 given dedges paired: share min 3.046e-06 mean 3.695e-06 max 4.819e-06 | uniform law 4.273e-07
+   6 given dedges paired: share min 8.154e-07 mean 1.012e-06 max 1.465e-06 | uniform law 3.287e-08
+   7 given dedges paired: share min 3.923e-07 mean 4.729e-07 max 6.846e-07 | uniform law 2.988e-09
+   8 given dedges paired: share min 2.769e-07 mean 3.281e-07 max 4.423e-07 | uniform law 3.320e-10
+   9 given dedges paired: share min 2.692e-07 mean 2.857e-07 max 3.115e-07 | uniform law 4.743e-11
+  10 given dedges paired: share min 2.692e-07 mean 2.737e-07 max 2.885e-07 | uniform law 9.487e-12
+  11 given dedges paired: share min 2.692e-07 mean 2.692e-07 max 2.692e-07 | uniform law 3.162e-12
+correlation of the events "A paired" and "B paired" over all 462 splits 6|6: min 0.1983 median 0.2719 max 0.3136 (relative error of every value about 1/sqrt(70))
+   corr 0.1983  P(A) 1.47e-06 P(B) 1.26e-06  A = dedges [0, 2, 3, 4, 8, 11]
+   corr 0.2719  P(A) 1.00e-06 P(B) 9.81e-07  A = dedges [0, 2, 3, 5, 7, 9]
+   corr 0.3136  P(A) 8.15e-07 P(B) 9.04e-07  A = dedges [0, 3, 6, 7, 9, 10]
+growth with the cluster size: events "all d dedges of A paired" | "all d dedges of B paired" (2d wings each), averaged over all disjoint choices
+   2 |  2 wings: correlation 0.0091 (events seen 821407) ; uniform law 0.0043
+   4 |  4 wings: correlation 0.0043 (events seen 6141) ; uniform law 0.0010
+   6 |  6 wings: correlation 0.0041 (events seen 263) ; uniform law 0.0002
+   8 |  8 wings: correlation 0.0139 (events seen 85) ; uniform law 0.0000
+  10 | 10 wings: correlation 0.0741 (events seen 71) ; uniform law 0.0000
+  12 | 12 wings: correlation 0.2661 (events seen 70) ; uniform law 0.0001

@@ -28,7 +28,9 @@ CLAUDE_RESULT_008).
 | C3-Burnside on all σ-fixed positions, or on Fix∖{e}, or on the parity class T_(1,1) (Gemini) | needs < 3 words per fixed position; the identity alone has ≥ 7.5·10¹⁸ (169× the threshold), four short lifts ≥ 4.65·10¹⁶ | CLAUDE_RESULT_027/028 (THEOREM, exact) | FAILED (FA_011) |
 | dense weights in the adjacency counts, degree ≤ 3 (OP-1b) | 1.8296 (degree 2, optimal), ≥ 1.8160 (degree 3) | PROOF_005, EXP_027 (exact) | FAILED (FA_014) |
 | exact orders ≤ 4 bodies + norm bound for the rest (CP023/CP024) | bound too large by ≈ 5·10¹⁷ (point target, 12W+7K) | BARRIER_007, EXP_032 | FAILED; corrected form OPEN |
-| products of small clusters with worst-case dependence inequalities | ≈ 0.62–0.66 at s = 0.02 (need < 0.4884) | FA_016 | FAILED |
+| products of small clusters with worst-case dependence inequalities | ≈ 0.62–0.66 at s = 0.02 (need < 0.4884); six real disjoint clusters allow only s ≤ 0.0055 (0.0075 pruned) | FA_016 | FAILED |
+| operator norm of the dependence between two large groups of pieces | correlation ≥ ≈ 0.27 between the two halves of the wings (outer-layer words keep every edge pair together) | PROOF_006 §4.2, EXP_032 §4 (sampling) | FAILED for unrestricted functions; OPEN for weights that vanish on such positions |
+| order-3 symmetric, contact-free targets (session B, route R1) | needs < 3 words per position; two explicit members of the target carry ≥ 3.0·10¹⁴ words each, five times the allowance of the whole set | FA_017, EXP_033 (exact counts, one sampled density) | FAILED for the proposed target; no counting method for any other |
 | weighted-move tails, bivariate splits (quarter turns, wide turns) | no gain without position-level confinement | CLAUDE_RESULT_029 | FAILED (FA_011 §5) |
 
 **Barrier (CLAUDE_BARRIER_001).**
@@ -96,6 +98,9 @@ Remaining routes:
   classes below index ≈ 10¹⁸ (estimate).
 * **Update 2026-12-30 (PROOF_006, BARRIER_007).** The remainder of a dense weight h is at most Σp_i‖Πf_i/√m_i‖·‖√m_iΠg_i[h]‖. Open and sufficient, any one of: a certified weighted half-depth collision number on > 10¹² states; a bound on the
   dependence between large clusters that uses the smoothness of the weights; relative density < 1.1229 of the pruned all-cut words on some set of contact-free positions (sampled: 1.03–1.05 on cold sets, PROOF_006 §5) together with a sharp bound of their number.
+* **Update 2026-12-31 (PROOF_006 §4.1–4.2, FA_016).** Exact treatment of 1- and 2-piece functions makes the remaining dependence of small groups very small (norm 0.00075 for 3 | 3 wings, 0.000003 for 4 wings | 2 corners).
+  This does not extend to large groups: the outer-layer words correlate the two halves of the wings with ≈ 0.27. So a usable theorem must either bound the dependence only for weights that vanish on hot positions
+  (positions that keep many pairs together), or split off the structured words and count them separately. Six real disjoint clusters of five pieces have coldest product 0.2908 and allow a loss of s ≤ 0.0055 (0.0075 with pruning).
 * **Not excluded.** Cyclic combinations of large quotients, supersolutions with small loss per step, low-rank propagation with a
   supremum-norm bound.
 

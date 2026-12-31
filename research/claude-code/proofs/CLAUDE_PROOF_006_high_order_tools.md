@@ -1,6 +1,6 @@
 # CLAUDE_PROOF_006 — Exact tools for the high-order part of the word law (OBTM, D = 35)
 
-Session of 2026-12-28/30 (Discord seminar round 2; owner's directive "rigorous upper bounds for the multiplicative cumulants and the high-order remainder").
+Session of 2026-12-28/31 (Discord seminar round 2; owner's directive "rigorous upper bounds for the multiplicative cumulants and the high-order remainder").
 Ordinary six-colour cube, DBL corner fixed. **No result here is a new bound; OBTM ≥ 36 stays OPEN.** Not reviewed by a peer, not in Lean.
 Programs and outputs: `experiments/exp032_remainder_control/`.
 
@@ -10,8 +10,10 @@ Programs and outputs: `experiments/exp032_remainder_control/`.
 2. *Decoupling identity* (Theorem 2): the error of "product of clusters" is an explicit sum over the one letter that both clusters share.
 3. *Averaged bound for multiplicative cumulants* (Theorem 3): the sum of all higher cumulants, averaged over a target law, is at most the logarithm of one
    expectation; no factor |Q|.
-4. *Maximal correlation* (Theorem 4): the step between two clusters needs an operator norm, not a collision number. It has no hot peak. Measured: ≈ 0.02.
+4. *Maximal correlation* (Theorem 4): the step between two clusters needs an operator norm, not a collision number. Measured for up to five pieces: ≈ 0.02. It does **not** stay small for large clusters (§4.2).
 5. *All-cut reduction* (Proposition 6): on contact-free positions r = P(all 108 contacts cut)·r(· | all cut), and the second factor is close to 1 on cold sets (sampled 1.03–1.05).
+6. *Exact low orders between two clusters* (Theorem 7, §4.1): if all terms with at most two pieces on one side are computed exactly, the rest has operator norm 3·10⁻⁶ to 2·10⁻³ for three to four pieces a side.
+   For two halves of the wings no such statement can hold without a restriction on the weights: the unrestricted norm is at least ≈ 0.27 (sampled, §4.2).
 
 ## 0. Setting
 
@@ -105,7 +107,7 @@ K = (r_{AB} − r_A r_B)/√(r_A r_B)/√(|Q_A||Q_B|).
 
 **Theorem 4 (THEOREM, standard).** |E_w[h_A h_B] − E_w[h_A]E_w[h_B]| ≤ ρ(A,B)·sd_w(h_A)·sd_w(h_B).
 
-The L² route of BARRIER_007 bounds K by its Hilbert–Schmidt norm, i.e. by a collision number; that is where the hot peak and |Q| enter. The operator norm has neither.
+The L² route of BARRIER_007 bounds K by its Hilbert–Schmidt norm, i.e. by a collision number; that is where the hot peak and |Q| enter. For small clusters the operator norm shows neither (for large ones see §4.2).
 Exact values from five-piece densities (COMPUTATIONALLY CERTIFIED in double precision, `cross.py`; labelled centre slots serve only as a diagnostic, never in a certificate):
 
 | A | B | touching at the start | Hilbert–Schmidt | ρ(A,B) |
@@ -116,8 +118,60 @@ Exact values from five-piece densities (COMPUTATIONALLY CERTIFIED in double prec
 | wings 0,2,1,4 | centre slot 0 | yes | 0.0695 | 0.02083 |
 | wings 0,1,2 | centre slots 0,6 | yes | 0.0841 | 0.02224 |
 
-ρ does not grow visibly with the number of pieces. For the tilts h = r^{−β} the true relative error of the product is ≤ 4.3·10⁻⁵ (wings | corners) and ≤ 2.8·10⁻³ (wings | centre slots) up to β = 128.
-A proof that ρ(A,B) ≤ 0.05 for larger clusters is OPEN. What such a bound could and could not give is in FA_016.
+Up to five pieces ρ does not grow visibly. For the tilts h = r^{−β} the true relative error of the product is ≤ 4.3·10⁻⁵ (wings | corners) and ≤ 2.8·10⁻³ (wings | centre slots) up to β = 128.
+What a bound on ρ could and could not give is in FA_016.
+*Correction (2026-12-31).* Earlier versions called "ρ(A,B) ≤ 0.05 for larger clusters" an open problem. For large clusters it is false, see §4.2.
+
+### 4.1 Exact low orders, operator norm only beyond them (2026-12-31)
+
+Let A, B be disjoint sets of pieces, u the uniform law on the **admissible** placements of A∪B (no shared slots), r_A, r_B, r_{AB} the densities of the word law, P_A, P_B its marginals. Put
+
+  𝔇(φ,ψ) = E_u[(r_{AB} − r_A r_B)φ(x_A)ψ(x_B)].
+
+(Slot exclusion alone gives 𝔇 = 0.) Let Π_A, Π_B be the orthogonal projections of L²(P_A), L²(P_B) onto the functions of at most k pieces, and
+ρ_k(A,B) = sup{|𝔇(φ,ψ)| : Π_Aφ = 0, Π_Bψ = 0, ‖φ‖ = ‖ψ‖ = 1}.
+
+**Theorem 7 (THEOREM).** For all h_A, h_B:
+
+  E_w[h_Ah_B] = E_u[(r_Ah_A)(r_Bh_B)] + 𝔇(Π_Ah_A,h_B) + 𝔇(h_A,Π_Bh_B) − 𝔇(Π_Ah_A,Π_Bh_B) + Rem,  |Rem| ≤ ρ_k(A,B)·‖h_A−Π_Ah_A‖·‖h_B−Π_Bh_B‖.
+
+Everything except Rem needs only the joint laws of A with ≤ k pieces of B and of B with ≤ k pieces of A. If h_A, h_B vanish outside sets C_A, C_B, then ρ_k may be replaced in the form |Rem| ≤ ‖1_{C_A}K_k1_{C_B}‖·‖h_A‖·‖h_B‖,
+where K_k is the matrix of 𝔇 on the complements of the low-order functions.
+*Proof.* E_w[h_Ah_B] = E_u[r_{AB}h_Ah_B]; expand 𝔇(h_A−Π_Ah_A, h_B−Π_Bh_B) and use the definition of the norm. ∎
+
+Exact six-piece densities (`lab6.cpp`, single precision, checked against the five-piece program to 2.5·10⁻⁷) give (COMPUTATIONALLY CERTIFIED in floating point; `corr66.py`, `grow.py`, `rest.py`, `cold66.py`):
+
+| A | B | all functions | beyond 1 piece on both sides | beyond 2 pieces | beyond 2, coldest 90 % / 50 % / 10 % of the placements |
+|---|---|---|---|---|---|
+| wings 2,4,6 | wings 7,5,3 | 0.0139 | 0.0056 | 0.00075 | 0.00012 / 0.00009 / 0.00007 |
+| wings 4,6, corner 1 | wings 7,5, corner 2 | 0.0137 | 0.0023 | 0.00012 | 0.00011 / 0.00009 / 0.00005 |
+| wings 0,1,2 | centre slots 0,1,4 (diagnostic) | 0.0228 | 0.0225 | 0.00006 | — |
+| wings 2,5,3 | corners 0,2 | 0.0162 | 0.00032 | — | — |
+| wings 0,1,2 | centre slots 0,6 (diagnostic) | 0.0222 | 0.0015 | — | — |
+| wings 6,8,4,2 | corners 0,1 | 0.0196 | 0.00007 | 0.000003 ¹ | — |
+| wings 0,1,2,4 | centre slots 0,1 (diagnostic) | 0.0232 | 0.0231 | 0.0023 ¹ | — |
+
+¹ beyond two wings on the left and beyond one piece on the right.
+
+Tilts h = r^{−β} with k = 2, three pieces a side (first three rows): the true remainder is ≤ 1.7·10⁻⁸, ≤ 6.6·10⁻⁷, ≤ 1.4·10⁻⁵ of the product at β = 8, 32, 64, and Theorem 7 guarantees ≤ 2.9·10⁻⁷, ≤ 3.7·10⁻⁵, ≤ 1.2·10⁻³.
+So between small clusters the dependence is almost entirely a matter of one and two pieces on one side.
+
+### 4.2 The norm is not small for large clusters
+
+**Hot events.** Let A be six of the twelve wing pairs ("dedges") and B the other six; E_A = "all pairs of A are paired at the end", E_B likewise. In 2.6·10⁸ random words (`halves.cpp`; EXPERIMENTAL EVIDENCE):
+P(E_A) ≈ 1.0·10⁻⁶ and P(E_A∩E_B) = 2.7·10⁻⁷ (70 events; the words of outer cuts alone give 2.16·10⁻⁷ exactly). Hence ρ(A,B) ≥ Corr(1_{E_A},1_{E_B}) ≈ 0.27, between 0.20 and 0.31 over the 462 splits.
+
+| wings per side | 2 | 4 | 6 | 8 | 10 | 12 |
+|---|---|---|---|---|---|---|
+| Corr(all pairs of A paired, all pairs of B paired) | 0.0091 | 0.0043 | 0.0041 | 0.014 | 0.074 | 0.27 |
+
+Taking out the low orders does not cure this. E_A is rare, and by its overlap with the events "a given set of ≤ 3 pairs is paired" functions of ≤ 6 pieces carry only about 9 % of its variance (HEURISTIC estimate).
+
+**Cold events.** Weights that vanish on hot positions avoid E_A, E_B. But a sup over all functions also sees very rare structured sets, for example V·O with a fixed word V of cost ≥ 3 and the outer-cut orbit O. For halves of the whole puzzle such sets are again
+strongly correlated (HEURISTIC). Their probability is ≲ 10⁻¹⁰, so they are harmless for a weight of bounded height, but not for the norm.
+
+**What to aim at (OPEN).** A bound for 𝔇 beyond low orders on functions that vanish on hot positions **and** have bounded height, ‖φ‖_∞ ≤ M‖φ‖₂ (M = 10³ for the indicator of a set of share 10⁻⁶): split the words into a rare structured part, controlled by its probability times the height, and a generic part
+with a small operator norm. For the generic part no method of proof is known.
 
 ## 5. All-cut reduction
 
@@ -145,5 +199,5 @@ states each) gives only 0.5165 for all words (sampled S_i; degree 5: 0.5083). **
 
 ## 6. What is still missing
 
-A bound for the remaining equidistribution statement: any one of (a) the half-depth collision number with a positive model (BARRIER_007 §3), (b) ρ(A,B) or a finer inequality for large clusters, (c) operator norms of T on all representations
+A bound for the remaining equidistribution statement: any one of (a) the half-depth collision number with a positive model (BARRIER_007 §3), (b) the restricted inequality of §4.2 for large clusters (the plain ρ(A,B) is too large there), (c) operator norms of T on all representations
 with many bodies. Each is a statement about > 10¹² states or infinitely many representations. None is proved.

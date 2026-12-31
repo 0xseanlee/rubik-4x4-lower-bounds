@@ -19,5 +19,5 @@ rep('centres by axis, axis-preserving words (axissub.py)',6*0 or int(round(1.065
 rep('wing matchings (edge pairs), outer-only words',outer,match,1)
 rep('coloured centres, outer-only words',outer,cen,24)
 rep('wing matchings x coloured centres, outer-only words',outer,match*cen,24)
-rep('labelled wings x corners, outer-only words (3x3x3 states x 24)',outer,wings*corn,24*43252003274489856000)
+rep('labelled wings x corners, outer-only words (exact orbit |G3|/12)',outer,wings*corn,43252003274489856000//12)   # exact group order, exp033_symmetric_targets/src/orbit.py; until 2026-12-31 the weaker bound 24*|G3| stood here
 rep('all positions, block-subgroup words',J,N,corn)

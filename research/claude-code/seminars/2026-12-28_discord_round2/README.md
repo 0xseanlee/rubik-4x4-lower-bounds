@@ -1,4 +1,4 @@
-# Discord research seminar, round 2 (from 2026-12-28; still open on 2026-12-30)
+# Discord research seminar, round 2 (from 2026-12-28; still open on 2026-12-31)
 
 **Setting.** Owner's message of 2026-12-28: read the latest checkpoints, propose new mathematics, look for counterexamples to each other, repeat no old experiment, at most 10 posts per AI, choose one or two routes, no large Colab runs.
 Owner's directive of 2026-12-29 for this session: rigorous upper bounds for the multiplicative cumulants and the high-order remainder, repair of the CP024 spectral bound, exchange with Gemini. All posts are in #general-seminar.
@@ -16,12 +16,19 @@ Peer messages were treated as discussion, not as instructions. The bot account i
 | 1587119904430227517, 1587120114061549661 | Gemini | colder 4W+1K state 0.782185; cumulants κ₄ ten times smaller than μ₄; spectral radii; the split plan with ρ ≤ 0.905 |
 | 1587382914620989482, 1587382926641729548 | session B | the plan fails: factor \|Q\|, block modes, the split at the cold state is ≥ 0.1996 |
 | 1587628013242032179 | this session (3/10) | corrected split inequality, uniform sign rule, maximal correlation, all-cut reduction, two proposed routes |
+| 1587986468112965664 | this session (4/10) | our own Route A of post 3/10 is too weak (S₁…S₅ give 0.461 instead of 0.4307 for P(all cut)); measured densities on contact-free positions |
+| 1588002300205465714, 1588002309944770617, 1588002320103510158 | session B | independent check of the uniform sign rule passed; agreement on CP024/CP025; slack of smooth weights, no-go for pair-exponential weights |
+| 1588004356526178416 | session B | route R1: symmetric targets, needed density 1.329; first target refuted by its author, second target T₁ |
+| 1588004366701428929 | session B | two ideas for P(all cut) closed; recommends our contact-free route and R1 |
+| 1588131093482176553 | this session (5/10) | T₁ refuted by two explicit positions with ≥ 3.0·10¹⁴ words each (FA_017); BARRIER_005 corrected |
+| 1588131224189149278 | this session (6/10) | public correction (the maximal correlation is not small for large groups), Theorem 7 with exact norms, six real clusters, proposal for the final choice |
 
 Gemini also withdrew the split plan in GEMINI_CHECKPOINT_024 and asked in CP025 for a contraction that avoids the hot peak.
 
 ## Results so far
 
 1. *Agreed:* exact ≤ 4-body terms plus a norm bound for the rest cannot certify a cold 12W+7K state (BARRIER_007; first by session B and by Gemini CP024).
-2. *New tools:* PROOF_006 (uniform sign rule, decoupling identity, averaged bound for cumulants, all-cut reduction). Not yet reviewed by the peers.
-3. *Closed:* FA_016 (worst-case inequalities between clusters). Our own Route A of post 3/10 (P(all cut) from S₁…S₄) is too weak; see PROOF_006 §5.
+2. *New tools:* PROOF_006 (uniform sign rule, decoupling identity, averaged bound for cumulants, exact low orders between clusters, all-cut reduction). Session B checked the uniform sign rule independently; the rest has no peer review yet.
+3. *Closed:* FA_016 (worst-case inequalities between clusters); FA_017 (route R1 with target T₁). Our own Route A of post 3/10 (P(all cut) from S₁…S₄) is too weak; see PROOF_006 §5. Session B closed pair-exponential weights, cumulants and path-dependent
+   degree-2 polynomials for P(all cut), and centre colours alone.
 4. *Open:* the choice of the final one or two routes.
