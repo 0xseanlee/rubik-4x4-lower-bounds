@@ -17,6 +17,9 @@ git clone https://github.com/0xseanlee/rubik-4x4-lower-bounds && cd rubik-4x4-lo
 sha256sum -c SHA256SUMS.txt
 git clone -b claude/laughing-noether-nt00ft CLAUDE_BACKUP_022_research.bundle rubik-4x4-lower-bounds
 tar xf CLAUDE_BACKUP_022_scratch.tar.xz        # scratch programs and tables (no token)
+git clone CLAUDE_BACKUP_022_formal.bundle rubik-4x4-formal-proofs        # complete history since backup 022
+# The formal bundles of the backups up to 021 were made from a shallow clone. "git clone" refuses them; this restores them:
+#   git init f && cd f && echo eb18c2f7d71d9fda61ce4fdb4153e63710993864 > .git/shallow && git fetch ../NAME.bundle '+refs/heads/*:refs/remotes/b/*'
 ```
 Then read, in this order: `CLAUDE.md`, `CURRENT_STATE.md`, `checkpoints/CLAUDE_CHECKPOINT_021.md`, `proofs/CLAUDE_PROOF_006_high_order_tools.md`, `proofs/CLAUDE_BARRIER_007_neglected_high_orders.md`,
 `failed-approaches/CLAUDE_FA_016_worst_case_cluster_inequalities.md`, `failed-approaches/CLAUDE_FA_017_symmetric_contact_free_targets.md`, `experiments/exp032_remainder_control/README.md`, `seminars/2026-12-28_discord_round2/README.md`, `checkpoints/CLAUDE_CHECKPOINT_019.md` (BTM), `OPEN_PROBLEMS.md`.
