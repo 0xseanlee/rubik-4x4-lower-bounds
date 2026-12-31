@@ -1,0 +1,219 @@
+Fri Dec 25 08:55:53 UTC 2026
+⚠ [3/34] Built Rubik4x4.CubeModel (8.7s)
+warning: Rubik4x4/CubeModel.lean:204:32: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [5/34] Built Rubik4x4.StabilizerData (750ms)
+✔ [7/34] Built Rubik4x4.Metrics (55s)
+✔ [9/34] Built Rubik4x4.FiberCard (22s)
+⚠ [11/34] Built Rubik4x4.LowerBound (36s)
+warning: Rubik4x4/LowerBound.lean:70:19: This simp argument is unused:
+  heq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:159:68: This simp argument is unused:
+  hjb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hj_gt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:167:90: This simp argument is unused:
+  hjb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show ¬j.val < b.val by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:176:36: This simp argument is unused:
+  show ¬j = i by intro h; subst h; omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hia]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:191:61: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hne_ab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:197:61: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hne_ab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:204:63: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:204:68: This simp argument is unused:
+  hib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hia]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:205:63: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show ¬a.val < i.val by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:213:65: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:213:70: This simp argument is unused:
+  hib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hia]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:214:65: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi_gta, hi_ltb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:219:65: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:219:70: This simp argument is unused:
+  hib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hia]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:220:65: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi_ltb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:296:20: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:298:18: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [13/34] Built Rubik4x4.PackedNat (2.4s)
+warning: Rubik4x4/PackedNat.lean:682:43: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Rubik4x4/PackedNat.lean:682:55: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [15/34] Built Rubik4x4.CornerQuotient (1.3s)
+✔ [17/34] Built Rubik4x4.Q5103Core (9.7s)
+✔ [19/34] Built Rubik4x4.FanoCore (7.4s)
+✔ [21/34] Built Rubik4x4.Q5103Ops0 (25s)
+✔ [23/34] Built Rubik4x4.Q5103Ops2 (27s)
+✔ [25/34] Built Rubik4x4.Q5103Ops1 (28s)
+✔ [27/34] Built Rubik4x4.SSTM33Ops0 (13s)
+✔ [29/34] Built Rubik4x4.SSTM33Ops2 (14s)
+✔ [31/34] Built Rubik4x4.SSTM33Ops1 (15s)
+⚠ [33/34] Built Rubik4x4.KernelSSTM33 (24s)
+warning: Rubik4x4/KernelSSTM33.lean:186:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Rubik4x4/KernelSSTM33.lean:208:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Build completed successfully (34 jobs).
+RSSWATCH: exit 0 maxrss 9810204 kB
+
+real	3m24.969s
+user	5m22.651s
+sys	0m15.745s
+Fri Dec 25 08:59:18 UTC 2026
+closure of the final theorems: 4900 constants, axioms [propext, Classical.choice, Quot.sound]
+exempt compiler auxiliaries (26): [Rubik4x4.evalWholeWord._unsafe_rec,
+ Rubik4x4.Perm.packAux._unsafe_rec,
+ Rubik4x4.Perm.pow._unsafe_rec,
+ Rubik4x4.evalMoves._unsafe_rec,
+ Rubik4x4.Metric.ctorIdx._impl,
+ Rubik4x4.evalCanWord._unsafe_rec,
+ Rubik4x4.IsCanonical._unsafe_rec,
+ Rubik4x4.Metric.ctorIdx,
+ Rubik4x4.wordCost._unsafe_rec,
+ Rubik4x4.revNegCanWord._unsafe_rec,
+ Rubik4x4.evalAncWord._unsafe_rec,
+ Rubik4x4.evenFyAux._unsafe_rec,
+ Rubik4x4.fact._unsafe_rec,
+ Rubik4x4.xorFin._unsafe_rec,
+ Rubik4x4.packOf._unsafe_rec,
+ Rubik4x4.dpEnd._unsafe_rec,
+ Rubik4x4.sumFin._unsafe_rec,
+ Rubik4x4.indexOfBlock.go._unsafe_rec,
+ Rubik4x4.dpAvail._unsafe_rec,
+ Rubik4x4.iterateN._unsafe_rec,
+ Rubik4x4.sumFinPrefix._unsafe_rec,
+ Rubik4x4.specMaskFastAux._unsafe_rec,
+ Rubik4x4.KernelSSTM33.evalCornerFastAux._unsafe_rec,
+ Rubik4x4.KernelSSTM33.bSafe._unsafe_rec,
+ Rubik4x4.KernelSSTM33.bLoop._unsafe_rec,
+ Rubik4x4.KernelSSTM33.runLoopGen._unsafe_rec]
+project modules and constants: [(Rubik4x4.CubeModel, 270),
+ (Rubik4x4.Metrics, 225),
+ (Rubik4x4.StabilizerData, 140),
+ (Rubik4x4.FiberCard, 222),
+ (Rubik4x4.LowerBound, 258),
+ (Rubik4x4.PackedNat, 284),
+ (Rubik4x4.CornerQuotient, 154),
+ (Rubik4x4.Q5103Core, 111),
+ (Rubik4x4.Q5103Ops0, 76),
+ (Rubik4x4.FanoCore, 154),
+ (Rubik4x4.SSTM33Ops0, 53),
+ (Rubik4x4.Q5103Ops1, 102),
+ (Rubik4x4.SSTM33Ops1, 69),
+ (Rubik4x4.Q5103Ops2, 102),
+ (Rubik4x4.SSTM33Ops2, 69),
+ (Rubik4x4.KernelSSTM33, 220)]
+project constants: 2509, of which theorems: 1735
+constants in the transitive closure: 5565
+axioms in the transitive closure: [propext, Classical.choice, Quot.sound]
+axiom audit passed
+Rubik4x4.lower_bound_SSTM_33 : ∃ s, Rubik4x4.Reachable s ∧ ¬Rubik4x4.SolvableIn Rubik4x4.Metric.SSTM 32 s
+'Rubik4x4.lower_bound_SSTM_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m21.578s
+user	0m0.986s
+sys	0m0.317s
+Fri Dec 25 08:59:39 UTC 2026

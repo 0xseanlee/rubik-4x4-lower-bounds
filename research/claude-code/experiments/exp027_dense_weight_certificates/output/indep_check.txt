@@ -1,0 +1,17 @@
+cw dd: independent residues {2147483647: 2136314116, 2147483629: 1428200759}, kdp integer agrees: True
+cw cc: independent residues {2147483647: 1706659652, 2147483629: 1625808719}, kdp integer agrees: True
+cw wc1: independent residues {2147483647: 1213946019, 2147483629: 1571674609}, kdp integer agrees: True
+cw wc2: independent residues {2147483647: 1213946019, 2147483629: 1571674609}, kdp integer agrees: True
+dd dd: independent residues {2147483647: 196047065, 2147483629: 680476238}, kdp integer agrees: True
+dd cc: independent residues {2147483647: 905161270, 2147483629: 364938758}, kdp integer agrees: True
+dd wc2: independent residues {2147483647: 841741080, 2147483629: 223730635}, kdp integer agrees: True
+cc cc: independent residues {2147483647: 195467078, 2147483629: 431873796}, kdp integer agrees: True
+cc wc1: independent residues {2147483647: 2038490614, 2147483629: 1401064745}, kdp integer agrees: True
+cc wc2: independent residues {2147483647: 2038490614, 2147483629: 1401064745}, kdp integer agrees: True
+wc1 wc1: independent residues {2147483647: 592715953, 2147483629: 1934544841}, kdp integer agrees: True
+wc2 wc2: independent residues {2147483647: 592715953, 2147483629: 1934544841}, kdp integer agrees: True
+INDEPDONE
+# run separately:
+cw cw: independent residues {2147483647: 847080885, 2147483629: 92240638}, kdp integer agrees: True
+dd wc1: independent residues {2147483647: 841741080, 2147483629: 223730635}, kdp integer agrees: True
+wc1 wc2: independent residues {2147483647: 201252411, 2147483629: 490079621}, kdp integer agrees: True

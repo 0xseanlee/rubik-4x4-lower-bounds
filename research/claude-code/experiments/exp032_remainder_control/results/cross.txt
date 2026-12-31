@@ -1,0 +1,25 @@
+wings 2,5,3 | corners 0,2: |Q_A| x |Q_B| = 12144 x 378 ; min r_A 0.9108, min r_B 0.9997, min r_AB 0.8216, home 2.112 vs 1.441*1.001
+   connected part: Hilbert-Schmidt norm 0.0671, largest maximal correlations [0.01623 0.01623 0.0146  0.01459] ; min and max of r_AB/(r_A r_B): 0.8744 1.5632
+   beta   8: E_w h_A = 0.98190, E_w h_B = 1.00000, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = +3.18e-08 ; trivial Cauchy-Schwarz bound 4.72e-04
+   beta  32: E_w h_A = 0.96395, E_w h_B = 1.00000, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = -5.12e-07 ; trivial Cauchy-Schwarz bound 6.37e-03
+   beta 128: E_w h_A = 0.92591, E_w h_B = 1.00000, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = -2.51e-05 ; trivial Cauchy-Schwarz bound 1.47e-01
+wings 6,8,4,2 | corner 1: |Q_A| x |Q_B| = 255024 x 21 ; min r_A 0.8652, min r_B 0.9999, min r_AB 0.7881, home 2.395 vs 1.709*1.000
+   connected part: Hilbert-Schmidt norm 0.0661, largest maximal correlations [0.01955 0.01954 0.0177  0.01749] ; min and max of r_AB/(r_A r_B): 0.8863 1.4947
+   beta   8: E_w h_A = 0.97314, E_w h_B = 1.00000, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = -3.05e-08 ; trivial Cauchy-Schwarz bound 3.60e-04
+   beta  32: E_w h_A = 0.94756, E_w h_B = 1.00000, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = -1.50e-06 ; trivial Cauchy-Schwarz bound 5.20e-03
+   beta 128: E_w h_A = 0.88747, E_w h_B = 1.00000, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = -4.23e-05 ; trivial Cauchy-Schwarz bound 3.61e-01
+wings 12,18,8 | corner 3: |Q_A| x |Q_B| = 12144 x 21 ; min r_A 0.9011, min r_B 0.9999, min r_AB 0.8259, home 2.006 vs 1.448*1.000
+   connected part: Hilbert-Schmidt norm 0.0659, largest maximal correlations [0.01953 0.01953 0.01768 0.01747] ; min and max of r_AB/(r_A r_B): 0.8890 1.4677
+   beta   8: E_w h_A = 0.98219, E_w h_B = 1.00000, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = -3.63e-08 ; trivial Cauchy-Schwarz bound 2.89e-04
+   beta  32: E_w h_A = 0.96451, E_w h_B = 1.00000, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = -1.80e-06 ; trivial Cauchy-Schwarz bound 4.00e-03
+   beta 128: E_w h_A = 0.91993, E_w h_B = 1.00000, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = -3.42e-05 ; trivial Cauchy-Schwarz bound 1.55e-01
+wings 0,1,2 | labelled centre slots 0,6: |Q_A| x |Q_B| = 12144 x 552 ; min r_A 0.8755, min r_B 0.9692, min r_AB 0.8067, home 5.224 vs 1.686*1.018
+   connected part: Hilbert-Schmidt norm 0.0841, largest maximal correlations [0.02224 0.02105 0.01995 0.01822] ; min and max of r_AB/(r_A r_B): 0.8563 3.2190
+   beta   8: E_w h_A = 0.97331, E_w h_B = 0.99855, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = +4.22e-05 ; trivial Cauchy-Schwarz bound 4.33e-02
+   beta  32: E_w h_A = 0.94818, E_w h_B = 0.99348, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = +3.20e-04 ; trivial Cauchy-Schwarz bound 7.11e-01
+   beta 128: E_w h_A = 0.88978, E_w h_B = 0.97725, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = +2.76e-03 ; trivial Cauchy-Schwarz bound 4.33e+01
+wings 0,2,1,4 | labelled centre slot 0: |Q_A| x |Q_B| = 255024 x 24 ; min r_A 0.8576, min r_B 0.9993, min r_AB 0.8157, home 4.783 vs 2.014*1.002
+   connected part: Hilbert-Schmidt norm 0.0695, largest maximal correlations [0.02083 0.01846 0.01769 0.01577] ; min and max of r_AB/(r_A r_B): 0.8854 2.7189
+   beta   8: E_w h_A = 0.96592, E_w h_B = 1.00000, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = +1.31e-05 ; trivial Cauchy-Schwarz bound 1.48e-03
+   beta  32: E_w h_A = 0.93710, E_w h_B = 0.99999, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = +1.31e-04 ; trivial Cauchy-Schwarz bound 2.04e-02
+   beta 128: E_w h_A = 0.87472, E_w h_B = 0.99998, E_w[h_A h_B]/(E_w h_A E_w h_B) - 1 = +1.35e-03 ; trivial Cauchy-Schwarz bound 1.40e+00

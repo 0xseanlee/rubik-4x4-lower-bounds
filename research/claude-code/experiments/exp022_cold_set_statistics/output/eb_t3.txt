@@ -1,0 +1,3 @@
+means 2.7671666264819997e-06 6.6120180846200005e-06 D -1.622456020937271e-07
+two-sample union, rigorous p <= 1.60e-02
+paired, rigorous p <= 7.86e-04

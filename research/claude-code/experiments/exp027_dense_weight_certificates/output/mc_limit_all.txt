@@ -1,0 +1,10 @@
+samples 1.04e+10; threshold 0.4430
+weights (14, 12, 4, 5) [(0, 'density 1.59e-06 ratio 0.5446'), (4, 'density 7.27e-06 ratio 0.5345'), (8, 'density 3.14e-05 ratio 0.5425'), (12, 'density 1.58e-04 ratio 0.5513'), (16, 'density 6.71e-04 ratio 0.5637'), (20, 'density 2.25e-03 ratio 0.5768'), (25, 'density 6.27e-03 ratio 0.5913'), (30, 'density 1.49e-02 ratio 0.6071'), (35, 'density 3.10e-02 ratio 0.6246'), (40, 'density 5.78e-02 ratio 0.6436'), (50, 'density 1.53e-01 ratio 0.6860'), (60, 'density 3.05e-01 ratio 0.7331')]
+weights (14, 13, 4, 4) [(0, 'density 1.59e-06 ratio 0.5446'), (4, 'density 2.17e-05 ratio 0.5428'), (8, 'density 1.46e-04 ratio 0.5512'), (12, 'density 6.57e-04 ratio 0.5634'), (16, 'density 2.21e-03 ratio 0.5761'), (20, 'density 5.99e-03 ratio 0.5894'), (25, 'density 1.39e-02 ratio 0.6039'), (30, 'density 2.93e-02 ratio 0.6223'), (35, 'density 5.35e-02 ratio 0.6399'), (40, 'density 1.16e-01 ratio 0.6673'), (50, 'density 2.60e-01 ratio 0.7180'), (60, 'density 4.40e-01 ratio 0.7678')]
+coldest cells (n_cw,n_dd,n_cc,n_wc): [((0, 0, 1, 0), np.float64(0.5317), '+-0.0037', 59115), ((0, 0, 2, 0), np.float64(0.5417), '+-0.0029', 100847), ((0, 0, 0, 0), np.float64(0.5446), '+-0.0071', 16519), ((0, 0, 1, 1), np.float64(0.5468), '+-0.0013', 531909), ((0, 0, 0, 1), np.float64(0.547), '+-0.0024', 150182), ((0, 0, 3, 0), np.float64(0.5498), '+-0.0028', 110458), ((0, 0, 2, 1), np.float64(0.5542), '+-0.0010', 909396), ((0, 0, 0, 2), np.float64(0.5589), '+-0.0011', 664933), ((0, 0, 1, 2), np.float64(0.5617), '+-0.0006', 2357355), ((0, 0, 3, 1), np.float64(0.5643), '+-0.0009', 997324), ((0, 0, 4, 0), np.float64(0.5649), '+-0.0032', 87243), ((0, 0, 2, 2), np.float64(0.5702), '+-0.0005', 4035502)]
+mass outside the LP box: words 1.0e-05 uniform 1.3e-08
+K=2 monomials 15 best ratio 0.8106  rho*ratio 1.8296
+K=3 monomials 35 best ratio 0.7999  rho*ratio 1.8055
+K=4 monomials 70 best ratio 0.7241  rho*ratio 1.6343
+K=5 monomials 126 best ratio 0.7163  rho*ratio 1.6168
+K=6 monomials 210 best ratio 0.6734  rho*ratio 1.5198

@@ -1,0 +1,14 @@
+wings 6,8,4,2 (0..3) | corners 0,1
+  wings (0, 1)        | 2 others: rho 0.01533 ; beyond one piece there and 1 piece here: rho 0.000045 HS 0.00034
+  wings (2, 3)        | 2 others: rho 0.01532 ; beyond one piece there and 1 piece here: rho 0.000042 HS 0.00031
+  wings (0, 2)        | 2 others: rho 0.01952 ; beyond one piece there and 1 piece here: rho 0.000018 HS 0.00012
+  wings (0, 1, 2)     | 2 others: rho 0.01953 ; beyond one piece there and 1 piece here: rho 0.000054 HS 0.00048 ; beyond one piece there and 2 pieces here: rho 0.000001 HS 0.00001
+  wings (1, 2, 3)     | 2 others: rho 0.01535 ; beyond one piece there and 1 piece here: rho 0.000049 HS 0.00044 ; beyond one piece there and 2 pieces here: rho 0.000002 HS 0.00002
+  wings (0, 1, 2, 3)  | 2 others: rho 0.01955 ; beyond one piece there and 1 piece here: rho 0.000068 HS 0.00066 ; beyond one piece there and 2 pieces here: rho 0.000003 HS 0.00003
+wings 0,1,2,4 (0..3) | labelled centre slots 0,1 (diagnostic only)
+  wings (0, 1)        | 2 others: rho 0.02237 ; beyond one piece there and 1 piece here: rho 0.022341 HS 0.03154
+  wings (2, 3)        | 2 others: rho 0.01522 ; beyond one piece there and 1 piece here: rho 0.005596 HS 0.00670
+  wings (0, 2)        | 2 others: rho 0.02084 ; beyond one piece there and 1 piece here: rho 0.000883 HS 0.00145
+  wings (0, 1, 2)     | 2 others: rho 0.02247 ; beyond one piece there and 1 piece here: rho 0.022346 HS 0.03205 ; beyond one piece there and 2 pieces here: rho 0.001373 HS 0.00503
+  wings (1, 2, 3)     | 2 others: rho 0.01566 ; beyond one piece there and 1 piece here: rho 0.005701 HS 0.00741 ; beyond one piece there and 2 pieces here: rho 0.000075 HS 0.00027
+  wings (0, 1, 2, 3)  | 2 others: rho 0.02319 ; beyond one piece there and 1 piece here: rho 0.023092 HS 0.03282 ; beyond one piece there and 2 pieces here: rho 0.002274 HS 0.00562

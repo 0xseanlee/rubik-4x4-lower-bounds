@@ -1,0 +1,10 @@
+lab_w6_w8_w4_w2_k1_35.bin s = 0.000 : best net gain per five-piece cluster 0.2372 at beta 512 ; six clusters: ratio 0.241
+lab_w6_w8_w4_w2_k1_35.bin s = 0.005 : best net gain per five-piece cluster 0.1716 at beta 197 ; six clusters: ratio 0.357
+lab_w6_w8_w4_w2_k1_35.bin s = 0.010 : best net gain per five-piece cluster 0.1235 at beta 99 ; six clusters: ratio 0.477
+lab_w6_w8_w4_w2_k1_35.bin s = 0.020 : best net gain per five-piece cluster 0.0794 at beta 49 ; six clusters: ratio 0.621
+lab_w6_w8_w4_w2_k1_35.bin s = 0.043 : best net gain per five-piece cluster 0.0512 at beta 23 ; six clusters: ratio 0.736
+lab_w2_w5_w3_k0_k2_35.bin s = 0.000 : best net gain per five-piece cluster 0.1912 at beta 512 ; six clusters: ratio 0.318
+lab_w2_w5_w3_k0_k2_35.bin s = 0.005 : best net gain per five-piece cluster 0.1475 at beta 197 ; six clusters: ratio 0.413
+lab_w2_w5_w3_k0_k2_35.bin s = 0.010 : best net gain per five-piece cluster 0.1109 at beta 99 ; six clusters: ratio 0.514
+lab_w2_w5_w3_k0_k2_35.bin s = 0.020 : best net gain per five-piece cluster 0.0696 at beta 49 ; six clusters: ratio 0.659
+lab_w2_w5_w3_k0_k2_35.bin s = 0.043 : best net gain per five-piece cluster 0.0432 at beta 23 ; six clusters: ratio 0.772

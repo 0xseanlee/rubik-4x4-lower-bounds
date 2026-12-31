@@ -1,0 +1,5 @@
+21a22,25
+> 
+> # Added for the comparator run only: the challenge module.
+> [[lean_lib]]
+> name = "Challenge"

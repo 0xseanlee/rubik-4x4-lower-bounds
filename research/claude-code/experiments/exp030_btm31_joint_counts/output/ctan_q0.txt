@@ -1,0 +1,8 @@
+state 310237 N 16000000
+wing singles: chi2 total 0.0302 (noise 0.0000), min/max density 0.946 1.133
+centre colour singles: min/max density 0.999 1.002, rms 0.0005
+sum over wings of min log density -1.169
+best wing permutation by singles: log ratio -1.155
+best centre colouring by singles: log ratio -0.019
+wing-wing pair residual chi2 0.0253 (noise 0.0095)
+wing-centre residual (colour cells) 0.0002 (noise 0.0043)

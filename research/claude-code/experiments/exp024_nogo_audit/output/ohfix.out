@@ -1,0 +1,2 @@
+wing maps 4 parities [0, 0, 0, 0] | centre colourings 2 | corner sticker maps (rigid?) [(((0, 0, 0), (0, 0)), True), (((0, 3, 3), (0, 0)), False), (((3, 0, 0), (0, 3)), False), (((3, 3, 3), (0, 3)), False)]
+|Fix(O_h)| = 8

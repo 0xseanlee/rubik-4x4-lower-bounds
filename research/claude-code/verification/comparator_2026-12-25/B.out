@@ -1,0 +1,209 @@
+Resolving dependencies
+Building Challenge
+⚠ [3/5] Built Challenge (678ms)
+warning: Challenge.lean:99:8: declaration uses `sorry`
+Build completed successfully (5 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PhysicalCube.lower_bound_38, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building PhysicalCube.Proof
+✔ [4/31] Built PhysicalCube.Statement (301ms)
+⚠ [6/31] Built Rubik4x4.CubeModel (9.2s)
+warning: Rubik4x4/CubeModel.lean:204:32: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8/31] Built Rubik4x4.StabilizerData (859ms)
+✔ [10/31] Built Rubik4x4.Metrics (58s)
+✔ [12/31] Built Rubik4x4.FiberCard (29s)
+⚠ [14/31] Built Rubik4x4.LowerBound (45s)
+warning: Rubik4x4/LowerBound.lean:70:19: This simp argument is unused:
+  heq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:159:68: This simp argument is unused:
+  hjb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hj_gt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:167:90: This simp argument is unused:
+  hjb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show ¬j.val < b.val by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:176:36: This simp argument is unused:
+  show ¬j = i by intro h; subst h; omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hia]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:191:61: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hne_ab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:197:61: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hne_ab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:204:63: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:204:68: This simp argument is unused:
+  hib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hia]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:205:63: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show ¬a.val < i.val by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:213:65: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:213:70: This simp argument is unused:
+  hib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hia]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:214:65: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi_gta, hi_ltb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:219:65: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:219:70: This simp argument is unused:
+  hib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hia]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:220:65: This simp argument is unused:
+  hia
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi_ltb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:296:20: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Rubik4x4/LowerBound.lean:298:18: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [16/31] Built Rubik4x4.PackedNat (2.6s)
+warning: Rubik4x4/PackedNat.lean:682:43: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Rubik4x4/PackedNat.lean:682:55: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [18/31] Built Rubik4x4.CornerQuotient (1.6s)
+✔ [20/31] Built Rubik4x4.Q5103Core (10s)
+✔ [22/31] Built Rubik4x4.Q5103Ops0 (25s)
+✔ [24/31] Built Rubik4x4.Q5103Ops2 (28s)
+✔ [26/31] Built Rubik4x4.Q5103Ops1 (29s)
+✔ [28/31] Built Rubik4x4.KernelSSQTM38 (11s)
+✔ [30/31] Built PhysicalCube.Proof (19s)
+Build completed successfully (31 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PhysicalCube.lower_bound_38, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from PhysicalCube.Proof
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.twStep2_f_eq._proof_1_1: lean4lean took 2411
+[anonymous]:thmDecl Rubik4x4.evenStep_ab._proof_1_1: lean4lean took 8779
+[anonymous]:thmDecl Rubik4x4.ssqtmPar_layerTurn._proof_1_1: lean4lean took 2300
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.op_2_0_hspec._proof_1_1: lean4lean took 1242
+[anonymous]:thmDecl Rubik4x4.wholeTurn_conj_move_all._proof_1_2: lean4lean took 13573
+[anonymous]:thmDecl Rubik4x4.wholeTurn_conj_move_all._proof_1_1: lean4lean took 34773
+[anonymous]:thmDecl Rubik4x4.wholeTurn_conj_move_all._proof_1_3: lean4lean took 9417
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.op_1_0_hspec._proof_1_1: lean4lean took 1380
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.op_1_1_hspec._proof_1_1: lean4lean took 1385
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.op_1_2_hspec._proof_1_1: lean4lean took 1398
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.twStep1_f_eq._proof_1_1: lean4lean took 2750
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.op_0_1_hspec._proof_1_1: lean4lean took 1869
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.op_0_0_hspec._proof_1_1: lean4lean took 1385
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.twStep0_f_eq._proof_1_1: lean4lean took 2383
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.op_0_2_hspec._proof_1_1: lean4lean took 1409
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.op_2_1_hspec._proof_1_1: lean4lean took 1411
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.op_2_2_hspec._proof_1_1: lean4lean took 1407
+[anonymous]:thmDecl Rubik4x4.rotations_closed_wholeTurn._proof_1_1: lean4lean took 3174
+[anonymous]:thmDecl Rubik4x4.layerTurn_comm_same_axis._proof_1_1: lean4lean took 1416
+[anonymous]:thmDecl Rubik4x4.color_triple_inj._proof_1_1: lean4lean took 3304
+[anonymous]:thmDecl Rubik4x4.invPar24_cyc3._proof_1_1: lean4lean took 2274
+[anonymous]:thmDecl Rubik4x4.invPar24_inA24Gen._proof_1_2: lean4lean took 1431
+[anonymous]:thmDecl Rubik4x4.invPar24_inA24Gen._proof_1_1: lean4lean took 2634
+[anonymous]:thmDecl Rubik4x4.wing3Perm_spec._proof_1_1: lean4lean took 6442
+[anonymous]:thmDecl Rubik4x4.cent3Perm_spec._proof_1_1: lean4lean took 5629
+[anonymous]:thmDecl Rubik4x4.movePerm_factor_all._proof_1_1: lean4lean took 38125
+[anonymous]:thmDecl Rubik4x4.blockDist_tri._proof_1_1: lean4lean took 1919
+[anonymous]:thmDecl Rubik4x4.lower_bound_anchored_ssqtm: lean4lean took 504369
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.invStepTw5103_left._proof_1_1: lean4lean took 11431
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.proj5103_comp_gen._proof_1_2: lean4lean took 1102
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.targetVal5103_eq._proof_1_1: lean4lean took 3435
+[anonymous]:thmDecl Rubik4x4.KernelSSQTM38.dpEvenTotal_qStar_eq: lean4lean took 6912
+[anonymous]:thmDecl PhysicalCube.whole_faces._proof_1_1: lean4lean took 8707
+[anonymous]:thmDecl PhysicalCube.corners_force._proof_1_1: lean4lean took 8982
+[anonymous]:thmDecl PhysicalCube.quarter_as_move._proof_1_1: lean4lean took 1054
+[anonymous]:thmDecl PhysicalCube.turn_geom._proof_1_1: lean4lean took 2979
+[anonymous]:thmDecl PhysicalCube.toMove_perm._proof_1_1: lean4lean took 3926
+checked 4665 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: accepted 4668 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: accepted 4668 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

@@ -1,0 +1,5 @@
+wing stickers split in two orbits of 24: ok
+every single-layer quarter flips sign(corners)*sign(wings), and sign(centres)=sign(corners): ok
+SSTM moves 12 budget 32 min words/population per tracked corner ['1.24117', '1.24117', '1.27287', '1.30913', '1.32797', '1.32797', '1.33047']
+BTM moves 18 budget 29 min words/population per tracked corner ['1.00952', '1.00952', '1.04517', '1.08132', '1.10063', '1.10063', '1.10441']
+OBTM moves 9 budget 35 min words/population per tracked corner ['2.25569', '2.25569', '2.25603', '2.25599', '2.25602', '2.25602', '2.25602']

@@ -1,0 +1,10 @@
+max rel. deviation of sum over slots from corner DP: 2.64e-07
+min over (h,s): 16.853504 words/position at h=1061095 s=2 (corner-only ratio of h: 17.843812)
+at q*=310237: min over s 17.091270 (slot 2); densities: 1.109 0.983 0.958 0.960 0.990 0.974 1.030 0.994 0.966 0.996 0.992 1.020 1.000 1.046 0.993 1.016 1.012 0.981 0.988 0.964 1.045 0.994 0.999 0.987
+rank 0: 16.8535
+rank 1: 16.8535
+rank 10: 16.9102
+rank 100: 17.1451
+rank 1000: 17.8407
+rank 10000: 19.4871
+rank 100000: 22.2037

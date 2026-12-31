@@ -1,0 +1,25 @@
+tables: group 2^24 slots (est 5303422), visible 2^24 slots
+metric OBTM  per-axis cost rows: s1=9 s2=27 s3=27
+w A_w cand_w g_w red_w minred_w vis_w | g_w/g_{w-1} A_w/A_{w-1} g_w/A_w
+1 27 27 27 0 0 27 | 27.000000 27.000000 1.000000   minred by length:
+2 567 567 567 0 0 567 | 21.000000 21.000000 1.000000   minred by length:
+3 11745 11745 11742 3 3 11742 | 20.708995 20.714286 0.999745   minred by length: L3:3
+4 243486 243432 243152 280 226 243152 | 20.707886 20.731034 0.998628   minred by length: L2:3 L3:12 L4:211
+5 5047596 5041422 5027471 13951 9305 5026667 | 20.676248 20.730539 0.996013   minred by length: L3:366 L4:3327 L5:5612
+alternating growth lambda = 20.730510
+
+== AUDIT of the exact tests: test radius Wt=3, truth tables to weight 5 (seed 11)
+weight 4 (y = p.s): 243432 candidates, tested 243432 (all); truth: least 243152, visibly least 243152, minimal reducible 226
+  mismatches: least 0, visibly least 0, minimal reducible 0
+  least-test paths: least 243152 | direct 21 | left peel 259 | right peel 0 | both ends 0
+  visible-test paths (on truly least y): visibly least 243152 | direct 0 | one right peel 0 | two right peels 0
+  exhaustive count check: least candidates 243152 vs g_4 = 243152 (difference = least words of length <= 2, not candidates)
+weight 5 (y = a.m.c): 5037876 candidates, tested 300000 (uniform sample); truth: least 298898, visibly least 298844, minimal reducible 522
+  mismatches: least 0, visibly least 0, minimal reducible 0
+  least-test paths: least 298898 | direct 37 | left peel 364 | right peel 183 | both ends 518
+  visible-test paths (on truly least y): visibly least 298844 | direct 0 | one right peel 10 | two right peels 44
+consistency checks performed: 5311428 (corner and wing sticker assignments are functions of the key)
+
+real	8m6.877s
+user	14m9.769s
+sys	0m0.421s

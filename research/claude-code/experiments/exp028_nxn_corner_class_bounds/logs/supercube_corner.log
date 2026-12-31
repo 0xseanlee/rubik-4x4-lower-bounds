@@ -1,0 +1,9 @@
+BTM super D 34 r 1.327587847256372 f 0.436665 r*f 0.5797111473222037
+SSTM super D 38 r 7.479994334440116 f 0.542228 r*f 4.055862367974796
+BQTM super D 38 r 3.3716387752820722 f 0.415515 r*f 1.4009664857113304
+OBTM super D 41 all words: r 1.87489 corner min/avg 0.999234 r*f 1.87345
+    OBTM4 d=41 avg(log10 scaled words)=0.141506 min/avg=0.999234 at 1458 | words with length = d mod 2: total 0.953982, min/avg 0.999245 at 1458 | corner parity classes: even share 0.500000 min/avg 0.999311 at 5103, odd share 0.500000 min/avg 0.999234 at 1458
+OBTM super D 40 all words: r 0.09044 corner min/avg 0.99899 r*f 0.09035
+    OBTM4 d=40 avg(log10 scaled words)=0.141506 min/avg=0.998990 at 1458 | words with length = d mod 2: total 0.953982, min/avg 0.999005 at 1458 | corner parity classes: even share 0.500000 min/avg 0.999090 at 5103, odd share 0.500000 min/avg 0.998990 at 1458
+SSQTM super D 43 all words: r 6.30377 corner min/avg 0.52746 r*f 3.32498
+    SSQTM4 d=43 avg(log10 scaled words)=0.141821 min/avg=0.527460 at 179782 | words with length = d mod 2: total 0.948767, min/avg 0.528795 at 179782 | corner parity classes: even share 0.500000 min/avg 0.558402 at 736321, odd share 0.500000 min/avg 0.527460 at 179782

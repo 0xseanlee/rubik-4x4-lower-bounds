@@ -1,0 +1,9 @@
+states 3674160
+sigma-fixed corner states 162
+D=20 words 6.5811e+15 mean/state 1.7912e+09 | min over 162 sigma-fixed q: 1745431068  max 2805984589  min/(3|T_q|) = 4.789e-06
+D=25 words 5.1175e+19 mean/state 1.3928e+13 | min over 162 sigma-fixed q: 13873240961556  max 14913500408329  min/(3|T_q|) = 0.03806
+D=26 words 3.0705e+20 mean/state 8.3569e+13 | min over 162 sigma-fixed q: 83341979981148  max 87491895303835  min/(3|T_q|) = 0.2287
+D=27 words 1.8423e+21 mean/state 5.0142e+14 | min over 162 sigma-fixed q: 500475866160684  max 517057280209207  min/(3|T_q|) = 1.373
+D=28 words 1.1054e+22 mean/state 3.0085e+15 | min over 162 sigma-fixed q: 3004608366539784  max 3070925779050949  min/(3|T_q|) = 8.243
+D=30 words 3.9793e+23 mean/state 1.0831e+17 | min over 162 sigma-fixed q: 108239437387602348  max 109303781716126903  min/(3|T_q|) = 297
+D=35 words 3.0943e+27 mean/state 8.4219e+20 | min over 162 sigma-fixed q: 842106562627745969280  max 843220070143449687823  min/(3|T_q|) = 2.31e+06

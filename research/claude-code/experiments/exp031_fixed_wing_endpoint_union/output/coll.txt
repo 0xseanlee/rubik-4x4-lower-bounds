@@ -1,0 +1,22 @@
+12000000 samples at state 310237 in 24s
+k=2 cells 552 expected 1.304e+11 ratio-1 = +0.00272 +- 0.00000
+k=2 cells 552 expected 1.304e+11 ratio-1 = +0.00270 +- 0.00000
+k=2 cells 552 expected 1.304e+11 ratio-1 = +0.00268 +- 0.00000
+k=3 cells 1.21e+04 expected 5.929e+09 ratio-1 = +0.00387 +- 0.00001
+k=3 cells 1.21e+04 expected 5.929e+09 ratio-1 = +0.00353 +- 0.00001
+k=3 cells 1.21e+04 expected 5.929e+09 ratio-1 = +0.00395 +- 0.00001
+k=4 cells 2.55e+05 expected 2.823e+08 ratio-1 = +0.00515 +- 0.00006
+k=4 cells 2.55e+05 expected 2.823e+08 ratio-1 = +0.00662 +- 0.00006
+k=4 cells 2.55e+05 expected 2.823e+08 ratio-1 = +0.00532 +- 0.00006
+k=5 cells 5.1e+06 expected 1.412e+07 ratio-1 = +0.00774 +- 0.00027
+k=5 cells 5.1e+06 expected 1.412e+07 ratio-1 = +0.00627 +- 0.00027
+k=5 cells 5.1e+06 expected 1.412e+07 ratio-1 = +0.00616 +- 0.00027
+k=6 cells 9.69e+07 expected 7.43e+05 ratio-1 = +0.01018 +- 0.00116
+k=6 cells 9.69e+07 expected 7.43e+05 ratio-1 = +0.00844 +- 0.00116
+k=6 cells 9.69e+07 expected 7.43e+05 ratio-1 = +0.00855 +- 0.00116
+k=7 cells 1.74e+09 expected 4.128e+04 ratio-1 = +0.00570 +- 0.00492
+k=7 cells 1.74e+09 expected 4.128e+04 ratio-1 = +0.02103 +- 0.00492
+k=7 cells 1.74e+09 expected 4.128e+04 ratio-1 = +0.00861 +- 0.00492
+k=8 cells 2.97e+10 expected 2428 ratio-1 = -0.00453 +- 0.02029
+k=8 cells 2.97e+10 expected 2428 ratio-1 = +0.00660 +- 0.02029
+k=8 cells 2.97e+10 expected 2428 ratio-1 = +0.02307 +- 0.02029

@@ -1,0 +1,13 @@
+coldest densities: [0.7935, 0.7935, 0.835, 0.7935, 0.835, 0.835] product 0.2908
+same distribution within the classes {c0,c1,c3} and {c2,c4,c5}: largest relative difference of the sorted densities 3.5e-07
+s = 0.0000: ratio 0.2925  (beta [512, 512], sum of KL 80.0 nats)
+s = 0.0005: ratio 0.3047  (beta [512, 512], sum of KL 80.0 nats)
+s = 0.0010: ratio 0.3173  (beta [512, 512], sum of KL 80.0 nats)
+s = 0.0020: ratio 0.3440  (beta [512, 512], sum of KL 80.0 nats)
+s = 0.0030: ratio 0.3719  (beta [332, 332], sum of KL 74.1 nats)
+s = 0.0040: ratio 0.3996  (beta [256, 256], sum of KL 68.3 nats)
+s = 0.0050: ratio 0.4264  (beta [197, 197], sum of KL 60.9 nats)
+s = 0.0055: ratio 0.4395  (beta [181, 181], sum of KL 58.0 nats)
+s = 0.0075: ratio 0.4885  (beta [128, 128], sum of KL 45.1 nats)
+s = 0.0100: ratio 0.5410  (beta [99, 99], sum of KL 34.5 nats)
+s = 0.0200: ratio 0.6673  (beta [49, 49], sum of KL 11.4 nats)

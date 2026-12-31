@@ -1,0 +1,4 @@
+== 4x4 BTM d=30, qdp (EXP_016 program), corner frame
+STATS chi2 3.042515e-02  logdens mean -0.01386 sd 0.16302  min -0.25184  q1e-4 -0.25184 q1e-2 -0.21446 median -0.05594 max 0.68900  gauss_pred_min -0.68699
+abcdefghxxxxxxxxxxxxxxxxxxxxxxxxAAAAAAAAAAAAAAAAAAAAAAAA d=30 anchor 000 reached 5040/40320 words/N 59.255380 (sum check -1.887e-15) min/mean 0.777371  BOUND RATIO min*reach/N 46.063436
+aaaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxAAAABBBBBBBBBBBBBBBBBBBB d=30 anchor 000 reached 10626/10626 words/N 59.255380 (sum check 4.219e-15) min/mean 0.979753  BOUND RATIO min*reach/N 58.055640

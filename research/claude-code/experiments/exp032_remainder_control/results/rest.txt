@@ -1,0 +1,16 @@
+wings 2,5,3 | corners 0,2 | one-piece dimensions 70 41
+  full K: HS 0.0671 top [0.01623 0.01623 0.0146 ]
+  one-piece functions of A removed: HS 0.0034 top [0.00075 0.00073 0.0007 ]
+  one-piece functions of B removed: HS 0.0024 top [0.00032 0.0003  0.0003 ]
+  removed on both sides (>=2,>=2): HS 0.0024 top [0.00032 0.0003  0.0003 ]
+   beta   8: relative error of the product +3.182e-08 ; its (>=2,>=2) part +2.715e-08 ; bound rho*|x2||y2| = 5.97e-08 (with full rho: 7.67e-06)
+   beta  32: relative error of the product -5.120e-07 ; its (>=2,>=2) part +2.279e-07 ; bound rho*|x2||y2| = 6.43e-07 (with full rho: 1.03e-04)
+   beta 128: relative error of the product -2.515e-05 ; its (>=2,>=2) part +1.350e-06 ; bound rho*|x2||y2| = 2.40e-05 (with full rho: 2.38e-03)
+wings 0,1,2 | labelled centre slots 0,6 | one-piece dimensions 70 47
+  full K: HS 0.0841 top [0.02224 0.02105 0.01995]
+  one-piece functions of A removed: HS 0.0212 top [0.01444 0.00464 0.00429]
+  one-piece functions of B removed: HS 0.0042 top [0.00157 0.00074 0.00047]
+  removed on both sides (>=2,>=2): HS 0.0037 top [0.00154 0.00065 0.00042]
+   beta   8: relative error of the product +4.216e-05 ; its (>=2,>=2) part +2.894e-05 ; bound rho*|x2||y2| = 3.67e-05 (with full rho: 9.64e-04)
+   beta  32: relative error of the product +3.198e-04 ; its (>=2,>=2) part +1.803e-04 ; bound rho*|x2||y2| = 6.50e-04 (with full rho: 1.58e-02)
+   beta 128: relative error of the product +2.757e-03 ; its (>=2,>=2) part +1.025e-03 ; bound rho*|x2||y2| = 6.51e-02 (with full rho: 9.63e-01)

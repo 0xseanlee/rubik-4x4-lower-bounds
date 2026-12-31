@@ -1,0 +1,4 @@
+  w6,w8 | w4,w2 words          full rho 0.09467 | one side restricted 0.00481 | (2,2) restricted: [0.00477 0.00472 0.00465 0.00461], HS 0.06870
+  w6,w4 | w8,w2 words          full rho 0.09700 | one side restricted 0.00514 | (2,2) restricted: [0.0049  0.00485 0.00483 0.00483], HS 0.06946
+  w6,w2 | w8,w4 words          full rho 0.09681 | one side restricted 0.00513 | (2,2) restricted: [0.00487 0.00483 0.00481 0.0048 ], HS 0.06945
+  uniform law, any wings       full rho 0.09091 | one side restricted 0.00433 | (2,2) restricted: [0.00433 0.00433 0.00433 0.00433], HS 0.06872

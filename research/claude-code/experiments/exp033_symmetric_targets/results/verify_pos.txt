@@ -1,0 +1,10 @@
+sigma-fixed element of J: cost 0 words by cost {0: 1} example ()
+sigma-fixed element of J: cost 4 words by cost {4: 3} example ((0, 2), (1, 2), (2, 2), (0, 2))
+sigma-fixed element of J: cost 4 words by cost {4: 3} example ((0, 2), (2, 2), (1, 2), (0, 2))
+sigma-fixed element of J: cost 5 words by cost {5: 3} example ((0, 1), (1, 1), (0, 2), (2, 1), (0, 1))
+sigma-fixed element of J: cost 5 words by cost {5: 3} example ((0, 3), (2, 3), (0, 2), (1, 3), (0, 3))
+position 41,2 | J-parts and pons fixed by sigma: yes | coloured position sigma-fixed: True | contact-free: True | same colouring as the C++ program: True
+  colouring 034532145430412345031432305423412501543010520345012530545210450341231052321425012341521014320125
+position 52,1 | J-parts and pons fixed by sigma: yes | coloured position sigma-fixed: True | contact-free: True | same colouring as the C++ program: True
+  colouring 053254212154320521543205053254212154104343105421431054212154104343103205053210430532104343103205
+pons asinorum alone contact-free: False  solved contact-free: False

@@ -1,0 +1,36 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names": ["PhysicalCube.lower_bound_38"],
+   "solution_module": "PhysicalCube.Proof",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [4/31] Built PhysicalCube.Statement (285ms)\n⚠ [6/31] Built Rubik4x4.CubeModel (10s)\nwarning: Rubik4x4/CubeModel.lean:204:32: Variable name `hp` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hp\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n✔ [8/31] Built Rubik4x4.StabilizerData (829ms)\n✔ [10/31] Built Rubik4x4.Metrics (66s)\n✔ [12/31] Built Rubik4x4.FiberCard (28s)\n⚠ [14/31] Built Rubik4x4.LowerBound (46s)\nwarning: Rubik4x4/LowerBound.lean:70:19: This simp argument is unused:\n  heq\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:159:68: This simp argument is unused:\n  hjb\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hj_gt]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:167:90: This simp argument is unused:\n  hjb\n\nHint: Omit it from the simp argument list.\n  [apply] simp [show ¬j.val < b.val by omega]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:176:36: This simp argument is unused:\n  show ¬j = i by intro h; subst h; omega\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hia]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:191:61: This simp argument is unused:\n  hia\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hne_ab]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:197:61: This simp argument is unused:\n  hia\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hne_ab]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:204:63: This simp argument is unused:\n  hia\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hib]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:204:68: This simp argument is unused:\n  hib\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hia]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:205:63: This simp argument is unused:\n  hia\n\nHint: Omit it from the simp argument list.\n  [apply] simp [show ¬a.val < i.val by omega]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:213:65: This simp argument is unused:\n  hia\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hib]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:213:70: This simp argument is unused:\n  hib\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hia]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:214:65: This simp argument is unused:\n  hia\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hi_gta, hi_ltb]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:219:65: This simp argument is unused:\n  hia\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hib]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:219:70: This simp argument is unused:\n  hib\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hia]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:220:65: This simp argument is unused:\n  hia\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hi_ltb]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:296:20: This simp argument is unused:\n  h2\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h1]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Rubik4x4/LowerBound.lean:298:18: This simp argument is unused:\n  h1\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h2]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n⚠ [16/31] Built Rubik4x4.PackedNat (2.9s)\nwarning: Rubik4x4/PackedNat.lean:682:43: `dif_neg` has been deprecated: Use `dite_eq_right` instead\n\nHint: Replace the deprecated name:\n  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Rubik4x4/PackedNat.lean:682:55: `dif_pos` has been deprecated: Use `dite_eq_left` instead\n\nHint: Replace the deprecated name:\n  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\n✔ [18/31] Built Rubik4x4.CornerQuotient (1.6s)\n✔ [20/31] Built Rubik4x4.Q5103Core (11s)\n✔ [22/31] Built Rubik4x4.Q5103Ops0 (28s)\n✔ [24/31] Built Rubik4x4.Q5103Ops2 (31s)\n✔ [26/31] Built Rubik4x4.Q5103Ops1 (32s)\n✔ [28/31] Built Rubik4x4.KernelSSQTM38 (11s)\n✔ [30/31] Built PhysicalCube.Proof (22s)\nBuild completed successfully (31 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [3/5] Built Challenge (316ms)\nwarning: Challenge.lean:99:8: declaration uses `sorry`\nBuild completed successfully (5 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

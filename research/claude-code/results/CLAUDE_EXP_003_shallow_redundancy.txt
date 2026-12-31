@@ -1,0 +1,14 @@
+OBTM A_d d<=6: [1, 27, 567, 11745, 243486, 5047596, 104639202]
+  d=0 words=1 positions=1 words-positions=0 redundant_fraction=0.000000
+  d=1 words=27 positions=27 words-positions=0 redundant_fraction=0.000000
+  d=2 words=567 positions=567 words-positions=0 redundant_fraction=0.000000
+  d=3 words=11745 positions=11742 words-positions=3 redundant_fraction=0.000255
+  d=4 words=243486 positions=243152 words-positions=334 redundant_fraction=0.001372
+  asymptotic ratio A_40/A_39 = 20.730510
+BTM A_d d<=6: [1, 54, 2073, 79278, 3032502, 115996272, 4436978076]
+  d=0 words=1 positions=1 words-positions=0 redundant_fraction=0.000000
+  d=1 words=54 positions=54 words-positions=0 redundant_fraction=0.000000
+  d=2 words=2073 positions=2070 words-positions=3 redundant_fraction=0.001447
+  d=3 words=79278 positions=78649 words-positions=629 redundant_fraction=0.007934
+  d=4 words=3032502 positions=2973289 words-positions=59213 redundant_fraction=0.019526
+  asymptotic ratio A_40/A_39 = 38.251039

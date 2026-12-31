@@ -1,0 +1,85 @@
+# CLAUDE_EXP_014 exact quotient eccentricities (quot.cpp), 2026-12-25, 4 cores
+# small runs (CORNER, CENTRE 1, WING 3) printed interactively; reproduced here by re-running quot2
+metric OBTM, quotient CORNER 0: 3674160 states, eccentricity of the solved image 11 (= largest value of this pattern database)
+distance distribution: 0:1 1:9 2:54 3:321 4:1847 5:9992 6:50136 7:227536 8:870072 9:1887748 10:623800 11:2644
+log_lambda(states) = 4.986 (lambda = 20.730510)
+metric OBTM, quotient CENTRE 1: 10626 states, eccentricity of the solved image 6 (= largest value of this pattern database)
+distance distribution: 0:1 1:11 2:84 3:712 4:3835 5:5521 6:462
+log_lambda(states) = 3.058 (lambda = 20.730510)
+wing position action well defined for all 189 syllables
+metric OBTM, quotient WING 3: 12144 states, eccentricity of the solved image 7 (= largest value of this pattern database)
+distance distribution: 0:1 1:9 2:76 3:456 4:2110 5:5866 6:3576 7:50
+log_lambda(states) = 3.102 (lambda = 20.730510)
+metric BTM, quotient CORNER 0: 3674160 states, eccentricity of the solved image 11 (= largest value of this pattern database)
+distance distribution: 0:1 1:9 2:54 3:321 4:1847 5:9992 6:50136 7:227536 8:870072 9:1887748 10:623800 11:2644
+log_lambda(states) = 4.148 (lambda = 38.251039)
+metric BTM, quotient CENTRE 1: 10626 states, eccentricity of the solved image 5 (= largest value of this pattern database)
+distance distribution: 0:1 1:17 2:208 3:2536 4:7064 5:800
+log_lambda(states) = 2.544 (lambda = 38.251039)
+wing position action well defined for all 189 syllables
+metric BTM, quotient WING 3: 12144 states, eccentricity of the solved image 7 (= largest value of this pattern database)
+distance distribution: 0:1 1:12 2:107 3:703 4:3207 5:6561 6:1550 7:3
+log_lambda(states) = 2.581 (lambda = 38.251039)
+# larger runs (from quot_runs.txt, with timings)
+metric OBTM, quotient CENTRE 2: 51482970 states, eccentricity of the solved image 10 (= largest value of this pattern database)
+distance distribution: 0:1 1:11 2:110 3:1563 4:21203 5:265083 6:2744842 7:17904210 8:28607013 9:1938918 10:16
+log_lambda(states) = 5.857 (lambda = 20.730510)
+
+real	5m53.953s
+user	7m49.214s
+sys	0m0.145s
+wing position action well defined for all 189 syllables
+metric OBTM, quotient WING 4: 255024 states, eccentricity of the solved image 8 (= largest value of this pattern database)
+distance distribution: 0:1 1:12 2:139 3:1325 4:9750 5:50581 6:137546 7:55379 8:291
+log_lambda(states) = 4.106 (lambda = 20.730510)
+
+real	0m0.640s
+user	0m0.768s
+sys	0m0.004s
+wing position action well defined for all 189 syllables
+metric OBTM, quotient WING 5: 5100480 states, eccentricity of the solved image 9 (= largest value of this pattern database)
+distance distribution: 0:1 1:15 2:196 3:2331 4:22627 5:177663 6:980882 7:2747843 8:1164912 9:4010
+log_lambda(states) = 5.095 (lambda = 20.730510)
+
+real	0m10.116s
+user	0m13.257s
+sys	0m0.005s
+wing position action well defined for all 189 syllables
+metric OBTM, quotient WING 6: 96909120 states, eccentricity of the solved image 10 (= largest value of this pattern database)
+distance distribution: 0:1 1:15 2:220 3:3100 4:38083 5:413012 6:3648711 7:21762600 8:55960787 9:15075698 10:6893
+log_lambda(states) = 6.066 (lambda = 20.730510)
+
+real	3m36.276s
+user	4m48.324s
+sys	0m0.129s
+metric BTM, quotient CENTRE 2: 51482970 states, eccentricity of the solved image 8 (= largest value of this pattern database)
+distance distribution: 0:1 1:17 2:332 3:7818 4:152698 5:2321546 6:19341255 7:29031796 8:627507
+log_lambda(states) = 4.873 (lambda = 38.251039)
+
+real	4m12.004s
+user	7m34.725s
+sys	0m0.092s
+wing position action well defined for all 189 syllables
+metric BTM, quotient WING 4: 255024 states, eccentricity of the solved image 7 (= largest value of this pattern database)
+distance distribution: 0:1 1:21 2:263 3:2781 4:21659 5:98698 6:125791 7:5810
+log_lambda(states) = 3.416 (lambda = 38.251039)
+
+real	0m0.392s
+user	0m0.662s
+sys	0m0.000s
+wing position action well defined for all 189 syllables
+metric BTM, quotient WING 5: 5100480 states, eccentricity of the solved image 8 (= largest value of this pattern database)
+distance distribution: 0:1 1:27 2:440 3:5882 4:66530 5:529615 6:2297798 7:2162012 8:38175
+log_lambda(states) = 4.238 (lambda = 38.251039)
+
+real	0m5.380s
+user	0m10.561s
+sys	0m0.004s
+wing position action well defined for all 189 syllables
+metric BTM, quotient WING 6: 96909120 states, eccentricity of the solved image 9 (= largest value of this pattern database)
+distance distribution: 0:1 1:27 2:500 3:8446 4:131770 5:1652382 6:14413465 7:54831622 8:25838596 9:32311
+log_lambda(states) = 5.046 (lambda = 38.251039)
+
+real	2m27.912s
+user	4m56.681s
+sys	0m0.097s

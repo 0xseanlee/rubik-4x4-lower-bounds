@@ -1,0 +1,28 @@
+lab_w0_w1_w2_35.bin                  states    12144  Var_u ln r = 0.005340  mean ln r = -0.002811  min r = 0.8755  max r = 1.686
+      beta   8: -ln E_w h = 0.0271, KL(nu|w) = 0.110, |h|_2 = 1.07
+      beta  32: -ln E_w h = 0.0532, KL(nu|w) = 0.625, |h|_2 = 1.71
+      beta 128: -ln E_w h = 0.1168, KL(nu|w) = 5.072, |h|_2 = 19.39
+lab_w8_w2_w0_35.bin                  states    12144  Var_u ln r = 0.005542  mean ln r = -0.002918  min r = 0.8666  max r = 1.714
+      beta   8: -ln E_w h = 0.0282, KL(nu|w) = 0.115, |h|_2 = 1.07
+      beta  32: -ln E_w h = 0.0569, KL(nu|w) = 0.685, |h|_2 = 1.81
+      beta 128: -ln E_w h = 0.1283, KL(nu|w) = 5.656, |h|_2 = 25.88
+lab_w12_w18_w8_k3_35.bin             states   255024  Var_u ln r = 0.007256  mean ln r = -0.003818  min r = 0.8259  max r = 2.006
+      beta   8: -ln E_w h = 0.0371, KL(nu|w) = 0.152, |h|_2 = 1.09
+      beta  32: -ln E_w h = 0.0768, KL(nu|w) = 0.947, |h|_2 = 2.32
+      beta 128: -ln E_w h = 0.1721, KL(nu|w) = 7.377, |h|_2 = 63.80
+lab_w2_w5_w3_k0_k2_35.bin            states  4590432  Var_u ln r = 0.007436  mean ln r = -0.003911  min r = 0.8216  max r = 2.112
+      beta   8: -ln E_w h = 0.0385, KL(nu|w) = 0.159, |h|_2 = 1.10
+      beta  32: -ln E_w h = 0.0838, KL(nu|w) = 1.076, |h|_2 = 2.64
+      beta 128: -ln E_w h = 0.1832, KL(nu|w) = 7.396, |h|_2 = 47.06
+lab_w6_w8_w4_w2_k1_35.bin            states  5355504  Var_u ln r = 0.009097  mean ln r = -0.004788  min r = 0.7881  max r = 2.395
+      beta   8: -ln E_w h = 0.0464, KL(nu|w) = 0.190, |h|_2 = 1.12
+      beta  32: -ln E_w h = 0.0952, KL(nu|w) = 1.160, |h|_2 = 2.75
+      beta 128: -ln E_w h = 0.2154, KL(nu|w) = 9.516, |h|_2 = 231.09
+labx_w0_w1_w2_x0_x6_35.bin           states  6703488  Var_u ln r = 0.011015  mean ln r = -0.005891  min r = 0.8067  max r = 5.224
+      beta   8: -ln E_w h = 0.0532, KL(nu|w) = 0.212, |h|_2 = 1.13
+      beta  32: -ln E_w h = 0.0955, KL(nu|w) = 1.010, |h|_2 = 2.20
+      beta 128: -ln E_w h = 0.1816, KL(nu|w) = 7.146, |h|_2 = 82.77
+labx_w0_w2_w1_w4_x0_35.bin           states  6120576  Var_u ln r = 0.010576  mean ln r = -0.005658  min r = 0.8157  max r = 4.783
+      beta   8: -ln E_w h = 0.0509, KL(nu|w) = 0.202, |h|_2 = 1.12
+      beta  32: -ln E_w h = 0.0885, KL(nu|w) = 0.903, |h|_2 = 2.00
+      beta 128: -ln E_w h = 0.1665, KL(nu|w) = 6.595, |h|_2 = 77.81

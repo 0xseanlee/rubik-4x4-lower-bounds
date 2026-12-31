@@ -1,0 +1,17 @@
+state 310237: 17.84381 words/position, terms WXCY
+beta   0.00  <E>_w 0.0268(0.0004) <E>_u -0.0416(0.0009)  KL_u 0.00 nats  logR 0.0000+-0.000  R 1.0000  words/pos 17.844  acc 0.72 swap 0.93  minE w -1.091 u -1.114
+beta   0.42  <E>_w -0.0136(0.0008) <E>_u -0.0784(0.0006)  KL_u 0.01 nats  logR -0.0280+-0.000  R 0.9724  words/pos 17.351  acc 0.67 swap 0.86  minE w -1.097 u -1.144
+beta   1.27  <E>_w -0.0887(0.0012) <E>_u -0.1464(0.0012)  KL_u 0.07 nats  logR -0.0803+-0.001  R 0.9228  words/pos 16.467  acc 0.59 swap 0.82  minE w -1.166 u -1.190
+beta   2.44  <E>_w -0.1824(0.0003) <E>_u -0.2318(0.0015)  KL_u 0.22 nats  logR -0.1426+-0.002  R 0.8671  words/pos 15.473  acc 0.49 swap 0.79  minE w -1.131 u -1.216
+beta   3.86  <E>_w -0.2834(0.0005) <E>_u -0.3258(0.0011)  KL_u 0.52 nats  logR -0.2079+-0.003  R 0.8123  words/pos 14.494  acc 0.38 swap 0.77  minE w -1.216 u -1.214
+beta   5.52  <E>_w -0.3868(0.0003) <E>_u -0.4226(0.0005)  KL_u 0.97 nats  logR -0.2727+-0.003  R 0.7613  words/pos 13.585  acc 0.28 swap 0.76  minE w -1.268 u -1.346
+beta   7.39  <E>_w -0.4891(0.0003) <E>_u -0.5204(0.0003)  KL_u 1.60 nats  logR -0.3355+-0.003  R 0.7150  words/pos 12.758  acc 0.20 swap 0.75  minE w -1.383 u -1.378
+beta   9.45  <E>_w -0.5899(0.0006) <E>_u -0.6160(0.0005)  KL_u 2.41 nats  logR -0.3949+-0.004  R 0.6737  words/pos 12.022  acc 0.13 swap 0.74  minE w -1.383 u -1.432
+beta  11.70  <E>_w -0.6854(0.0012) <E>_u -0.7082(0.0007)  KL_u 3.38 nats  logR -0.4500+-0.005  R 0.6376  words/pos 11.378  acc 0.09 swap 0.74  minE w -1.383 u -1.446
+beta  14.13  <E>_w -0.7750(0.0013) <E>_u -0.7968(0.0006)  KL_u 4.53 nats  logR -0.5041+-0.006  R 0.6041  words/pos 10.779  acc 0.07 swap 0.74  minE w -1.458 u -1.509
+beta  16.73  <E>_w -0.8606(0.0015) <E>_u -0.8817(0.0005)  KL_u 5.84 nats  logR -0.5598+-0.007  R 0.5714  words/pos 10.195  acc 0.05 swap 0.74  minE w -1.472 u -1.568
+beta  19.48  <E>_w -0.9412(0.0022) <E>_u -0.9616(0.0007)  KL_u 7.28 nats  logR -0.6170+-0.009  R 0.5396  words/pos 9.628  acc 0.04 swap 0.74  minE w -1.521 u -1.589
+beta  22.39  <E>_w -1.0171(0.0030) <E>_u -1.0384(0.0009)  KL_u 8.89 nats  logR -0.6777+-0.013  R 0.5078  words/pos 9.061  acc 0.03 swap 0.74  minE w -1.521 u -1.715
+beta  25.45  <E>_w -1.0886(0.0033) <E>_u -1.1116(0.0008)  KL_u 10.64 nats  logR -0.7454+-0.017  R 0.4746  words/pos 8.468  acc 0.03 swap 0.74  minE w -1.521 u -1.799
+beta  28.66  <E>_w -1.1566(0.0044) <E>_u -1.1823(0.0012)  KL_u 12.56 nats  logR -0.8233+-0.022  R 0.4390  words/pos 7.833  acc 0.03 swap 0.75  minE w -1.521 u -1.799
+beta  32.00  <E>_w -1.2198(0.0029) <E>_u -1.2487(0.0014)  KL_u 14.57 nats  logR -0.9146+-0.025  R 0.4007  words/pos 7.150  acc 0.03 swap 0.00  minE w -1.521 u -1.796

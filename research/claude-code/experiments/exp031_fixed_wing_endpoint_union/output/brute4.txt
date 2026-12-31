@@ -1,0 +1,3 @@
+brute force, classes by minimal cost: [1, 54, 1830, 66561, 2382855]
+recursion, classes with a C syllable: [0, 27, 1569, 65508, 2381289]
+brute force, classes with a C syllable: [0, 27, 1569, 65508, 2381289]

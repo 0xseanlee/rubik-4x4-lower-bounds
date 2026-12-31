@@ -1,0 +1,9 @@
+metric BTM  per-axis cost rows: s1=18 s2=43 s3=2
+w A_w cand_w g_w red_w minred_w vis_w | g_w/g_{w-1} A_w/A_{w-1} g_w/A_w
+1 54 54 54 0 0 0 | 54.000000 54.000000 1.000000   minred by length:
+2 2073 2073 2070 3 3 0 | 38.333333 38.388889 0.998553   minred by length: L2:3
+3 79278 79170 78832 338 231 0 | 38.083092 38.243126 0.994374   minred by length: L3:231
+4 3032502 3016188 2991581 24607 13446 0 | 37.948815 38.251495 0.986506   minred by length: L3:2856 L4:10590
+5 115996272 114484748 113130559 1354189 486860 0 | 37.816312 38.251013 0.975295   minred by length: L3:7812 L4:49448 L5:429600
+consistency checks performed: 118961371 (corner and wing sticker assignments are functions of the key)
+wall 113.325131105

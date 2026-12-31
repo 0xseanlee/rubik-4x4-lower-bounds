@@ -1,0 +1,15 @@
+K 2 channels ['cw', 'dd', 'cc', 'wc'] basis 16 box points 2640625 build 1.5s
+float optimum 0.81060981 after 5 rounds, 3.7s
+support size 15 unknowns 16
+exact optimum c = 0.8106098095   rho*c = 1.82963895
+integer H: max |coefficient| has 4 digits; min over the box = 0; zeros 698
+EXACT CERTIFICATE OK  5.3s
+words of cost <= 35  count 16705346856578305514404373714537038078964105920
+   mean of s 79.354073  variance of s 582.293671  mean of g 687.118451
+   sum of g = 11478552051746564696417246382705482662288467528720
+physical states      count 7401196841564901869874093974498574336000000000
+   mean of s 72.782609  variance of s 490.265190  mean of g 847.656225
+   sum of g = 6273670572854351903103852883561521610752000000000
+Sum over words / Sum over states = 1.8296389519
+ratio of means E_words[g]/E_states[g] = 0.8106098095 ; needed < N/|L| = 0.4430435899
+the inequality Sum_w g(w) < Sum_x g(x), which would prove diameter >= 36, is False

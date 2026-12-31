@@ -1,0 +1,16 @@
+OBTM8 28.9s
+SSTM9 50.9s
+SSQTM9 83.0s
+OBTM10 107.7s
+BQTM10 112.0s
+BQTM11 119.2s
+OBTM12 201.7s
+BQTM12 152.9s
+OBTM8     D=128: words/positions r=2.36761; best corner class f=1.00000 -> r*f=2.36761 | length parity: r=4.64292 f=1.00000 -> 4.64292 | corner parity: even 2.36761 odd 2.36761
+SSTM9     D=153: words/positions r=2.72405; best corner class f=0.90960 -> r*f=2.47779 | length parity: r=5.36568 f=0.90965 -> 4.88087 | corner parity: even 2.47779 odd 2.47855
+SSQTM9    D=169: words/positions r=3.33432; best corner class f=0.89213 -> r*f=2.97465 | length parity: r=6.52011 f=0.89220 -> 5.81722 | corner parity: even 3.01526 odd 2.97465
+OBTM10    D=193: words/positions r=1.62742; best corner class f=1.00000 -> r*f=1.62742 | length parity: r=3.20559 f=1.00000 -> 3.20559 | corner parity: even 1.62742 odd 1.62742
+BQTM10    D=152: words/positions r=2.01916; best corner class f=0.75419 -> r*f=1.52283 | length parity: r=4.01833 f=0.75422 -> 3.03070 | corner parity: even 1.57375 odd 1.52283
+BQTM11    D=178: words/positions r=3.92458; best corner class f=0.79750 -> r*f=3.12987 | length parity: r=7.81735 f=0.79752 -> 6.23450 | corner parity: even 3.21391 odd 3.12987
+OBTM12    D=270: words/positions r=2.97432; best corner class f=1.00000 -> r*f=2.97432 | length parity: r=5.87511 f=1.00000 -> 5.87511 | corner parity: even 2.97432 odd 2.97432
+BQTM12    D=208: words/positions r=3.20032; best corner class f=0.84087 -> r*f=2.69105 | length parity: r=6.37901 f=0.84088 -> 5.36398 | corner parity: even 2.74654 odd 2.69105

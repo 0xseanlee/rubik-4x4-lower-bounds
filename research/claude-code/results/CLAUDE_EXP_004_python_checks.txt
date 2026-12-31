@@ -1,0 +1,30 @@
+== python3 -I verify_sticker.py shells OBTM 4
+OBTM: Lemma 2 same-axis products checked: 12288
+w words distinct_group_new distinct_visible_new
+1 27 27 27
+2 567 567 567
+3 11745 11742 11742
+4 243486 243152 243152
+== python3 -I verify_sticker.py shells BTM 4
+BTM: Lemma 2 same-axis products checked: 12288
+w words distinct_group_new distinct_visible_new
+1 54 54 54
+2 2073 2070 2070
+3 79278 78832 78649
+4 3032502 2991581 2973289
+
+real	0m41.565s
+user	0m39.578s
+sys	0m1.892s
+== python3 -I verify_sticker.py certs OBTM obtm6.minred.txt
+OBTM: 167477 certificates y | y' verified on 96-facelet labeled states (alternating, y' < y in (weight, length, lex), ev(y) = ev(y')).
+
+real	0m5.572s
+user	0m5.532s
+sys	0m0.016s
+== python3 -I verify_sticker.py certs BTM btm5.minred.txt
+BTM: 500540 certificates y | y' verified on 96-facelet labeled states (alternating, y' < y in (weight, length, lex), ev(y) = ev(y')).
+
+real	0m14.829s
+user	0m14.803s
+sys	0m0.020s

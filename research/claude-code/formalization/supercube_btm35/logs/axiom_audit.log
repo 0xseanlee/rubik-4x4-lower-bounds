@@ -1,0 +1,50 @@
+closure of the final theorems: 4774 constants, axioms [propext, Classical.choice, Quot.sound]
+exempt compiler auxiliaries (26): [Rubik4x4.evalWholeWord._unsafe_rec,
+ Rubik4x4.Perm.packAux._unsafe_rec,
+ Rubik4x4.Perm.pow._unsafe_rec,
+ Rubik4x4.evalMoves._unsafe_rec,
+ Rubik4x4.Metric.ctorIdx._impl,
+ Rubik4x4.evalCanWord._unsafe_rec,
+ Rubik4x4.IsCanonical._unsafe_rec,
+ Rubik4x4.Metric.ctorIdx,
+ Rubik4x4.wordCost._unsafe_rec,
+ Rubik4x4.revNegCanWord._unsafe_rec,
+ Rubik4x4.evalAncWord._unsafe_rec,
+ Rubik4x4.evenFyAux._unsafe_rec,
+ Rubik4x4.fact._unsafe_rec,
+ Rubik4x4.xorFin._unsafe_rec,
+ Rubik4x4.packOf._unsafe_rec,
+ Rubik4x4.dpEnd._unsafe_rec,
+ Rubik4x4.sumFin._unsafe_rec,
+ Rubik4x4.indexOfBlock.go._unsafe_rec,
+ Rubik4x4.dpAvail._unsafe_rec,
+ Rubik4x4.iterateN._unsafe_rec,
+ Rubik4x4.sumFinPrefix._unsafe_rec,
+ Rubik4x4.specMaskFastAux._unsafe_rec,
+ Rubik4x4.KernelSuperBTM35.evalCornerFastAux._unsafe_rec,
+ Rubik4x4.KernelSuperBTM35.runLoopGen._unsafe_rec,
+ Rubik4x4.KernelSuperBTM35.bSafe._unsafe_rec,
+ Rubik4x4.KernelSuperBTM35.bLoop._unsafe_rec]
+project modules and constants: [(Rubik4x4.CubeModel, 270),
+ (Rubik4x4.Metrics, 225),
+ (Rubik4x4.StabilizerData, 140),
+ (Rubik4x4.FiberCard, 222),
+ (Rubik4x4.LowerBound, 258),
+ (Rubik4x4.PackedNat, 284),
+ (Rubik4x4.CornerQuotient, 154),
+ (Rubik4x4.Q5103Core, 111),
+ (Rubik4x4.Q5103Ops0, 76),
+ (Rubik4x4.FanoCoreB, 154),
+ (Rubik4x4.SuperOps0, 53),
+ (Rubik4x4.Q5103Ops1, 102),
+ (Rubik4x4.SuperOps1, 69),
+ (Rubik4x4.Q5103Ops2, 102),
+ (Rubik4x4.SuperOps2, 69),
+ (Rubik4x4.SuperCube, 32),
+ (Rubik4x4.KernelSuperBTM35, 222)]
+project constants: 2543, of which theorems: 1752
+constants in the transitive closure: 5599
+axioms in the transitive closure: [propext, Classical.choice, Quot.sound]
+axiom audit passed
+Rubik4x4.lower_bound_supercube_BTM_35 : ∃ s, Rubik4x4.ReachableL s ∧ ¬Rubik4x4.SolvableInL Rubik4x4.Metric.BTM 34 s
+'Rubik4x4.lower_bound_supercube_BTM_35' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+# qwing.cpp, gen_OBTM.txt of EXP_016 (SHA-256 9da60d5f...b3c0), OBTM d = 35, corner frame (anchor 000), local, 1 thread per run
+# validation against qdp.cpp (EXP_016) on the same coset spaces (identical output):
+wings [0 1] H S2           classes    276  min/mean 0.911485  ratio 2.057325   (qdp: 0.911485, 2.057325)
+wings [0 5 16] H trivial   classes  12144  min/mean 0.916159  ratio 2.067876   (qdp: 0.916159, 2.067876)
+wings [0 5 16] H S3        classes   2024  min/mean 0.935448  ratio 2.111414   (qdp: 0.935448, 2.111414)
+# k = 4, wings [0 1 2 4] (two dedges at the anchor corner: labels {0,1} and {2,3})
+S4          classes  10626  min/mean 0.918304  ratio 2.072718
+A4          classes  21252  min/mean 0.918304  ratio 2.072717
+D4 (square 0123)  classes  31878  min/mean 0.916891  ratio 2.069528
+D4 (pairs as blocks)  classes  31878  min/mean 0.913277  ratio 2.061371
+S3xS1       classes  42504  min/mean 0.906069  ratio 2.045100
+C4          classes  63756  min/mean 0.916858  ratio 2.069452
+V4          classes  63756  min/mean 0.913272  ratio 2.061360
+S2xS2 (dedge partners unordered)  classes  63756  min/mean 0.872428  ratio 1.969169
+S2xS1xS1 (one dedge unordered)    classes 127512  min/mean 0.857952  ratio 1.936495
+trivial (all labelled)            classes 255024  min/mean 0.857581  ratio 1.935658
+# k = 6, wings [0 1 2 4 16 20] (the three dedges at the anchor corner)
+PGL(2,5) (6 patterns)      classes  807576  min/mean 0.922733  ratio 2.082714
+S5xS1 (6 patterns)         classes  807576  min/mean 0.917056  ratio 2.069901
+S2 wr S3 (15, dedges as blocks)  classes 2018940  min/mean 0.914315  ratio 2.063714
+S4xS2 (15 patterns)        classes 2018940  min/mean 0.898762  ratio 2.028609

@@ -1,0 +1,14 @@
+words 10000000 contacts 108
+L<= 9.00  words 1.0000e+00  pruned share 0.90707 +- 0.00009  all-cut share 0.43061  all-cut share of the pruned 0.43499 | mean cutting cost 30.10
+L<= 0.00  words 4.7170e-01  pruned share 0.91281 +- 0.00013  all-cut share 0.52498  all-cut share of the pruned 0.52858 | mean cutting cost 30.09
+L<=-0.20  words 2.8189e-01  pruned share 0.91449 +- 0.00017  all-cut share 0.56543  all-cut share of the pruned 0.56869 | mean cutting cost 30.08
+L<=-0.40  words 1.2924e-01  pruned share 0.91596 +- 0.00024  all-cut share 0.61273  all-cut share of the pruned 0.61580 | mean cutting cost 30.07
+L<=-0.60  words 4.0920e-02  pruned share 0.91832 +- 0.00043  all-cut share 0.66561  all-cut share of the pruned 0.66840 | mean cutting cost 30.04
+L<=-0.80  words 7.7714e-03  pruned share 0.91982 +- 0.00097  all-cut share 0.72039  all-cut share of the pruned 0.72290 | mean cutting cost 29.99
+L<=-0.90  words 2.6263e-03  pruned share 0.92145 +- 0.00166  all-cut share 0.75018  all-cut share of the pruned 0.75165 | mean cutting cost 29.94
+L<=-1.00  words 7.2720e-04  pruned share 0.92065 +- 0.00317  all-cut share 0.77517  all-cut share of the pruned 0.77535 | mean cutting cost 29.95
+L<=-1.10  words 1.5740e-04  pruned share 0.92567 +- 0.00661  all-cut share 0.79733  all-cut share of the pruned 0.79753 | mean cutting cost 30.04
+L<=-1.20  words 2.7500e-05  pruned share 0.90909 +- 0.01734  all-cut share 0.80727  all-cut share of the pruned 0.80400 | mean cutting cost 29.68
+cumulative P(all cut by cost c), L<=9.0: 20:0.0052 21:0.0093 22:0.0158 23:0.0254 24:0.0386 25:0.0559 26:0.0777 27:0.1040 28:0.1349 29:0.1698 30:0.2081 31:0.2494 32:0.2926 33:0.3371 34:0.3819 35:0.4306 
+cumulative P(all cut by cost c), L<=-0.8: 20:0.0085 21:0.0160 22:0.0280 23:0.0435 24:0.0670 25:0.0968 26:0.1345 27:0.1789 28:0.2322 29:0.2909 30:0.3566 31:0.4265 32:0.5000 33:0.5737 34:0.6464 35:0.7204 
+cumulative P(all cut by cost c), L<=-1.0: 20:0.0088 21:0.0165 22:0.0286 23:0.0476 24:0.0756 25:0.1095 26:0.1488 27:0.1953 28:0.2551 29:0.3179 30:0.3896 31:0.4612 32:0.5391 33:0.6194 34:0.6931 35:0.7752 

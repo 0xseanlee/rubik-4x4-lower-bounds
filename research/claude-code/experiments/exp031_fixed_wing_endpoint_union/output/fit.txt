@@ -1,0 +1,8 @@
+agree_pairs.txt words degree 1 : log density extrapolated to 24 agreements -0.810 +- 0.004 (statistical) -> 7.93 per colouring
+agree_pairs.txt words degree 2 : log density extrapolated to 24 agreements -0.857 +- 0.062 (statistical) -> 7.57 per colouring
+agree_pairs.txt path classes degree 1 : log density extrapolated to 24 agreements -0.758 +- 0.007 (statistical) -> 1.87 per colouring
+agree_pairs.txt path classes degree 2 : log density extrapolated to 24 agreements -0.690 +- 0.107 (statistical) -> 2.00 per colouring
+agree_singles.txt words degree 1 : log density extrapolated to 24 agreements -1.100 +- 0.004 (statistical) -> 5.94 per colouring
+agree_singles.txt words degree 2 : log density extrapolated to 24 agreements -0.101 +- 0.062 (statistical) -> 16.13 per colouring
+agree_singles.txt path classes degree 1 : log density extrapolated to 24 agreements -1.024 +- 0.007 (statistical) -> 1.43 per colouring
+agree_singles.txt path classes degree 2 : log density extrapolated to 24 agreements -0.333 +- 0.107 (statistical) -> 2.86 per colouring

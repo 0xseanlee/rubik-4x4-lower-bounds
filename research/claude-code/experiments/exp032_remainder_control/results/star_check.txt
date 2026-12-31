@@ -1,0 +1,13 @@
+|Q| = 11592, min ln r = -0.095093
+{w0},{w1},{K}    beta   0: E_nu ln r = -0.001863 ; sum of cluster terms -0.001004 ; true correction -8.59e-04 ; Jensen bound of the correction +8.68e-07 ; bound for min ln r -0.001003
+{w0},{w1},{K}    beta   8: E_nu ln r = -0.011123 ; sum of cluster terms -0.010262 ; true correction -8.61e-04 ; Jensen bound of the correction +9.58e-06 ; bound for min ln r -0.010253
+{w0},{w1},{K}    beta  32: E_nu ln r = -0.024157 ; sum of cluster terms -0.023091 ; true correction -1.07e-03 ; Jensen bound of the correction -1.88e-04 ; bound for min ln r -0.023278
+{w0},{w1},{K}    beta 128: E_nu ln r = -0.063647 ; sum of cluster terms -0.057408 ; true correction -6.24e-03 ; Jensen bound of the correction -5.56e-03 ; bound for min ln r -0.062973
+{w0,K},{w1}      beta   0: E_nu ln r = -0.001863 ; sum of cluster terms -0.001018 ; true correction -8.45e-04 ; Jensen bound of the correction +8.68e-07 ; bound for min ln r -0.001017
+{w0,K},{w1}      beta   8: E_nu ln r = -0.011328 ; sum of cluster terms -0.010481 ; true correction -8.47e-04 ; Jensen bound of the correction +9.69e-06 ; bound for min ln r -0.010471
+{w0,K},{w1}      beta  32: E_nu ln r = -0.024569 ; sum of cluster terms -0.023519 ; true correction -1.05e-03 ; Jensen bound of the correction -1.82e-04 ; bound for min ln r -0.023701
+{w0,K},{w1}      beta 128: E_nu ln r = -0.063624 ; sum of cluster terms -0.057418 ; true correction -6.21e-03 ; Jensen bound of the correction -5.53e-03 ; bound for min ln r -0.062949
+{w0,w1},{K}      beta   0: E_nu ln r = -0.001863 ; sum of cluster terms -0.001844 ; true correction -1.90e-05 ; Jensen bound of the correction +1.68e-10 ; bound for min ln r -0.001844
+{w0,w1},{K}      beta   8: E_nu ln r = -0.018361 ; sum of cluster terms -0.018343 ; true correction -1.89e-05 ; Jensen bound of the correction +6.75e-09 ; bound for min ln r -0.018343
+{w0,w1},{K}      beta  32: E_nu ln r = -0.035680 ; sum of cluster terms -0.035664 ; true correction -1.56e-05 ; Jensen bound of the correction +2.97e-08 ; bound for min ln r -0.035664
+{w0,w1},{K}      beta 128: E_nu ln r = -0.081169 ; sum of cluster terms -0.081166 ; true correction -3.14e-06 ; Jensen bound of the correction +9.65e-08 ; bound for min ln r -0.081166

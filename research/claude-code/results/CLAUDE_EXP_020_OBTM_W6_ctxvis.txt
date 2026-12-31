@@ -1,0 +1,37 @@
+metric OBTM W=6: least words 109142214; corner+wing groups of size >= 2: 1743101 (members 4270326, unordered pairs 3768831, largest 19; hash buckets with >1 group 0)
+pure-centre elements tau != 1 of cost <= 10 (exact: minimum of wt_i+wt_j over all pairs):
+  cost 8: 1011 elements, of which preserve the solved colouring (H_C): 0
+  cost 9: 2610 elements, of which preserve the solved colouring (H_C): 0
+  cost 10: 17037 elements, of which preserve the solved colouring (H_C): 30
+    cost 8 cycle type 2.2.2.2.: 42
+    cost 8 cycle type 2.2.2.2.2.2.2.2.: 9
+    cost 8 cycle type 3.3.: 504
+    cost 8 cycle type 3.3.3.3.: 384
+    cost 8 cycle type 3.3.3.3.3.3.3.3.: 72
+    cost 9 cycle type 2.2.2.2.: 102
+    cost 9 cycle type 2.2.2.2.2.2.2.2.: 12
+    cost 9 cycle type 3.3.: 1296
+    cost 9 cycle type 3.3.3.3.: 1008
+    cost 9 cycle type 3.3.3.3.3.3.3.3.: 192
+    cost 10 cycle type 2.2.: 36
+    cost 10 cycle type 2.2.2.2.: 474
+    cost 10 cycle type 2.2.2.2. colour-preserving: 27
+    cost 10 cycle type 2.2.2.2.2.2.2.2.: 69
+    cost 10 cycle type 2.2.2.2.2.2.2.2. colour-preserving: 3
+    cost 10 cycle type 3.3.: 5544
+    cost 10 cycle type 3.3.3.3.: 7776
+    cost 10 cycle type 3.3.3.3.2.2.2.2.: 480
+    cost 10 cycle type 3.3.3.3.3.3.3.3.: 1368
+    cost 10 cycle type 4.4.4.4.: 12
+    cost 10 cycle type 5.3.: 960
+    cost 10 cycle type 5.5.: 288
+solved context: visibly reducible least words by weight (compare g_w - vis_w of EXP_004): w1:0 w2:0 w3:0 w4:0 w5:804 w6:49095
+   minimal: w1:0 w2:0 w3:0 w4:0 w5:765 w6:22373
+random contexts (M=400, uniform colourings, seed 20261225): mean per weight (fraction of g_w, standard error)
+  w1: g_w 27  visibly reducible 0.00 +- 0.00 (0.000e+00)  minimal 0.00 +- 0.00 (0.000e+00)
+  w2: g_w 567  visibly reducible 0.00 +- 0.00 (0.000e+00)  minimal 0.00 +- 0.00 (0.000e+00)
+  w3: g_w 11742  visibly reducible 0.00 +- 0.00 (0.000e+00)  minimal 0.00 +- 0.00 (0.000e+00)
+  w4: g_w 243152  visibly reducible 0.09 +- 0.02 (3.599e-07)  minimal 0.09 +- 0.02 (3.599e-07)
+  w5: g_w 5027471  visibly reducible 12.54 +- 0.95 (2.495e-06)  minimal 8.14 +- 0.59 (1.619e-06)
+  w6: g_w 103859254  visibly reducible 680.86 +- 38.68 (6.556e-06)  minimal 212.14 +- 10.66 (2.043e-06)
+wall 74.996712989

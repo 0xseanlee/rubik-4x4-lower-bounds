@@ -1,0 +1,5 @@
+kept words 2490556 uniform 4619241 ; g>0 words 30762 uniform 71186
+mean_words(g) = 2.767167e-06 mean_uniform(g) = 6.612018e-06 ratio = 0.41851 +- 0.00389 (needed for diameter <= 35: >= 0.4430436)
+D = -1.6225e-07 se = 2.620e-08 z = -6.19
+Bernstein bound on the H0 p-value: 1.58e-07
+difference to test 2: D3-D2 = 0.78 sigma ; pooled z = -12.91

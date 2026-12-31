@@ -1,0 +1,10 @@
+pieces w:0 w:6 w:7 k:1 k:2 ; |Q| = 4590432 ; |L| = 1.670534685658e+46 ; coldest density 0.821610, home density 2.1116
+remainder = part of E_w[h] beyond functions of 2 pieces; cut at cost >= 17
+weight                              E_w[h]      main   remainder |         L1   CS model      CS L2 max over x |    |h|_2     |f>|     |g>|
+point (coldest state)             0.821610  0.809522 +1.2089e-02 |  4.374e-02  8.726e-02  2.595e-01  3.628e+01 | 2.14e+03    0.626     0.42  (split sum - direct: -2.7e-15, |h>|=2.14e+03)
+coldest set, density 1e-04        0.826774  0.814306 +1.2468e-02 |  2.553e-02  3.762e-02  9.696e-02  6.440e+00 |     99.9    0.626    0.157  (split sum - direct: 5.2e-15, |h>|=99.6)
+coldest set, density 1e-03        0.842817  0.832264 +1.0552e-02 |  2.069e-02  2.921e-02  7.179e-02  3.294e+00 |     31.6    0.626    0.116  (split sum - direct: -9.0e-15, |h>|=31.1)
+coldest set, density 1e-02        0.867577  0.861341 +6.2361e-03 |  1.097e-02  1.556e-02  3.269e-02  1.112e+00 |       10    0.626   0.0528  (split sum - direct: -1.5e-14, |h>|=9.13)
+coldest set, density 1e-01        0.905397  0.902847 +2.5500e-03 |  3.299e-03  4.905e-03  6.218e-03  1.679e-01 |     3.16    0.626   0.0101  (split sum - direct: 5.0e-15, |h>|=2.11)
+tilt r^-8                         0.962203  0.961722 +4.8159e-04 |  5.185e-04  8.687e-04  7.612e-04  4.181e-02 |      1.1    0.626  0.00123  (split sum - direct: 1.1e-14, |h>|=0.121)
+tilt r^-16                        0.945787  0.944759 +1.0280e-03 |  1.206e-03  1.874e-03  2.128e-03  7.802e-02 |     1.31    0.626  0.00344  (split sum - direct: 7.2e-14, |h>|=0.36)

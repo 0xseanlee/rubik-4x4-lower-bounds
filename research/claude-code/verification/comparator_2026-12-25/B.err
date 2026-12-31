@@ -1,0 +1,29 @@
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: stats: phases: parse 3.1s (index 0.0s), check 76.2s
+con-leche: stats: check pool: 76.252s wall, 4 workers, 4669 records, busy 277.032s (90.8%); tail 14.079s after the last start, 4 busy then, 28.349s worker-time in it (50.3%)
+con-leche: stats: slowest checks: 27.820s theorem Rubik4x4.wholeTurn_conj_move_all._proof_1_1 (#4206); 23.609s theorem Rubik4x4.movePerm_factor_all._proof_1_1 (#4282); 17.551s theorem PhysicalCube.whole_faces._proof_1_1 (#4647); 13.664s theorem PhysicalCube.corners_force._proof_1_1 (#4660); 11.048s theorem Rubik4x4.evenStep_ab._proof_1_1 (#4043)
+con-leche: stats: peak RSS 6.36 GiB
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+	Command being timed: "lake comparator --config=comparator.json --paranoid"
+	User time (seconds): 5.52
+	System time (seconds): 0.15
+	Percent of CPU this job got: 0%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 28:19.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 172480
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 84
+	Minor (reclaiming a frame) page faults: 6349
+	Voluntary context switches: 9367
+	Involuntary context switches: 38
+	Swaps: 0
+	File system inputs: 12496
+	File system outputs: 75664
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

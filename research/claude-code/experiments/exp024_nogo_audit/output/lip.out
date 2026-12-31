@@ -1,0 +1,3 @@
+moves 54  max over moves of (max change of d_K + max change of d_2)/2 = 1.0 (<=1 means phi is 1-Lipschitz)
+diam d_K 5  BTM diam of the centre set 5  weighted diam 6  max phi 5.5
+attained: a 2-corner state and a 4-centre set are independent coordinates (corner parity is free: 5 other movable corners; centres are colours), so both maxima occur together

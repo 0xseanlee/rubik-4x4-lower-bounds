@@ -1,0 +1,22 @@
+contacts: cw 24 dd 12 cc 24 wc 48 total 108
+words 20000000, inconsistent never-cut contacts 0
+E[number never cut] 1.03485 ; P(all 108 cut) = 0.43069 +- 0.00015
+distribution of the number never cut: 0.4307 0.3052 0.1522 0.0643 0.0265 0.0112 0.0050 0.0023 0.0011 0.0006 0.0003 0.0002 
+binomial moments S1..S5 of the number never cut: 1.0349 0.8473 0.7756 0.9455 1.5581 
+Bonferroni partial sums 1-S1+S2-...: -0.0349 0.8125 0.0368 0.9823 -0.5758 
+E[A]: words 13.4723, words with everything cut 12.5563, uniform 12.5000
+P(A=0): words 7.500e-07, uniform 0.000e+00 ; ratio inf +- inf ; given everything cut 1.741e-06, ratio to uniform inf
+ a   words/uniform for A<=a   (words with everything cut)/uniform for A<=a
+ 0  inf  inf  (uniform mass 0.00e+00)
+ 1  inf  inf  (uniform mass 0.00e+00)
+ 2  inf  inf  (uniform mass 0.00e+00)
+ 3  inf  inf  (uniform mass 0.00e+00)
+ 4  0.2051  0.3835  (uniform mass 1.00e-02)
+ 5  0.2117  0.3763  (uniform mass 3.00e-02)
+ 6  0.4115  0.6941  (uniform mass 4.00e-02)
+ 7  0.6137  0.9821  (uniform mass 6.00e-02)
+ 8  0.5177  0.7861  (uniform mass 1.40e-01)
+ 9  0.5549  0.8004  (uniform mass 2.30e-01)
+10  0.7031  0.9649  (uniform mass 2.90e-01)
+11  0.6958  0.9099  (uniform mass 4.30e-01)
+12  0.7993  0.9992  (uniform mass 5.10e-01)

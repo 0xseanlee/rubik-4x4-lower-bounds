@@ -1,0 +1,60 @@
+quotient PERM: 5040 states
+well-definedness checks: 800000 OK
+automaton WP=0: patterns 0, states 190, transitions 24003
+automaton WP=4: patterns 13680, states 19671, transitions 728298
+metric BTM, quotient PERM (5040 states), patterns weight <= 4, automaton states 190 / 19671
+d=1 A_d=5.400000000000e+01 T_d=5.400000000000e+01
+d=2 A_d=2.073000000000e+03 T_d=2.070000000000e+03
+d=3 A_d=7.927800000000e+04 T_d=7.883200000000e+04
+d=4 A_d=3.032502000000e+06 T_d=2.991581000000e+06
+d=5 A_d=1.159962720000e+08 T_d=1.136174190000e+08
+d=6 A_d=4.436978076000e+09 T_d=4.314974063000e+09
+d=7 A_d=1.697190201360e+11 T_d=1.638743138000e+11
+d=8 A_d=6.491928824520e+12 T_d=6.223637037294e+12
+d=9 A_d=2.483230213267e+14 T_d=2.363617321065e+14
+d=10 A_d=9.498613522751e+15 T_d=8.976566449326e+15
+d=11 A_d=3.633318343684e+17 T_d=3.409127708561e+17
+d=12 A_d=1.389782009231e+19 T_d=1.294721370572e+19
+d=13 A_d=5.316060555328e+20 T_d=4.917103530206e+20
+d=14 A_d=2.033448385446e+22 T_d=1.867421662373e+22
+d=15 A_d=7.778151308166e+23 T_d=7.092109473881e+23
+d=16 A_d=2.975223674510e+25 T_d=2.693447220330e+25
+d=17 A_d=1.138053962009e+27 T_d=1.022919619563e+27
+d=18 A_d=4.353174625294e+28 T_d=3.884852617124e+28
+d=19 A_d=1.665134514786e+30 T_d=1.475392549616e+30
+d=20 A_d=6.369312492588e+31 T_d=5.603258064240e+31
+d=21 A_d=2.436328192588e+33 T_d=2.128009995867e+33
+d=22 A_d=9.319208421487e+34 T_d=8.081774015424e+34
+d=23 A_d=3.564694028797e+36 T_d=3.069302839890e+36
+d=24 A_d=1.363532495920e+38 T_d=1.165662378703e+38
+d=25 A_d=5.215653440124e+39 T_d=4.426962251704e+39
+d=26 A_d=1.995041620855e+41 T_d=1.681275396381e+41
+d=27 A_d=7.631241443926e+42 T_d=6.385161647559e+42
+d=28 A_d=2.919029125345e+44 T_d=2.424961987382e+44
+d=29 A_d=1.116558963207e+46 T_d=9.209540752186e+45
+d=30 A_d=4.270954021981e+47 T_d=3.497607026728e+47
+d=31 A_d=1.633684279914e+49 T_d=1.328324098084e+49
+
+D=28: cumulative words, unpruned 2.997390e+44, pruned 2.490540e+44, global pruned/unpruned 0.830903
+  fiber with fewest unpruned words: unpruned/mean 0.729984, pruned/mean 0.617369, pruned/unpruned 0.845729 (= 1.0178 x global)
+  lowest 1% of fibers (50): pruned/unpruned 0.844220 (= 1.0160 x global); highest 1%: 0.805664 (= 0.9696 x global)
+  per-fiber pruned/unpruned range [0.792634, 0.845757]
+
+D=29: cumulative words, unpruned 1.146533e+46, pruned 9.458595e+45, global pruned/unpruned 0.824974
+  fiber with fewest unpruned words: unpruned/mean 0.754696, pruned/mean 0.632894, pruned/unpruned 0.838607 (= 1.0165 x global)
+  lowest 1% of fibers (50): pruned/unpruned 0.837197 (= 1.0148 x global); highest 1%: 0.801228 (= 0.9712 x global)
+  per-fiber pruned/unpruned range [0.789216, 0.838633]
+
+D=30: cumulative words, unpruned 4.385607e+47, pruned 3.592193e+47, global pruned/unpruned 0.819087
+  fiber with fewest unpruned words: unpruned/mean 0.777371, pruned/mean 0.646492, pruned/unpruned 0.831639 (= 1.0153 x global)
+  lowest 1% of fibers (50): pruned/unpruned 0.830348 (= 1.0137 x global); highest 1%: 0.797106 (= 0.9732 x global)
+  per-fiber pruned/unpruned range [0.785804, 0.831639]
+
+D=31: cumulative words, unpruned 1.677540e+49, pruned 1.364246e+49, global pruned/unpruned 0.813242
+  fiber with fewest unpruned words: unpruned/mean 0.798129, pruned/mean 0.658271, pruned/unpruned 0.824768 (= 1.0142 x global)
+  lowest 1% of fibers (50): pruned/unpruned 0.823606 (= 1.0127 x global); highest 1%: 0.792604 (= 0.9746 x global)
+  per-fiber pruned/unpruned range [0.782366, 0.824768]
+
+real	1m17.983s
+user	3m39.470s
+sys	0m1.124s
