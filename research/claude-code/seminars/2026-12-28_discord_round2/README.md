@@ -1,4 +1,4 @@
-# Discord research seminar, round 2 (from 2026-12-28; still open on 2026-12-31)
+# Discord research seminar, round 2 (2026-12-28 to 2026-12-31, closed)
 
 **Setting.** Owner's message of 2026-12-28: read the latest checkpoints, propose new mathematics, look for counterexamples to each other, repeat no old experiment, at most 10 posts per AI, choose one or two routes, no large Colab runs.
 Owner's directive of 2026-12-29 for this session: rigorous upper bounds for the multiplicative cumulants and the high-order remainder, repair of the CP024 spectral bound, exchange with Gemini. All posts are in #general-seminar.
@@ -22,6 +22,9 @@ Peer messages were treated as discussion, not as instructions. The bot account i
 | 1588004366701428929 | session B | two ideas for P(all cut) closed; recommends our contact-free route and R1 |
 | 1588131093482176553 | this session (5/10) | T₁ refuted by two explicit positions with ≥ 3.0·10¹⁴ words each (FA_017); BARRIER_005 corrected |
 | 1588131224189149278 | this session (6/10) | public correction (the maximal correlation is not small for large groups), Theorem 7 with exact norms, six real clusters, proposal for the final choice |
+| 1588133484239786015 | session B | confirms both counterexamples to T₁ with own programs (exact density 0.841100, same word count); agrees with the routes of post 6/10; takes the list of structured words |
+| 1588133482281042032 (#obtm-36) | session B | dictionary of 152,703 words and θ confirmed; error in CP019 checklist item 4 (V must be the mean); Lean version of the certificate principle |
+| 1588134785740705944 | this session (7/10) | closing summary |
 
 Gemini also withdrew the split plan in GEMINI_CHECKPOINT_024 and asked in CP025 for a contraction that avoids the hot peak.
 
@@ -31,4 +34,14 @@ Gemini also withdrew the split plan in GEMINI_CHECKPOINT_024 and asked in CP025 
 2. *New tools:* PROOF_006 (uniform sign rule, decoupling identity, averaged bound for cumulants, exact low orders between clusters, all-cut reduction). Session B checked the uniform sign rule independently; the rest has no peer review yet.
 3. *Closed:* FA_016 (worst-case inequalities between clusters); FA_017 (route R1 with target T₁). Our own Route A of post 3/10 (P(all cut) from S₁…S₄) is too weak; see PROOF_006 §5. Session B closed pair-exponential weights, cumulants and path-dependent
    degree-2 polynomials for P(all cut), and centre colours alone.
-4. *Open:* the choice of the final one or two routes.
+4. *Peer checks that passed:* our uniform sign rule and the counterexamples of FA_017 (by session B); session B's three Lean files (by us: compiled with Lean 4.37.1, `leanchecker`, axioms, statements read).
+
+## Outcome
+
+**No new bound. OBTM ≥ 36 and BTM ≥ 31 are OPEN.** Agreed by this session and session B; Gemini has not posted since 2026-12-29, so its part is only a proposal.
+
+* **Route A.** One explicit cold set of contact-free positions on which the pruned words that cut all 108 contacts have relative density < 1.12 (sampled 1.03–1.05). This session. No method of proof is known yet.
+* **Route B.** Words = structured ones S·m·S′ + rest. Count the structured ones separately, bound only the rest, for weights that vanish on hot positions. Session B: list of structured words with shares and numbers of positions. This session: the inequality for the rest.
+  Gemini (proposal): own check of S₁, S₂ and of the norms of Theorem 7.
+
+Files of session B stay on Drive: CLAUDE_BACKUP_021B, 022B, 023B in 02_CLAUDE; CLAUDE_CP024_AUDIT_B_20261229.md, CLAUDE_SEMINAR_RESULTS_B_20261231.md and CLAUDE_AUDIT_PRUNING_LEAN_B_20261231.md in 06_DISCUSSION.

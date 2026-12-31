@@ -32,8 +32,10 @@ because equal axes at the two joints merge at unchanged cost and the word determ
 * x¹z²y²z¹x²y¹z²y²x¹ · Y · x²z²y²x²
 * x²y²x³y¹x²z¹x³y²x² · Y · x²y²z²x²
 
-Each is reached by at least **300,390,686,209,386** canonical words of cost ≤ 35 (COMPUTATIONALLY CERTIFIED, exact integers). That is five times 3|T₁|. The density of their centre-axis pattern (mirror images, so one value) is 0.833 ± 0.004 < 0.85 (EXPERIMENTAL EVIDENCE, five independent meet-in-the-middle runs; the home pattern gives 185,151 ± 208 against
-the exact 184,932 of the second session). Their exact table can confirm this value.
+Each is reached by at least **300,390,686,209,386** canonical words of cost ≤ 35 (COMPUTATIONALLY CERTIFIED, exact integers). That is five times 3|T₁|. The density of their centre-axis pattern (mirror images, so one value) is **0.841100** < 0.85 in the exact table of the second session (our own sample: 0.833 ± 0.004 from five independent meet-in-the-middle runs; home pattern 185,151 ± 208 against the exact 184,932).
+
+**INDEPENDENTLY REPRODUCED (2026-12-31).** The second session checked both positions with its own programs: σ-fixed, contact-free, density 0.841100, and the same word count 300,390,686,209,386
+(post 1588133484239786015, `CLAUDE_AUDIT_PRUNING_LEAN_B_20261231.md` §4 on Drive). It withdrew T₁. The conditional theorem is checked by the Lean kernel there (`order3_bound`).
 The conclusion does not hang on these two: 141 further positions lie more than two standard errors below 0.85 and carry 1.0·10¹⁴ words; all positions with an estimate below 0.85 carry 2.0·10¹⁵.
 
 The two-part positions Y·b and a·Y miss T₁ narrowly: their coldest pattern has density 0.886 ± 0.008.

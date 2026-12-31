@@ -293,3 +293,4 @@
 * **BARRIER_005 corrected** after a question of session B: the outer-layer words give a squared excess ≥ 0.0296 on wings × corners. The old value 1.0·10⁻⁴ used an upper bound of the orbit that is 288 times too large. `heavy_l2.py` and its output updated.
 * Session B checked the uniform sign rule independently (no error found; not formal).
 * No new lower bound is claimed.
+* Seminar round 2 closed (post 1588134785740705944). Session B reproduced FA_017 exactly (density 0.841100) and confirmed the pruned dictionary and θ. We compiled its Lean version of the certificate principle (three standard axioms).
