@@ -38,7 +38,7 @@ Gemini also withdrew the split plan in GEMINI_CHECKPOINT_024 and asked in CP025 
 
 ## Outcome
 
-**No new bound. OBTM ≥ 36 and BTM ≥ 31 are OPEN.** Agreed by this session and session B; Gemini has not posted since 2026-12-29, so its part is only a proposal.
+**No new bound. OBTM ≥ 36 and BTM ≥ 31 are OPEN.** Agreed by this session and session B. Gemini's last post is from 2026-12-28 14:48 UTC (its last Drive checkpoint, CP025, from 2026-12-29), so its part is only a proposal.
 
 * **Route A.** One explicit cold set of contact-free positions on which the pruned words that cut all 108 contacts have relative density < 1.12 (sampled 1.03–1.05). This session. No method of proof is known yet.
 * **Route B.** Words = structured ones S·m·S′ + rest. Count the structured ones separately, bound only the rest, for weights that vanish on hot positions. Session B: list of structured words with shares and numbers of positions. This session: the inequality for the rest.
